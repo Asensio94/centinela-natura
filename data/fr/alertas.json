@@ -141337,7 +141337,7 @@
   },
   {
    "id": "CF-202609-201",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-09",
    "ultima": "2026-10",
    "meses": [
@@ -141353,12 +141353,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-11-30",
+     "estado": "revertida",
+     "ventana": "2026-11",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 70,
    "ha": 0.74,
    "ndvi_ref": 0.658,
-   "ndvi_actual": 0.326,
+   "ndvi_actual": 0.548,
    "obs_actual": 30,
    "centro": [
     43.00042,
@@ -141752,7 +141758,7 @@
    "pixeles": 2469,
    "ha": 24.69,
    "ndvi_ref": 0.722,
-   "ndvi_actual": 0.235,
+   "ndvi_actual": 0.314,
    "obs_actual": 25,
    "centro": [
     42.95293,
@@ -156286,7 +156292,7 @@
    "pixeles": 87,
    "ha": 0.87,
    "ndvi_ref": 0.632,
-   "ndvi_actual": 0.298,
+   "ndvi_actual": 0.317,
    "obs_actual": 15,
    "centro": [
     43.05618,
@@ -266308,16 +266314,16 @@
     "2026-11"
    ],
    "pixeles_zona": 23154169,
-   "pixeles_evaluables": 22006288,
+   "pixeles_evaluables": 22006367,
    "fraccion_evaluable": 0.95,
    "pixeles_agua_previa": 867729,
    "meses_agua": 24,
-   "pixeles_candidatos": 17376,
-   "cambios": 153,
-   "ha_cambios": 110.7
+   "pixeles_candidatos": 17243,
+   "cambios": 151,
+   "ha_cambios": 109.7
   }
  },
  "expedientes_desde": "2018-01-02",
  "ultima_ventana": "2026-11",
- "actualizado": "2026-11-29T16:23:01+00:00"
+ "actualizado": "2026-11-30T20:25:12+00:00"
 }

@@ -178554,7 +178554,7 @@
    "pixeles": 107,
    "ha": 1.07,
    "ndvi_ref": 0.645,
-   "ndvi_actual": 0.301,
+   "ndvi_actual": 0.318,
    "obs_actual": 19,
    "centro": [
     42.83971,
@@ -179061,39 +179061,36 @@
    "cruce": "sin_expediente",
    "expedientes": [],
    "expedientes_municipio": 3,
-   "cubierta_previa": {
-    "codigo": "321",
-    "nombre": "pastizal natural"
-   },
-   "analisis_v": null,
+   "unidas": [
+    "CF-202612-073"
+   ],
+   "cubierta_previa": null,
+   "analisis_v": 2,
    "clase": "vegetacion",
    "indices_antes": {
-    "ndvi": 0.585,
-    "mndwi": -0.5,
-    "nbr": 0.292,
-    "bsi": -0.021,
-    "nir": 0.282,
-    "swir22": 0.154,
-    "brillo": 0.07
+    "ndvi": 0.682,
+    "mndwi": -0.511,
+    "nbr": 0.454,
+    "bsi": -0.116,
+    "nir": 0.363,
+    "swir22": 0.143,
+    "brillo": 0.067
    },
    "indices_despues": {
-    "ndvi": 0.257,
-    "mndwi": -0.473,
-    "nbr": 0.046,
-    "bsi": 0.156,
-    "nir": 0.266,
-    "swir22": 0.243,
-    "brillo": 0.131
+    "ndvi": 0.417,
+    "mndwi": -0.525,
+    "nbr": 0.24,
+    "bsi": 0.099,
+    "nir": 0.329,
+    "swir22": 0.201,
+    "brillo": 0.104
    },
-   "fecha_antes": "2025-09-03",
-   "fecha_despues": "2026-08-12",
+   "fecha_antes": "2025-08-10",
+   "fecha_despues": "2026-08-07",
    "foto_antes": "chips/CF-202610-085_antes.jpg",
    "foto_despues": "chips/CF-202610-085_despues.jpg",
    "ventana_fotos": "2026-10",
-   "clase_nombre": "Pérdida de vegetación",
-   "unidas": [
-    "CF-202612-073"
-   ]
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202610-086",
@@ -194813,7 +194810,7 @@
    "pixeles": 783,
    "ha": 7.83,
    "ndvi_ref": 0.836,
-   "ndvi_actual": 0.712,
+   "ndvi_actual": 0.259,
    "obs_actual": 11,
    "centro": [
     43.51485,
@@ -228208,7 +228205,7 @@
    "pixeles": 162,
    "ha": 1.62,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.265,
+   "ndvi_actual": 0.247,
    "obs_actual": 18,
    "centro": [
     42.90307,
@@ -228856,36 +228853,6 @@
    ],
    "ultima_vegetacion": "2026-07",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "321",
-    "nombre": "pastizal natural"
-   },
-   "analisis_v": null,
-   "clase": "quemado",
-   "indices_antes": {
-    "ndvi": 0.628,
-    "mndwi": -0.59,
-    "nbr": 0.3,
-    "bsi": 0.005,
-    "nir": 0.246,
-    "swir22": 0.135,
-    "brillo": 0.049
-   },
-   "indices_despues": {
-    "ndvi": 0.259,
-    "mndwi": -0.628,
-    "nbr": -0.299,
-    "bsi": 0.304,
-    "nir": 0.104,
-    "swir22": 0.189,
-    "brillo": 0.048
-   },
-   "fecha_antes": "2025-09-11",
-   "fecha_despues": "2026-10-14",
-   "foto_antes": "chips/CF-202611-068_antes.jpg",
-   "foto_despues": "chips/CF-202611-068_despues.jpg",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Superficie quemada",
    "parcelas": [
     {
      "refcat": "64320000CM0089",
@@ -228916,7 +228883,34 @@
    "expedientes_municipio": 32,
    "unidas": [
     "CF-202611-190"
-   ]
+   ],
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.658,
+    "mndwi": -0.594,
+    "nbr": 0.327,
+    "bsi": -0.019,
+    "nir": 0.254,
+    "swir22": 0.128,
+    "brillo": 0.047
+   },
+   "indices_despues": {
+    "ndvi": 0.233,
+    "mndwi": -0.6,
+    "nbr": -0.277,
+    "bsi": 0.294,
+    "nir": 0.088,
+    "swir22": 0.16,
+    "brillo": 0.046
+   },
+   "fecha_antes": "2025-09-11",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202611-068_antes.jpg",
+   "foto_despues": "chips/CF-202611-068_despues.jpg",
+   "ventana_fotos": "2026-11",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202611-069",
@@ -230276,15 +230270,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "321",
-    "nombre": "pastizal natural"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000CM0083",
@@ -230308,7 +230293,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.777,
+    "mndwi": -0.526,
+    "nbr": 0.434,
+    "bsi": -0.225,
+    "nir": 0.096,
+    "swir22": 0.037,
+    "brillo": 0.024
+   },
+   "indices_despues": {
+    "ndvi": 0.203,
+    "mndwi": -0.248,
+    "nbr": 0.056,
+    "bsi": 0.039,
+    "nir": 0.983,
+    "swir22": 0.885,
+    "brillo": 0.598
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202611-072_antes.jpg",
+   "foto_despues": "chips/CF-202611-072_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-073",
@@ -240157,14 +240169,11 @@
    "unidas": [
     "CF-202611-219"
    ],
-   "cubierta_previa": {
-    "codigo": "333",
-    "nombre": "vegetación escasa"
-   },
+   "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
    "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
+   "ventana_fotos": "2026-12",
    "clase_nombre": "Pérdida de vegetación"
   },
   {
@@ -246921,39 +246930,36 @@
    "cruce": "sin_expediente",
    "expedientes": [],
    "expedientes_municipio": 1,
-   "cubierta_previa": {
-    "codigo": "333",
-    "nombre": "vegetación escasa"
-   },
-   "analisis_v": null,
+   "unidas": [
+    "CF-202612-168"
+   ],
+   "cubierta_previa": null,
+   "analisis_v": 2,
    "clase": "vegetacion",
    "indices_antes": {
-    "ndvi": 0.937,
-    "mndwi": -0.867,
-    "nbr": 0.46,
-    "bsi": -0.114,
-    "nir": 0.074,
-    "swir22": 0.028,
-    "brillo": 0.003
+    "ndvi": 0.996,
+    "mndwi": -0.995,
+    "nbr": 0.482,
+    "bsi": -0.116,
+    "nir": 0.067,
+    "swir22": 0.025,
+    "brillo": 0.0
    },
    "indices_despues": {
-    "ndvi": 0.141,
-    "mndwi": -0.013,
-    "nbr": 0.221,
-    "bsi": -0.064,
-    "nir": 0.688,
-    "swir22": 0.441,
-    "brillo": 0.513
+    "ndvi": 0.197,
+    "mndwi": -0.048,
+    "nbr": 0.265,
+    "bsi": -0.075,
+    "nir": 0.792,
+    "swir22": 0.459,
+    "brillo": 0.518
    },
    "fecha_antes": "2025-11-03",
    "fecha_despues": "2026-10-11",
    "foto_antes": "chips/CF-202611-131_antes.jpg",
    "foto_despues": "chips/CF-202611-131_despues.jpg",
    "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
-   "unidas": [
-    "CF-202612-168"
-   ]
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-132",
@@ -259660,18 +259666,15 @@
    "cruce": "sin_expediente",
    "expedientes": [],
    "expedientes_municipio": 32,
-   "cubierta_previa": {
-    "codigo": "313",
-    "nombre": "bosque mixto"
-   },
-   "analisis_v": null,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "unidas": [
     "CF-202611-247"
-   ]
+   ],
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-190",
@@ -264107,14 +264110,11 @@
    "cruce": "sin_expediente",
    "expedientes": [],
    "expedientes_municipio": 7,
-   "cubierta_previa": {
-    "codigo": "333",
-    "nombre": "vegetación escasa"
-   },
+   "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
    "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
+   "ventana_fotos": "2026-12",
    "clase_nombre": "Pérdida de vegetación"
   },
   {
@@ -264402,15 +264402,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "321",
-    "nombre": "pastizal natural"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000CL0010",
@@ -264434,7 +264425,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-212",
@@ -265520,15 +265517,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "312",
-    "nombre": "bosque de coníferas"
-   },
-   "analisis_v": null,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000CE0022",
@@ -265575,7 +265563,13 @@
    "expedientes_municipio": 32,
    "unidas": [
     "CF-202611-216"
-   ]
+   ],
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-215",
@@ -266562,15 +266556,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "333",
-    "nombre": "vegetación escasa"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "640060000B0038",
@@ -266594,7 +266579,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-221",
@@ -267011,15 +267002,6 @@
    ],
    "ultima_vegetacion": "2026-07",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "321",
-    "nombre": "pastizal natural"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000BZ0007",
@@ -267057,7 +267039,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-222",
@@ -267394,15 +267382,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "322",
-    "nombre": "landas y matorral"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "640060000C0044",
@@ -267430,7 +267409,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-223",
@@ -267981,15 +267966,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "333",
-    "nombre": "vegetación escasa"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64204000AL0003",
@@ -268033,7 +268009,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-225",
@@ -268624,15 +268606,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "321",
-    "nombre": "pastizal natural"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000CM0078",
@@ -268660,7 +268633,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-229",
@@ -269471,15 +269450,6 @@
    ],
    "ultima_vegetacion": "2026-07",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "321",
-    "nombre": "pastizal natural"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "641750000C0029",
@@ -269507,7 +269477,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 1,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.676,
+    "mndwi": -0.473,
+    "nbr": 0.305,
+    "bsi": -0.085,
+    "nir": 0.106,
+    "swir22": 0.057,
+    "brillo": 0.026
+   },
+   "indices_despues": {
+    "ndvi": 0.155,
+    "mndwi": -0.082,
+    "nbr": 0.162,
+    "bsi": -0.048,
+    "nir": 0.619,
+    "swir22": 0.471,
+    "brillo": 0.441
+   },
+   "fecha_antes": "2025-10-11",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202611-230_antes.jpg",
+   "foto_despues": "chips/CF-202611-230_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-231",
@@ -269946,15 +269943,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "332",
-    "nombre": "roquedo"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000BZ0007",
@@ -269982,7 +269970,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-234",
@@ -270309,15 +270303,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "333",
-    "nombre": "vegetación escasa"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000BV0018",
@@ -270345,7 +270330,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.998,
+    "mndwi": -0.996,
+    "nbr": 0.541,
+    "bsi": -0.196,
+    "nir": 0.084,
+    "swir22": 0.025,
+    "brillo": 0.0
+   },
+   "indices_despues": {
+    "ndvi": 0.009,
+    "mndwi": -0.01,
+    "nbr": 0.03,
+    "bsi": 0.012,
+    "nir": 1.551,
+    "swir22": 1.406,
+    "brillo": 1.456
+   },
+   "fecha_antes": "2025-11-03",
+   "fecha_despues": "2026-10-28",
+   "foto_antes": "chips/CF-202611-235_antes.jpg",
+   "foto_despues": "chips/CF-202611-235_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-236",
@@ -271056,15 +271068,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": {
-    "codigo": "312",
-    "nombre": "bosque de coníferas"
-   },
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000CM0088",
@@ -271088,7 +271091,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-239",
@@ -272964,12 +272973,6 @@
    ],
    "ultima_vegetacion": "2026-08",
    "reconstruida": false,
-   "cubierta_previa": null,
-   "analisis_v": 2,
-   "clase": "vegetacion",
-   "clase_nota": "sin escena despejada para las fotos",
-   "ventana_fotos": "2026-11",
-   "clase_nombre": "Pérdida de vegetación",
    "parcelas": [
     {
      "refcat": "64320000CM0004",
@@ -273003,7 +273006,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 32,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202611-247",
@@ -273267,7 +273276,7 @@
    "pixeles": 4640,
    "ha": 46.4,
    "ndvi_ref": 0.692,
-   "ndvi_actual": 0.265,
+   "ndvi_actual": 0.33,
    "obs_actual": 9,
    "centro": [
     42.92262,
@@ -288531,7 +288540,7 @@
    "pixeles": 354,
    "ha": 3.54,
    "ndvi_ref": 0.731,
-   "ndvi_actual": 0.28,
+   "ndvi_actual": 0.275,
    "obs_actual": 4,
    "centro": [
     43.53352,
@@ -294199,7 +294208,7 @@
    "pixeles": 270,
    "ha": 2.7,
    "ndvi_ref": 0.647,
-   "ndvi_actual": 0.277,
+   "ndvi_actual": 0.248,
    "obs_actual": 12,
    "centro": [
     42.94383,
@@ -295082,7 +295091,7 @@
    "pixeles": 192,
    "ha": 1.92,
    "ndvi_ref": 0.803,
-   "ndvi_actual": 0.257,
+   "ndvi_actual": 0.242,
    "obs_actual": 4,
    "centro": [
     42.86278,
@@ -297524,7 +297533,7 @@
    "pixeles": 164,
    "ha": 1.64,
    "ndvi_ref": 0.728,
-   "ndvi_actual": 0.297,
+   "ndvi_actual": 0.33,
    "obs_actual": 10,
    "centro": [
     43.23572,
@@ -306035,7 +306044,7 @@
    "pixeles": 103,
    "ha": 1.03,
    "ndvi_ref": 0.709,
-   "ndvi_actual": 0.268,
+   "ndvi_actual": 0.326,
    "obs_actual": 3,
    "centro": [
     43.02731,
@@ -309429,7 +309438,7 @@
    "pixeles": 96,
    "ha": 0.96,
    "ndvi_ref": 0.767,
-   "ndvi_actual": 0.32,
+   "ndvi_actual": 0.327,
    "obs_actual": 10,
    "centro": [
     43.43985,
@@ -312121,7 +312130,7 @@
    "pixeles": 99,
    "ha": 0.99,
    "ndvi_ref": 0.731,
-   "ndvi_actual": 0.242,
+   "ndvi_actual": 0.251,
    "obs_actual": 3,
    "centro": [
     43.04036,
@@ -312555,7 +312564,7 @@
    "pixeles": 86,
    "ha": 0.86,
    "ndvi_ref": 0.881,
-   "ndvi_actual": 0.265,
+   "ndvi_actual": 0.303,
    "obs_actual": 3,
    "centro": [
     42.84385,
@@ -324398,7 +324407,7 @@
    "pixeles": 77,
    "ha": 0.77,
    "ndvi_ref": 0.738,
-   "ndvi_actual": 0.268,
+   "ndvi_actual": 0.271,
    "obs_actual": 11,
    "centro": [
     43.36381,
@@ -328351,7 +328360,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.669,
+    "mndwi": -0.686,
+    "nbr": 0.269,
+    "bsi": 0.055,
+    "nir": 0.145,
+    "swir22": 0.08,
+    "brillo": 0.024
+   },
+   "indices_despues": {
+    "ndvi": 0.273,
+    "mndwi": -0.218,
+    "nbr": 0.171,
+    "bsi": -0.018,
+    "nir": 0.242,
+    "swir22": 0.17,
+    "brillo": 0.133
+   },
+   "fecha_antes": "2025-10-11",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-161_antes.jpg",
+   "foto_despues": "chips/CF-202612-161_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-162",
@@ -328468,7 +328504,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.706,
+    "mndwi": -0.499,
+    "nbr": 0.471,
+    "bsi": -0.159,
+    "nir": 0.69,
+    "swir22": 0.234,
+    "brillo": 0.108
+   },
+   "indices_despues": {
+    "ndvi": 0.297,
+    "mndwi": -0.243,
+    "nbr": 0.185,
+    "bsi": -0.027,
+    "nir": 0.463,
+    "swir22": 0.301,
+    "brillo": 0.252
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-162_antes.jpg",
+   "foto_despues": "chips/CF-202612-162_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-163",
@@ -328635,7 +328698,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-164",
@@ -328796,7 +328865,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.706,
+    "mndwi": -0.624,
+    "nbr": 0.506,
+    "bsi": -0.136,
+    "nir": 0.267,
+    "swir22": 0.098,
+    "brillo": 0.04
+   },
+   "indices_despues": {
+    "ndvi": 0.188,
+    "mndwi": 0.002,
+    "nbr": 0.324,
+    "bsi": -0.096,
+    "nir": 0.625,
+    "swir22": 0.308,
+    "brillo": 0.415
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-164_antes.jpg",
+   "foto_despues": "chips/CF-202612-164_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-165",
@@ -328973,7 +329069,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.641,
+    "mndwi": -0.607,
+    "nbr": 0.303,
+    "bsi": 0.014,
+    "nir": 0.286,
+    "swir22": 0.153,
+    "brillo": 0.058
+   },
+   "indices_despues": {
+    "ndvi": 0.155,
+    "mndwi": -0.287,
+    "nbr": 0.013,
+    "bsi": 0.106,
+    "nir": 0.887,
+    "swir22": 0.872,
+    "brillo": 0.548
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-07",
+   "foto_antes": "chips/CF-202612-165_antes.jpg",
+   "foto_despues": "chips/CF-202612-165_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras"
   },
   {
    "id": "CF-202612-166",
@@ -329155,7 +329278,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 17,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.84,
+    "mndwi": -0.427,
+    "nbr": 0.658,
+    "bsi": -0.329,
+    "nir": 0.456,
+    "swir22": 0.093,
+    "brillo": 0.051
+   },
+   "indices_despues": {
+    "ndvi": 0.288,
+    "mndwi": -0.463,
+    "nbr": 0.145,
+    "bsi": 0.158,
+    "nir": 0.197,
+    "swir22": 0.145,
+    "brillo": 0.08
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-27",
+   "foto_antes": "chips/CF-202612-166_antes.jpg",
+   "foto_despues": "chips/CF-202612-166_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-167",
@@ -329383,7 +329533,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25
+   "expedientes_municipio": 25,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.82,
+    "mndwi": -0.574,
+    "nbr": 0.584,
+    "bsi": -0.252,
+    "nir": 0.308,
+    "swir22": 0.082,
+    "brillo": 0.029
+   },
+   "indices_despues": {
+    "ndvi": 0.323,
+    "mndwi": -0.499,
+    "nbr": 0.154,
+    "bsi": 0.158,
+    "nir": 0.202,
+    "swir22": 0.149,
+    "brillo": 0.075
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-28",
+   "foto_antes": "chips/CF-202612-167_antes.jpg",
+   "foto_despues": "chips/CF-202612-167_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-168",
@@ -329710,7 +329887,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-170",
@@ -329827,7 +330010,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-171",
@@ -329978,7 +330167,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.997,
+    "mndwi": -0.955,
+    "nbr": 0.442,
+    "bsi": -0.056,
+    "nir": 0.069,
+    "swir22": 0.03,
+    "brillo": 0.001
+   },
+   "indices_despues": {
+    "ndvi": 0.212,
+    "mndwi": -0.286,
+    "nbr": 0.036,
+    "bsi": 0.058,
+    "nir": 1.009,
+    "swir22": 0.951,
+    "brillo": 0.584
+   },
+   "fecha_antes": "2025-10-24",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-171_antes.jpg",
+   "foto_despues": "chips/CF-202612-171_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras"
   },
   {
    "id": "CF-202612-172",
@@ -330091,7 +330307,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.721,
+    "mndwi": -0.608,
+    "nbr": 0.388,
+    "bsi": -0.065,
+    "nir": 0.337,
+    "swir22": 0.14,
+    "brillo": 0.049
+   },
+   "indices_despues": {
+    "ndvi": 0.3,
+    "mndwi": -0.326,
+    "nbr": 0.101,
+    "bsi": 0.03,
+    "nir": 0.359,
+    "swir22": 0.294,
+    "brillo": 0.181
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-172_antes.jpg",
+   "foto_despues": "chips/CF-202612-172_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-173",
@@ -330200,7 +330443,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-174",
@@ -330369,7 +330618,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.72,
+    "mndwi": -0.647,
+    "nbr": 0.41,
+    "bsi": -0.086,
+    "nir": 0.263,
+    "swir22": 0.109,
+    "brillo": 0.037
+   },
+   "indices_despues": {
+    "ndvi": 0.2,
+    "mndwi": -0.301,
+    "nbr": 0.002,
+    "bsi": 0.063,
+    "nir": 0.174,
+    "swir22": 0.174,
+    "brillo": 0.107
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-174_antes.jpg",
+   "foto_despues": "chips/CF-202612-174_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras"
   },
   {
    "id": "CF-202612-175",
@@ -330490,7 +330766,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.841,
+    "mndwi": -0.604,
+    "nbr": 0.588,
+    "bsi": -0.283,
+    "nir": 0.174,
+    "swir22": 0.046,
+    "brillo": 0.017
+   },
+   "indices_despues": {
+    "ndvi": 0.25,
+    "mndwi": -0.081,
+    "nbr": 0.291,
+    "bsi": -0.095,
+    "nir": 0.453,
+    "swir22": 0.244,
+    "brillo": 0.266
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-175_antes.jpg",
+   "foto_despues": "chips/CF-202612-175_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-176",
@@ -330668,7 +330971,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 46
+   "expedientes_municipio": 46,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.843,
+    "mndwi": -0.509,
+    "nbr": 0.587,
+    "bsi": -0.29,
+    "nir": 0.326,
+    "swir22": 0.088,
+    "brillo": 0.036
+   },
+   "indices_despues": {
+    "ndvi": 0.287,
+    "mndwi": -0.384,
+    "nbr": 0.116,
+    "bsi": 0.091,
+    "nir": 0.183,
+    "swir22": 0.149,
+    "brillo": 0.084
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-176_antes.jpg",
+   "foto_despues": "chips/CF-202612-176_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-177",
@@ -330853,7 +331183,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 17,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.855,
+    "mndwi": -0.637,
+    "nbr": 0.609,
+    "bsi": -0.259,
+    "nir": 0.265,
+    "swir22": 0.07,
+    "brillo": 0.018
+   },
+   "indices_despues": {
+    "ndvi": 0.334,
+    "mndwi": -0.597,
+    "nbr": 0.12,
+    "bsi": 0.188,
+    "nir": 0.166,
+    "swir22": 0.131,
+    "brillo": 0.054
+   },
+   "fecha_antes": "2025-11-03",
+   "fecha_despues": "2026-10-09",
+   "foto_antes": "chips/CF-202612-177_antes.jpg",
+   "foto_despues": "chips/CF-202612-177_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-178",
@@ -330974,7 +331331,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.799,
+    "mndwi": -0.577,
+    "nbr": 0.536,
+    "bsi": -0.201,
+    "nir": 0.343,
+    "swir22": 0.104,
+    "brillo": 0.039
+   },
+   "indices_despues": {
+    "ndvi": 0.318,
+    "mndwi": -0.141,
+    "nbr": 0.313,
+    "bsi": -0.102,
+    "nir": 0.794,
+    "swir22": 0.411,
+    "brillo": 0.409
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-178_antes.jpg",
+   "foto_despues": "chips/CF-202612-178_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-179",
@@ -331181,7 +331565,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-180",
@@ -331322,7 +331712,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-181",
@@ -331491,7 +331887,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-182",
@@ -331641,7 +332043,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 17,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-183",
@@ -331802,7 +332210,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.774,
+    "mndwi": -0.55,
+    "nbr": 0.554,
+    "bsi": -0.212,
+    "nir": 0.305,
+    "swir22": 0.085,
+    "brillo": 0.036
+   },
+   "indices_despues": {
+    "ndvi": 0.275,
+    "mndwi": -0.282,
+    "nbr": 0.104,
+    "bsi": 0.015,
+    "nir": 0.544,
+    "swir22": 0.43,
+    "brillo": 0.298
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-183_antes.jpg",
+   "foto_despues": "chips/CF-202612-183_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-184",
@@ -331989,7 +332424,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.631,
+    "mndwi": -0.625,
+    "nbr": 0.318,
+    "bsi": 0.002,
+    "nir": 0.217,
+    "swir22": 0.114,
+    "brillo": 0.041
+   },
+   "indices_despues": {
+    "ndvi": 0.323,
+    "mndwi": -0.59,
+    "nbr": -0.072,
+    "bsi": 0.22,
+    "nir": 0.15,
+    "swir22": 0.173,
+    "brillo": 0.061
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-31",
+   "foto_antes": "chips/CF-202612-184_antes.jpg",
+   "foto_despues": "chips/CF-202612-184_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-185",
@@ -332167,7 +332629,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 1,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.815,
+    "mndwi": -0.52,
+    "nbr": 0.644,
+    "bsi": -0.303,
+    "nir": 0.363,
+    "swir22": 0.08,
+    "brillo": 0.038
+   },
+   "indices_despues": {
+    "ndvi": 0.288,
+    "mndwi": -0.458,
+    "nbr": 0.245,
+    "bsi": 0.099,
+    "nir": 0.186,
+    "swir22": 0.112,
+    "brillo": 0.081
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-21",
+   "foto_antes": "chips/CF-202612-185_antes.jpg",
+   "foto_despues": "chips/CF-202612-185_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-186",
@@ -332325,7 +332814,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 6,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.851,
+    "mndwi": -0.629,
+    "nbr": 0.528,
+    "bsi": -0.181,
+    "nir": 0.352,
+    "swir22": 0.101,
+    "brillo": 0.033
+   },
+   "indices_despues": {
+    "ndvi": 0.205,
+    "mndwi": -0.001,
+    "nbr": 0.319,
+    "bsi": -0.102,
+    "nir": 0.975,
+    "swir22": 0.481,
+    "brillo": 0.616
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-186_antes.jpg",
+   "foto_despues": "chips/CF-202612-186_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-187",
@@ -332534,7 +333050,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 1,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.68,
+    "mndwi": -0.563,
+    "nbr": 0.374,
+    "bsi": -0.059,
+    "nir": 0.43,
+    "swir22": 0.202,
+    "brillo": 0.075
+   },
+   "indices_despues": {
+    "ndvi": 0.172,
+    "mndwi": -0.062,
+    "nbr": 0.229,
+    "bsi": -0.056,
+    "nir": 0.74,
+    "swir22": 0.464,
+    "brillo": 0.502
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-187_antes.jpg",
+   "foto_despues": "chips/CF-202612-187_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-188",
@@ -332662,7 +333205,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-189",
@@ -332823,7 +333372,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.668,
+    "mndwi": -0.645,
+    "nbr": 0.384,
+    "bsi": -0.042,
+    "nir": 0.221,
+    "swir22": 0.101,
+    "brillo": 0.034
+   },
+   "indices_despues": {
+    "ndvi": 0.318,
+    "mndwi": -0.555,
+    "nbr": -0.038,
+    "bsi": 0.196,
+    "nir": 0.157,
+    "swir22": 0.168,
+    "brillo": 0.064
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-31",
+   "foto_antes": "chips/CF-202612-189_antes.jpg",
+   "foto_despues": "chips/CF-202612-189_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-190",
@@ -333222,7 +333798,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 39
+   "expedientes_municipio": 39,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.806,
+    "mndwi": -0.548,
+    "nbr": 0.606,
+    "bsi": -0.271,
+    "nir": 0.332,
+    "swir22": 0.081,
+    "brillo": 0.036
+   },
+   "indices_despues": {
+    "ndvi": 0.292,
+    "mndwi": -0.509,
+    "nbr": -0.021,
+    "bsi": 0.166,
+    "nir": 0.244,
+    "swir22": 0.256,
+    "brillo": 0.109
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-191_antes.jpg",
+   "foto_despues": "chips/CF-202612-191_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-192",
@@ -333370,7 +333973,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 18
+   "expedientes_municipio": 18,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-193",
@@ -333526,7 +334135,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 6,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.997,
+    "mndwi": -0.997,
+    "nbr": 0.427,
+    "bsi": -0.06,
+    "nir": 0.072,
+    "swir22": 0.029,
+    "brillo": 0.0
+   },
+   "indices_despues": {
+    "ndvi": 0.153,
+    "mndwi": 0.021,
+    "nbr": 0.269,
+    "bsi": -0.085,
+    "nir": 0.764,
+    "swir22": 0.443,
+    "brillo": 0.554
+   },
+   "fecha_antes": "2025-10-24",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-193_antes.jpg",
+   "foto_despues": "chips/CF-202612-193_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-194",
@@ -333653,7 +334289,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-195",
@@ -333754,7 +334396,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-196",
@@ -333863,7 +334511,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-197",
@@ -333992,7 +334646,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9
+   "expedientes_municipio": 9,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-198",
@@ -334174,7 +334834,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 17,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.731,
+    "mndwi": -0.499,
+    "nbr": 0.511,
+    "bsi": -0.174,
+    "nir": 0.378,
+    "swir22": 0.12,
+    "brillo": 0.057
+   },
+   "indices_despues": {
+    "ndvi": 0.284,
+    "mndwi": -0.44,
+    "nbr": 0.067,
+    "bsi": 0.139,
+    "nir": 0.228,
+    "swir22": 0.185,
+    "brillo": 0.102
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-18",
+   "foto_antes": "chips/CF-202612-198_antes.jpg",
+   "foto_despues": "chips/CF-202612-198_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-199",
@@ -334380,7 +335067,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100
+   "expedientes_municipio": 100,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.803,
+    "mndwi": -0.543,
+    "nbr": 0.608,
+    "bsi": -0.264,
+    "nir": 0.341,
+    "swir22": 0.082,
+    "brillo": 0.038
+   },
+   "indices_despues": {
+    "ndvi": 0.32,
+    "mndwi": -0.405,
+    "nbr": 0.236,
+    "bsi": 0.085,
+    "nir": 0.182,
+    "swir22": 0.113,
+    "brillo": 0.079
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-21",
+   "foto_antes": "chips/CF-202612-199_antes.jpg",
+   "foto_despues": "chips/CF-202612-199_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-200",
@@ -334528,7 +335242,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 70
+   "expedientes_municipio": 70,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.62,
+    "mndwi": -0.589,
+    "nbr": 0.331,
+    "bsi": -0.026,
+    "nir": 0.215,
+    "swir22": 0.111,
+    "brillo": 0.04
+   },
+   "indices_despues": {
+    "ndvi": 0.243,
+    "mndwi": -0.478,
+    "nbr": 0.061,
+    "bsi": 0.161,
+    "nir": 0.201,
+    "swir22": 0.172,
+    "brillo": 0.088
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-200_antes.jpg",
+   "foto_despues": "chips/CF-202612-200_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras"
   },
   {
    "id": "CF-202612-201",
@@ -334879,7 +335620,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 13
+   "expedientes_municipio": 13,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.833,
+    "mndwi": -0.662,
+    "nbr": 0.598,
+    "bsi": -0.249,
+    "nir": 0.274,
+    "swir22": 0.07,
+    "brillo": 0.02
+   },
+   "indices_despues": {
+    "ndvi": 0.325,
+    "mndwi": -0.481,
+    "nbr": 0.112,
+    "bsi": 0.136,
+    "nir": 0.229,
+    "swir22": 0.184,
+    "brillo": 0.089
+   },
+   "fecha_antes": "2025-11-03",
+   "fecha_despues": "2026-10-09",
+   "foto_antes": "chips/CF-202612-202_antes.jpg",
+   "foto_despues": "chips/CF-202612-202_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-203",
@@ -335069,7 +335837,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 41
+   "expedientes_municipio": 41,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.82,
+    "mndwi": -0.493,
+    "nbr": 0.661,
+    "bsi": -0.34,
+    "nir": 0.375,
+    "swir22": 0.075,
+    "brillo": 0.036
+   },
+   "indices_despues": {
+    "ndvi": 0.272,
+    "mndwi": -0.396,
+    "nbr": 0.248,
+    "bsi": 0.133,
+    "nir": 0.233,
+    "swir22": 0.136,
+    "brillo": 0.091
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-28",
+   "foto_antes": "chips/CF-202612-203_antes.jpg",
+   "foto_despues": "chips/CF-202612-203_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-204",
@@ -335201,7 +335996,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 6,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-205",
@@ -335356,7 +336157,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 1,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.798,
+    "mndwi": -0.596,
+    "nbr": 0.5,
+    "bsi": -0.184,
+    "nir": 0.469,
+    "swir22": 0.165,
+    "brillo": 0.058
+   },
+   "indices_despues": {
+    "ndvi": 0.252,
+    "mndwi": -0.108,
+    "nbr": 0.269,
+    "bsi": -0.085,
+    "nir": 0.65,
+    "swir22": 0.374,
+    "brillo": 0.382
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-205_antes.jpg",
+   "foto_despues": "chips/CF-202612-205_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-206",
@@ -335501,7 +336329,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5
+   "expedientes_municipio": 5,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.954,
+    "mndwi": -0.885,
+    "nbr": 0.514,
+    "bsi": -0.199,
+    "nir": 0.091,
+    "swir22": 0.029,
+    "brillo": 0.002
+   },
+   "indices_despues": {
+    "ndvi": 0.186,
+    "mndwi": -0.073,
+    "nbr": 0.228,
+    "bsi": -0.065,
+    "nir": 0.623,
+    "swir22": 0.394,
+    "brillo": 0.424
+   },
+   "fecha_antes": "2025-11-03",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-206_antes.jpg",
+   "foto_despues": "chips/CF-202612-206_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-207",
@@ -335636,7 +336491,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-208",
@@ -335873,7 +336734,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "agua",
+   "indices_antes": {
+    "ndvi": 0.996,
+    "mndwi": -0.996,
+    "nbr": 0.357,
+    "bsi": -0.042,
+    "nir": 0.054,
+    "swir22": 0.025,
+    "brillo": 0.0
+   },
+   "indices_despues": {
+    "ndvi": 0.124,
+    "mndwi": 0.027,
+    "nbr": 0.208,
+    "bsi": -0.081,
+    "nir": 0.623,
+    "swir22": 0.406,
+    "brillo": 0.485
+   },
+   "fecha_antes": "2025-11-03",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-208_antes.jpg",
+   "foto_despues": "chips/CF-202612-208_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Lámina de agua nueva"
   },
   {
    "id": "CF-202612-209",
@@ -336048,7 +336936,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-210",
@@ -336243,7 +337137,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.668,
+    "mndwi": -0.647,
+    "nbr": 0.25,
+    "bsi": -0.029,
+    "nir": 0.127,
+    "swir22": 0.057,
+    "brillo": 0.025
+   },
+   "indices_despues": {
+    "ndvi": 0.253,
+    "mndwi": -0.269,
+    "nbr": 0.101,
+    "bsi": 0.028,
+    "nir": 0.604,
+    "swir22": 0.383,
+    "brillo": 0.346
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-07",
+   "foto_antes": "chips/CF-202612-210_antes.jpg",
+   "foto_despues": "chips/CF-202612-210_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-211",
@@ -336439,7 +337360,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100
+   "expedientes_municipio": 100,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.697,
+    "mndwi": -0.571,
+    "nbr": 0.437,
+    "bsi": -0.093,
+    "nir": 0.238,
+    "swir22": 0.093,
+    "brillo": 0.037
+   },
+   "indices_despues": {
+    "ndvi": 0.334,
+    "mndwi": -0.539,
+    "nbr": 0.013,
+    "bsi": 0.194,
+    "nir": 0.181,
+    "swir22": 0.175,
+    "brillo": 0.071
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-27",
+   "foto_antes": "chips/CF-202612-211_antes.jpg",
+   "foto_despues": "chips/CF-202612-211_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-212",
@@ -336633,7 +337581,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 72
+   "expedientes_municipio": 72,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.773,
+    "mndwi": -0.538,
+    "nbr": 0.546,
+    "bsi": -0.216,
+    "nir": 0.308,
+    "swir22": 0.089,
+    "brillo": 0.037
+   },
+   "indices_despues": {
+    "ndvi": 0.298,
+    "mndwi": -0.471,
+    "nbr": 0.178,
+    "bsi": 0.133,
+    "nir": 0.212,
+    "swir22": 0.143,
+    "brillo": 0.081
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-28",
+   "foto_antes": "chips/CF-202612-212_antes.jpg",
+   "foto_despues": "chips/CF-202612-212_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-213",
@@ -336798,7 +337773,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5
+   "expedientes_municipio": 5,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.782,
+    "mndwi": -0.683,
+    "nbr": 0.533,
+    "bsi": -0.151,
+    "nir": 0.357,
+    "swir22": 0.105,
+    "brillo": 0.032
+   },
+   "indices_despues": {
+    "ndvi": 0.232,
+    "mndwi": -0.343,
+    "nbr": 0.166,
+    "bsi": 0.102,
+    "nir": 0.206,
+    "swir22": 0.148,
+    "brillo": 0.102
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-213_antes.jpg",
+   "foto_despues": "chips/CF-202612-213_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras"
   },
   {
    "id": "CF-202612-214",
@@ -336979,7 +337981,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.685,
+    "mndwi": -0.56,
+    "nbr": 0.326,
+    "bsi": -0.041,
+    "nir": 0.216,
+    "swir22": 0.104,
+    "brillo": 0.045
+   },
+   "indices_despues": {
+    "ndvi": 0.115,
+    "mndwi": -0.006,
+    "nbr": 0.19,
+    "bsi": -0.061,
+    "nir": 0.544,
+    "swir22": 0.37,
+    "brillo": 0.431
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-214_antes.jpg",
+   "foto_despues": "chips/CF-202612-214_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-215",
@@ -337183,7 +338212,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.809,
+    "mndwi": -0.299,
+    "nbr": -0.76,
+    "bsi": 0.057,
+    "nir": 0.001,
+    "swir22": 0.007,
+    "brillo": 0.005
+   },
+   "indices_despues": {
+    "ndvi": 0.18,
+    "mndwi": -0.228,
+    "nbr": 0.079,
+    "bsi": 0.031,
+    "nir": 0.189,
+    "swir22": 0.164,
+    "brillo": 0.133
+   },
+   "fecha_antes": "2025-10-11",
+   "fecha_despues": "2026-11-07",
+   "foto_antes": "chips/CF-202612-215_antes.jpg",
+   "foto_despues": "chips/CF-202612-215_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-216",
@@ -337363,7 +338419,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12
+   "expedientes_municipio": 12,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.684,
+    "mndwi": -0.365,
+    "nbr": 0.53,
+    "bsi": -0.217,
+    "nir": 0.297,
+    "swir22": 0.093,
+    "brillo": 0.054
+   },
+   "indices_despues": {
+    "ndvi": 0.272,
+    "mndwi": -0.455,
+    "nbr": -0.014,
+    "bsi": 0.144,
+    "nir": 0.217,
+    "swir22": 0.225,
+    "brillo": 0.102
+   },
+   "fecha_antes": "2025-12-28",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-216_antes.jpg",
+   "foto_despues": "chips/CF-202612-216_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-217",
@@ -337633,7 +338716,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 91
+   "expedientes_municipio": 91,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.69,
+    "mndwi": -0.71,
+    "nbr": 0.418,
+    "bsi": -0.033,
+    "nir": 0.292,
+    "swir22": 0.116,
+    "brillo": 0.036
+   },
+   "indices_despues": {
+    "ndvi": 0.322,
+    "mndwi": -0.581,
+    "nbr": 0.159,
+    "bsi": 0.172,
+    "nir": 0.19,
+    "swir22": 0.132,
+    "brillo": 0.06
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-24",
+   "foto_antes": "chips/CF-202612-217_antes.jpg",
+   "foto_despues": "chips/CF-202612-217_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-218",
@@ -337807,7 +338917,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12
+   "expedientes_municipio": 12,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.842,
+    "mndwi": -0.547,
+    "nbr": 0.638,
+    "bsi": -0.309,
+    "nir": 0.396,
+    "swir22": 0.087,
+    "brillo": 0.038
+   },
+   "indices_despues": {
+    "ndvi": 0.318,
+    "mndwi": -0.495,
+    "nbr": 0.021,
+    "bsi": 0.16,
+    "nir": 0.215,
+    "swir22": 0.204,
+    "brillo": 0.085
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-218_antes.jpg",
+   "foto_despues": "chips/CF-202612-218_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-219",
@@ -338069,7 +339206,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 17,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-221",
@@ -338231,7 +339374,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 26
+   "expedientes_municipio": 26,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.892,
+    "mndwi": -0.709,
+    "nbr": 0.545,
+    "bsi": -0.23,
+    "nir": 0.279,
+    "swir22": 0.077,
+    "brillo": 0.018
+   },
+   "indices_despues": {
+    "ndvi": 0.311,
+    "mndwi": -0.285,
+    "nbr": 0.153,
+    "bsi": -0.014,
+    "nir": 0.648,
+    "swir22": 0.477,
+    "brillo": 0.334
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-221_antes.jpg",
+   "foto_despues": "chips/CF-202612-221_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-222",
@@ -338363,7 +339533,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.662,
+    "mndwi": -0.579,
+    "nbr": 0.385,
+    "bsi": -0.083,
+    "nir": 0.226,
+    "swir22": 0.108,
+    "brillo": 0.04
+   },
+   "indices_despues": {
+    "ndvi": 0.315,
+    "mndwi": -0.488,
+    "nbr": 0.184,
+    "bsi": 0.119,
+    "nir": 0.203,
+    "swir22": 0.143,
+    "brillo": 0.079
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-27",
+   "foto_antes": "chips/CF-202612-222_antes.jpg",
+   "foto_despues": "chips/CF-202612-222_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-223",
@@ -338456,7 +339653,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 1,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-224",
@@ -338600,7 +339803,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-225",
@@ -338798,7 +340007,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 4
+   "expedientes_municipio": 4,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "agua",
+   "indices_antes": {
+    "ndvi": 0.568,
+    "mndwi": -0.481,
+    "nbr": 0.297,
+    "bsi": -0.036,
+    "nir": 0.445,
+    "swir22": 0.244,
+    "brillo": 0.12
+   },
+   "indices_despues": {
+    "ndvi": -0.016,
+    "mndwi": 0.029,
+    "nbr": 0.122,
+    "bsi": 0.007,
+    "nir": 1.55,
+    "swir22": 1.213,
+    "brillo": 1.548
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-28",
+   "foto_antes": "chips/CF-202612-225_antes.jpg",
+   "foto_despues": "chips/CF-202612-225_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Lámina de agua nueva"
   },
   {
    "id": "CF-202612-226",
@@ -338926,7 +340162,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22
+   "expedientes_municipio": 22,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-227",
@@ -339039,7 +340281,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "agua",
+   "indices_antes": {
+    "ndvi": 0.705,
+    "mndwi": -0.606,
+    "nbr": 0.546,
+    "bsi": -0.187,
+    "nir": 0.42,
+    "swir22": 0.119,
+    "brillo": 0.057
+   },
+   "indices_despues": {
+    "ndvi": -0.017,
+    "mndwi": 0.044,
+    "nbr": 0.08,
+    "bsi": -0.025,
+    "nir": 1.553,
+    "swir22": 1.323,
+    "brillo": 1.66
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-28",
+   "foto_antes": "chips/CF-202612-227_antes.jpg",
+   "foto_despues": "chips/CF-202612-227_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Lámina de agua nueva"
   },
   {
    "id": "CF-202612-228",
@@ -339190,7 +340459,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-229",
@@ -339365,7 +340640,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-230",
@@ -339518,7 +340799,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "agua",
+   "indices_antes": {
+    "ndvi": 0.997,
+    "mndwi": -0.996,
+    "nbr": 0.316,
+    "bsi": -0.079,
+    "nir": 0.058,
+    "swir22": 0.03,
+    "brillo": 0.0
+   },
+   "indices_despues": {
+    "ndvi": 0.107,
+    "mndwi": 0.077,
+    "nbr": 0.23,
+    "bsi": -0.097,
+    "nir": 0.625,
+    "swir22": 0.389,
+    "brillo": 0.506
+   },
+   "fecha_antes": "2025-10-24",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-230_antes.jpg",
+   "foto_despues": "chips/CF-202612-230_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Lámina de agua nueva"
   },
   {
    "id": "CF-202612-231",
@@ -339627,7 +340935,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.804,
+    "mndwi": -0.539,
+    "nbr": 0.565,
+    "bsi": -0.206,
+    "nir": 0.204,
+    "swir22": 0.062,
+    "brillo": 0.031
+   },
+   "indices_despues": {
+    "ndvi": 0.279,
+    "mndwi": -0.265,
+    "nbr": 0.118,
+    "bsi": -0.0,
+    "nir": 0.816,
+    "swir22": 0.64,
+    "brillo": 0.445
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-231_antes.jpg",
+   "foto_despues": "chips/CF-202612-231_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-232",
@@ -339754,7 +341089,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "agua",
+   "indices_antes": {
+    "ndvi": 0.824,
+    "mndwi": -0.558,
+    "nbr": 0.548,
+    "bsi": -0.225,
+    "nir": 0.455,
+    "swir22": 0.129,
+    "brillo": 0.049
+   },
+   "indices_despues": {
+    "ndvi": 0.115,
+    "mndwi": 0.056,
+    "nbr": 0.237,
+    "bsi": -0.092,
+    "nir": 0.605,
+    "swir22": 0.377,
+    "brillo": 0.477
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-232_antes.jpg",
+   "foto_despues": "chips/CF-202612-232_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Lámina de agua nueva"
   },
   {
    "id": "CF-202612-233",
@@ -339889,7 +341251,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-234",
@@ -340170,7 +341538,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.7,
+    "mndwi": -0.489,
+    "nbr": 0.503,
+    "bsi": -0.18,
+    "nir": 0.354,
+    "swir22": 0.124,
+    "brillo": 0.065
+   },
+   "indices_despues": {
+    "ndvi": 0.214,
+    "mndwi": -0.04,
+    "nbr": 0.302,
+    "bsi": -0.09,
+    "nir": 0.771,
+    "swir22": 0.416,
+    "brillo": 0.493
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-235_antes.jpg",
+   "foto_despues": "chips/CF-202612-235_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-236",
@@ -340283,7 +341678,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.539,
+    "mndwi": -0.49,
+    "nbr": 0.253,
+    "bsi": 0.004,
+    "nir": 0.413,
+    "swir22": 0.244,
+    "brillo": 0.113
+   },
+   "indices_despues": {
+    "ndvi": 0.316,
+    "mndwi": -0.409,
+    "nbr": 0.063,
+    "bsi": 0.088,
+    "nir": 0.781,
+    "swir22": 0.711,
+    "brillo": 0.35
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-07",
+   "foto_antes": "chips/CF-202612-236_antes.jpg",
+   "foto_despues": "chips/CF-202612-236_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-237",
@@ -340431,7 +341853,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.714,
+    "mndwi": -0.515,
+    "nbr": 0.482,
+    "bsi": -0.14,
+    "nir": 0.305,
+    "swir22": 0.106,
+    "brillo": 0.049
+   },
+   "indices_despues": {
+    "ndvi": 0.323,
+    "mndwi": -0.56,
+    "nbr": -0.018,
+    "bsi": 0.204,
+    "nir": 0.24,
+    "swir22": 0.251,
+    "brillo": 0.095
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-28",
+   "foto_antes": "chips/CF-202612-237_antes.jpg",
+   "foto_despues": "chips/CF-202612-237_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-238",
@@ -340605,7 +342054,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25
+   "expedientes_municipio": 25,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.748,
+    "mndwi": -0.606,
+    "nbr": 0.473,
+    "bsi": -0.131,
+    "nir": 0.291,
+    "swir22": 0.1,
+    "brillo": 0.035
+   },
+   "indices_despues": {
+    "ndvi": 0.238,
+    "mndwi": -0.441,
+    "nbr": 0.013,
+    "bsi": 0.177,
+    "nir": 0.26,
+    "swir22": 0.242,
+    "brillo": 0.119
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-14",
+   "foto_antes": "chips/CF-202612-238_antes.jpg",
+   "foto_despues": "chips/CF-202612-238_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras"
   },
   {
    "id": "CF-202612-239",
@@ -340835,7 +342311,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.828,
+    "mndwi": -0.498,
+    "nbr": 0.648,
+    "bsi": -0.316,
+    "nir": 0.463,
+    "swir22": 0.101,
+    "brillo": 0.049
+   },
+   "indices_despues": {
+    "ndvi": 0.322,
+    "mndwi": -0.473,
+    "nbr": 0.035,
+    "bsi": 0.118,
+    "nir": 0.273,
+    "swir22": 0.253,
+    "brillo": 0.116
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-239_antes.jpg",
+   "foto_despues": "chips/CF-202612-239_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-240",
@@ -340956,7 +342459,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 17,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-241",
@@ -341167,7 +342676,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 8
+   "expedientes_municipio": 8,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.682,
+    "mndwi": -0.723,
+    "nbr": 0.319,
+    "bsi": 0.048,
+    "nir": 0.181,
+    "swir22": 0.102,
+    "brillo": 0.025
+   },
+   "indices_despues": {
+    "ndvi": 0.314,
+    "mndwi": -0.279,
+    "nbr": 0.236,
+    "bsi": -0.009,
+    "nir": 0.552,
+    "swir22": 0.339,
+    "brillo": 0.264
+   },
+   "fecha_antes": "2025-10-11",
+   "fecha_despues": "2026-10-29",
+   "foto_antes": "chips/CF-202612-241_antes.jpg",
+   "foto_despues": "chips/CF-202612-241_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-242",
@@ -341306,7 +342842,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-243",
@@ -341465,7 +343007,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-244",
@@ -341608,7 +343156,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-245",
@@ -341725,7 +343279,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-246",
@@ -341933,7 +343493,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 46
+   "expedientes_municipio": 46,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.665,
+    "mndwi": -0.541,
+    "nbr": 0.406,
+    "bsi": -0.096,
+    "nir": 0.243,
+    "swir22": 0.102,
+    "brillo": 0.041
+   },
+   "indices_despues": {
+    "ndvi": 0.309,
+    "mndwi": -0.431,
+    "nbr": 0.042,
+    "bsi": 0.109,
+    "nir": 0.205,
+    "swir22": 0.184,
+    "brillo": 0.094
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-04",
+   "foto_antes": "chips/CF-202612-246_antes.jpg",
+   "foto_despues": "chips/CF-202612-246_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-247",
@@ -342116,7 +343703,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14
+   "expedientes_municipio": 14,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.645,
+    "mndwi": -0.594,
+    "nbr": 0.37,
+    "bsi": -0.046,
+    "nir": 0.263,
+    "swir22": 0.122,
+    "brillo": 0.046
+   },
+   "indices_despues": {
+    "ndvi": 0.314,
+    "mndwi": -0.501,
+    "nbr": -0.056,
+    "bsi": 0.15,
+    "nir": 0.264,
+    "swir22": 0.295,
+    "brillo": 0.117
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-247_antes.jpg",
+   "foto_despues": "chips/CF-202612-247_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-248",
@@ -342306,7 +343920,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.826,
+    "mndwi": -0.509,
+    "nbr": 0.654,
+    "bsi": -0.358,
+    "nir": 0.372,
+    "swir22": 0.076,
+    "brillo": 0.034
+   },
+   "indices_despues": {
+    "ndvi": 0.319,
+    "mndwi": -0.428,
+    "nbr": 0.227,
+    "bsi": 0.129,
+    "nir": 0.163,
+    "swir22": 0.11,
+    "brillo": 0.06
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-28",
+   "foto_antes": "chips/CF-202612-248_antes.jpg",
+   "foto_despues": "chips/CF-202612-248_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-249",
@@ -342475,7 +344116,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.704,
+    "mndwi": -0.569,
+    "nbr": 0.317,
+    "bsi": -0.053,
+    "nir": 0.238,
+    "swir22": 0.109,
+    "brillo": 0.041
+   },
+   "indices_despues": {
+    "ndvi": 0.265,
+    "mndwi": -0.188,
+    "nbr": 0.235,
+    "bsi": -0.047,
+    "nir": 0.206,
+    "swir22": 0.128,
+    "brillo": 0.113
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-249_antes.jpg",
+   "foto_despues": "chips/CF-202612-249_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-250",
@@ -342638,7 +344306,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-251",
@@ -342894,7 +344568,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5
+   "expedientes_municipio": 5,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.746,
+    "mndwi": -0.572,
+    "nbr": 0.483,
+    "bsi": -0.163,
+    "nir": 0.285,
+    "swir22": 0.1,
+    "brillo": 0.039
+   },
+   "indices_despues": {
+    "ndvi": 0.328,
+    "mndwi": -0.485,
+    "nbr": 0.037,
+    "bsi": 0.125,
+    "nir": 0.262,
+    "swir22": 0.243,
+    "brillo": 0.107
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-252_antes.jpg",
+   "foto_despues": "chips/CF-202612-252_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-253",
@@ -343064,7 +344765,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 6,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.684,
+    "mndwi": -0.381,
+    "nbr": 0.524,
+    "bsi": -0.239,
+    "nir": 0.281,
+    "swir22": 0.087,
+    "brillo": 0.05
+   },
+   "indices_despues": {
+    "ndvi": 0.313,
+    "mndwi": -0.533,
+    "nbr": -0.048,
+    "bsi": 0.18,
+    "nir": 0.26,
+    "swir22": 0.287,
+    "brillo": 0.111
+   },
+   "fecha_antes": "2025-12-28",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-253_antes.jpg",
+   "foto_despues": "chips/CF-202612-253_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-254",
@@ -343188,7 +344916,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 2
+   "expedientes_municipio": 2,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.797,
+    "mndwi": -0.546,
+    "nbr": 0.576,
+    "bsi": -0.235,
+    "nir": 0.355,
+    "swir22": 0.095,
+    "brillo": 0.041
+   },
+   "indices_despues": {
+    "ndvi": 0.316,
+    "mndwi": -0.441,
+    "nbr": 0.193,
+    "bsi": 0.123,
+    "nir": 0.194,
+    "swir22": 0.131,
+    "brillo": 0.074
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-27",
+   "foto_antes": "chips/CF-202612-254_antes.jpg",
+   "foto_despues": "chips/CF-202612-254_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-255",
@@ -343322,7 +345077,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9
+   "expedientes_municipio": 9,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.921,
+    "mndwi": -0.574,
+    "nbr": 0.688,
+    "bsi": -0.39,
+    "nir": 0.498,
+    "swir22": 0.122,
+    "brillo": 0.032
+   },
+   "indices_despues": {
+    "ndvi": 0.213,
+    "mndwi": -0.366,
+    "nbr": 0.075,
+    "bsi": 0.114,
+    "nir": 0.262,
+    "swir22": 0.212,
+    "brillo": 0.124
+   },
+   "fecha_antes": "2025-11-03",
+   "fecha_despues": "2026-10-04",
+   "foto_antes": "chips/CF-202612-255_antes.jpg",
+   "foto_despues": "chips/CF-202612-255_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras"
   },
   {
    "id": "CF-202612-256",
@@ -343497,7 +345279,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.428,
+    "mndwi": -0.485,
+    "nbr": 0.118,
+    "bsi": 0.076,
+    "nir": 0.392,
+    "swir22": 0.314,
+    "brillo": 0.146
+   },
+   "indices_despues": {
+    "ndvi": 0.262,
+    "mndwi": -0.198,
+    "nbr": 0.194,
+    "bsi": -0.027,
+    "nir": 0.683,
+    "swir22": 0.464,
+    "brillo": 0.377
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-256_antes.jpg",
+   "foto_despues": "chips/CF-202612-256_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-257",
@@ -343700,7 +345509,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "quemado",
+   "indices_antes": {
+    "ndvi": 0.675,
+    "mndwi": -0.589,
+    "nbr": 0.391,
+    "bsi": -0.067,
+    "nir": 0.28,
+    "swir22": 0.125,
+    "brillo": 0.049
+   },
+   "indices_despues": {
+    "ndvi": 0.248,
+    "mndwi": -0.626,
+    "nbr": -0.334,
+    "bsi": 0.33,
+    "nir": 0.094,
+    "swir22": 0.193,
+    "brillo": 0.046
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-31",
+   "foto_antes": "chips/CF-202612-257_antes.jpg",
+   "foto_despues": "chips/CF-202612-257_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Superficie quemada"
   },
   {
    "id": "CF-202612-258",
@@ -343866,7 +345702,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12
+   "expedientes_municipio": 12,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.688,
+    "mndwi": -0.487,
+    "nbr": 0.579,
+    "bsi": -0.206,
+    "nir": 0.392,
+    "swir22": 0.107,
+    "brillo": 0.059
+   },
+   "indices_despues": {
+    "ndvi": 0.274,
+    "mndwi": -0.47,
+    "nbr": -0.017,
+    "bsi": 0.149,
+    "nir": 0.223,
+    "swir22": 0.234,
+    "brillo": 0.104
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-258_antes.jpg",
+   "foto_despues": "chips/CF-202612-258_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-259",
@@ -344048,7 +345911,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 8
+   "expedientes_municipio": 8,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.688,
+    "mndwi": -0.578,
+    "nbr": 0.45,
+    "bsi": -0.104,
+    "nir": 0.23,
+    "swir22": 0.09,
+    "brillo": 0.034
+   },
+   "indices_despues": {
+    "ndvi": 0.278,
+    "mndwi": -0.406,
+    "nbr": 0.216,
+    "bsi": 0.111,
+    "nir": 0.156,
+    "swir22": 0.1,
+    "brillo": 0.059
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-11-28",
+   "foto_antes": "chips/CF-202612-259_antes.jpg",
+   "foto_despues": "chips/CF-202612-259_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-260",
@@ -344312,7 +346202,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 6,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-262",
@@ -344431,7 +346327,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 7,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-263",
@@ -344532,7 +346434,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-264",
@@ -344633,7 +346541,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-265",
@@ -344734,7 +346648,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-266",
@@ -344863,7 +346783,13 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 0,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   },
   {
    "id": "CF-202612-267",
@@ -344964,7 +346890,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 30,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "agua",
+   "indices_antes": {
+    "ndvi": 0.75,
+    "mndwi": -0.575,
+    "nbr": 0.471,
+    "bsi": -0.114,
+    "nir": 0.432,
+    "swir22": 0.157,
+    "brillo": 0.061
+   },
+   "indices_despues": {
+    "ndvi": 0.117,
+    "mndwi": 0.012,
+    "nbr": 0.188,
+    "bsi": -0.073,
+    "nir": 0.67,
+    "swir22": 0.46,
+    "brillo": 0.526
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-11-20",
+   "foto_antes": "chips/CF-202612-267_antes.jpg",
+   "foto_despues": "chips/CF-202612-267_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Lámina de agua nueva"
   },
   {
    "id": "CF-202612-268",
@@ -345085,7 +347038,34 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 3,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.847,
+    "mndwi": -0.534,
+    "nbr": 0.627,
+    "bsi": -0.324,
+    "nir": 0.245,
+    "swir22": 0.055,
+    "brillo": 0.028
+   },
+   "indices_despues": {
+    "ndvi": 0.285,
+    "mndwi": -0.05,
+    "nbr": 0.379,
+    "bsi": -0.143,
+    "nir": 0.522,
+    "swir22": 0.243,
+    "brillo": 0.291
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-10-11",
+   "foto_antes": "chips/CF-202612-268_antes.jpg",
+   "foto_despues": "chips/CF-202612-268_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación"
   }
  ],
  "ejecuciones": {
@@ -345348,5 +347328,5 @@
  },
  "expedientes_desde": "2018-01-02",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-02T05:25:28+00:00"
+ "actualizado": "2026-12-03T09:54:41+00:00"
 }

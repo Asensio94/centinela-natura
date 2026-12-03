@@ -202212,7 +202212,7 @@
    "pixeles": 968,
    "ha": 9.68,
    "ndvi_ref": 0.677,
-   "ndvi_actual": 0.284,
+   "ndvi_actual": 0.3,
    "obs_actual": 7,
    "centro": [
     43.05491,
@@ -207031,5 +207031,5 @@
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-02T04:26:45+00:00"
+ "actualizado": "2026-12-03T09:01:49+00:00"
 }

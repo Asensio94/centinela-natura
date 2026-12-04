@@ -133229,7 +133229,7 @@
    "pixeles": 107,
    "ha": 1.07,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.27,
+   "ndvi_actual": 0.269,
    "obs_actual": 3,
    "centro": [
     43.17199,
@@ -170185,7 +170185,7 @@
    "pixeles": 67,
    "ha": 0.67,
    "ndvi_ref": 0.733,
-   "ndvi_actual": 0.255,
+   "ndvi_actual": 0.256,
    "obs_actual": 13,
    "centro": [
     43.081,
@@ -170490,7 +170490,7 @@
    "pixeles": 204,
    "ha": 2.04,
    "ndvi_ref": 0.835,
-   "ndvi_actual": 0.276,
+   "ndvi_actual": 0.275,
    "obs_actual": 17,
    "centro": [
     43.16023,
@@ -177844,7 +177844,7 @@
    "pixeles": 63,
    "ha": 0.73,
    "ndvi_ref": 0.777,
-   "ndvi_actual": 0.321,
+   "ndvi_actual": 0.322,
    "obs_actual": 15,
    "centro": [
     43.21077,
@@ -188331,7 +188331,7 @@
   },
   {
    "id": "CN-202610-011",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-10",
    "ultima": "2026-11",
    "meses": [
@@ -188347,12 +188347,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-04",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 61,
    "ha": 0.61,
    "ndvi_ref": 0.752,
-   "ndvi_actual": 0.317,
+   "ndvi_actual": 0.539,
    "obs_actual": 10,
    "centro": [
     43.17375,
@@ -201984,7 +201990,7 @@
    "pixeles": 34,
    "ha": 0.34,
    "ndvi_ref": 0.747,
-   "ndvi_actual": 0.178,
+   "ndvi_actual": 0.179,
    "obs_actual": 13,
    "centro": [
     43.41781,
@@ -204975,7 +204981,7 @@
    "pixeles": 56,
    "ha": 0.56,
    "ndvi_ref": 0.736,
-   "ndvi_actual": 0.329,
+   "ndvi_actual": 0.331,
    "obs_actual": 7,
    "centro": [
     43.09978,
@@ -207020,16 +207026,16 @@
     "2026-12"
    ],
    "pixeles_zona": 14699109,
-   "pixeles_evaluables": 9404915,
-   "fraccion_evaluable": 0.64,
+   "pixeles_evaluables": 9600195,
+   "fraccion_evaluable": 0.653,
    "pixeles_agua_previa": 697825,
    "meses_agua": 24,
-   "pixeles_candidatos": 5661,
-   "cambios": 37,
-   "ha_cambios": 36.1
+   "pixeles_candidatos": 5258,
+   "cambios": 32,
+   "ha_cambios": 33.6
   }
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-03T09:01:49+00:00"
+ "actualizado": "2026-12-04T16:00:10+00:00"
 }

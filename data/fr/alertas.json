@@ -16672,7 +16672,7 @@
    "pixeles": 223,
    "ha": 2.23,
    "ndvi_ref": 0.696,
-   "ndvi_actual": 0.343,
+   "ndvi_actual": 0.342,
    "obs_actual": 9,
    "centro": [
     43.33804,
@@ -29141,7 +29141,7 @@
    "pixeles": 190,
    "ha": 2.29,
    "ndvi_ref": 0.776,
-   "ndvi_actual": 0.15,
+   "ndvi_actual": 0.154,
    "obs_actual": 9,
    "centro": [
     43.32611,
@@ -55245,7 +55245,7 @@
    "pixeles": 31,
    "ha": 0.33,
    "ndvi_ref": 0.735,
-   "ndvi_actual": 0.211,
+   "ndvi_actual": 0.212,
    "obs_actual": 16,
    "centro": [
     43.31875,
@@ -65278,7 +65278,7 @@
    "pixeles": 39,
    "ha": 0.39,
    "ndvi_ref": 0.822,
-   "ndvi_actual": 0.209,
+   "ndvi_actual": 0.204,
    "obs_actual": 12,
    "centro": [
     43.27751,
@@ -65818,7 +65818,7 @@
    "pixeles": 251,
    "ha": 3.04,
    "ndvi_ref": 0.846,
-   "ndvi_actual": 0.329,
+   "ndvi_actual": 0.332,
    "obs_actual": 22,
    "centro": [
     43.45411,
@@ -105204,7 +105204,7 @@
   },
   {
    "id": "CF-202609-070",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-09",
    "ultima": "2026-10",
    "meses": [
@@ -105220,12 +105220,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-04",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 62,
    "ha": 0.68,
    "ndvi_ref": 0.724,
-   "ndvi_actual": 0.302,
+   "ndvi_actual": 0.543,
    "obs_actual": 23,
    "centro": [
     43.32469,
@@ -114362,7 +114368,7 @@
   },
   {
    "id": "CF-202609-102",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-09",
    "ultima": "2026-11",
    "meses": [
@@ -114384,12 +114390,18 @@
      "fecha": "2026-10-16",
      "estado": "confirmada",
      "motivo": "unida con CF-202609-105"
+    },
+    {
+     "fecha": "2026-12-04",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 188,
    "ha": 1.88,
    "ndvi_ref": 0.696,
-   "ndvi_actual": 0.339,
+   "ndvi_actual": 0.503,
    "obs_actual": 16,
    "centro": [
     43.14745,
@@ -118896,7 +118908,7 @@
    "pixeles": 49,
    "ha": 0.54,
    "ndvi_ref": 0.801,
-   "ndvi_actual": 0.213,
+   "ndvi_actual": 0.23,
    "obs_actual": 10,
    "centro": [
     43.44827,
@@ -129255,7 +129267,7 @@
    "pixeles": 49,
    "ha": 0.49,
    "ndvi_ref": 0.793,
-   "ndvi_actual": 0.275,
+   "ndvi_actual": 0.328,
    "obs_actual": 14,
    "centro": [
     43.29224,
@@ -165274,7 +165286,7 @@
   },
   {
    "id": "CF-202610-043",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-10",
    "ultima": "2026-10",
    "meses": [
@@ -165285,12 +165297,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-04",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 52,
    "ha": 0.52,
    "ndvi_ref": 0.701,
-   "ndvi_actual": 0.326,
+   "ndvi_actual": 0.501,
    "obs_actual": 15,
    "centro": [
     43.30115,
@@ -168581,7 +168599,7 @@
    "pixeles": 76,
    "ha": 0.76,
    "ndvi_ref": 0.831,
-   "ndvi_actual": 0.329,
+   "ndvi_actual": 0.332,
    "obs_actual": 19,
    "centro": [
     43.45561,
@@ -177310,7 +177328,7 @@
    "pixeles": 142,
    "ha": 1.42,
    "ndvi_ref": 0.678,
-   "ndvi_actual": 0.288,
+   "ndvi_actual": 0.296,
    "obs_actual": 17,
    "centro": [
     43.34324,
@@ -189145,7 +189163,7 @@
    "pixeles": 42,
    "ha": 0.42,
    "ndvi_ref": 0.821,
-   "ndvi_actual": 0.326,
+   "ndvi_actual": 0.332,
    "obs_actual": 19,
    "centro": [
     43.45364,
@@ -196655,7 +196673,7 @@
    "pixeles": 777,
    "ha": 7.77,
    "ndvi_ref": 0.848,
-   "ndvi_actual": 0.282,
+   "ndvi_actual": 0.288,
    "obs_actual": 11,
    "centro": [
     43.52458,
@@ -211411,7 +211429,7 @@
    "pixeles": 203,
    "ha": 2.03,
    "ndvi_ref": 0.752,
-   "ndvi_actual": 0.336,
+   "ndvi_actual": 0.338,
    "obs_actual": 15,
    "centro": [
     43.47142,
@@ -213687,7 +213705,7 @@
    "pixeles": 161,
    "ha": 1.61,
    "ndvi_ref": 0.786,
-   "ndvi_actual": 0.333,
+   "ndvi_actual": 0.328,
    "obs_actual": 10,
    "centro": [
     43.31987,
@@ -216741,7 +216759,7 @@
    "pixeles": 111,
    "ha": 1.11,
    "ndvi_ref": 0.858,
-   "ndvi_actual": 0.282,
+   "ndvi_actual": 0.281,
    "obs_actual": 9,
    "centro": [
     43.5239,
@@ -229597,7 +229615,7 @@
    "pixeles": 55,
    "ha": 0.55,
    "ndvi_ref": 0.791,
-   "ndvi_actual": 0.309,
+   "ndvi_actual": 0.307,
    "obs_actual": 11,
    "centro": [
     43.34272,
@@ -240431,7 +240449,7 @@
    "pixeles": 41,
    "ha": 0.41,
    "ndvi_ref": 0.894,
-   "ndvi_actual": 0.301,
+   "ndvi_actual": 0.302,
    "obs_actual": 16,
    "centro": [
     43.23377,
@@ -261327,7 +261345,7 @@
    "pixeles": 29,
    "ha": 0.44,
    "ndvi_ref": 0.726,
-   "ndvi_actual": 0.331,
+   "ndvi_actual": 0.335,
    "obs_actual": 17,
    "centro": [
     43.47136,
@@ -286254,7 +286272,7 @@
    "pixeles": 437,
    "ha": 4.37,
    "ndvi_ref": 0.858,
-   "ndvi_actual": 0.277,
+   "ndvi_actual": 0.318,
    "obs_actual": 7,
    "centro": [
     43.18471,
@@ -288540,7 +288558,7 @@
    "pixeles": 354,
    "ha": 3.54,
    "ndvi_ref": 0.731,
-   "ndvi_actual": 0.275,
+   "ndvi_actual": 0.278,
    "obs_actual": 4,
    "centro": [
     43.53352,
@@ -290924,7 +290942,7 @@
    "pixeles": 276,
    "ha": 2.76,
    "ndvi_ref": 0.786,
-   "ndvi_actual": 0.284,
+   "ndvi_actual": 0.294,
    "obs_actual": 4,
    "centro": [
     43.5013,
@@ -293184,7 +293202,7 @@
    "pixeles": 174,
    "ha": 1.74,
    "ndvi_ref": 0.63,
-   "ndvi_actual": 0.243,
+   "ndvi_actual": 0.261,
    "obs_actual": 8,
    "centro": [
     43.35094,
@@ -300275,7 +300293,7 @@
    "pixeles": 121,
    "ha": 1.21,
    "ndvi_ref": 0.803,
-   "ndvi_actual": 0.317,
+   "ndvi_actual": 0.315,
    "obs_actual": 12,
    "centro": [
     43.4724,
@@ -302893,7 +302911,7 @@
    "pixeles": 99,
    "ha": 0.99,
    "ndvi_ref": 0.671,
-   "ndvi_actual": 0.286,
+   "ndvi_actual": 0.287,
    "obs_actual": 10,
    "centro": [
     43.50737,
@@ -308843,7 +308861,7 @@
    "pixeles": 70,
    "ha": 0.7,
    "ndvi_ref": 0.669,
-   "ndvi_actual": 0.281,
+   "ndvi_actual": 0.283,
    "obs_actual": 5,
    "centro": [
     43.5123,
@@ -309726,7 +309744,7 @@
    "pixeles": 69,
    "ha": 0.69,
    "ndvi_ref": 0.806,
-   "ndvi_actual": 0.312,
+   "ndvi_actual": 0.314,
    "obs_actual": 9,
    "centro": [
     43.26302,
@@ -310850,7 +310868,7 @@
    "pixeles": 68,
    "ha": 0.68,
    "ndvi_ref": 0.783,
-   "ndvi_actual": 0.317,
+   "ndvi_actual": 0.327,
    "obs_actual": 5,
    "centro": [
     43.50577,
@@ -311279,7 +311297,7 @@
    "pixeles": 67,
    "ha": 0.67,
    "ndvi_ref": 0.721,
-   "ndvi_actual": 0.303,
+   "ndvi_actual": 0.313,
    "obs_actual": 4,
    "centro": [
     43.42968,
@@ -313607,7 +313625,7 @@
    "pixeles": 61,
    "ha": 0.61,
    "ndvi_ref": 0.689,
-   "ndvi_actual": 0.32,
+   "ndvi_actual": 0.331,
    "obs_actual": 4,
    "centro": [
     43.43065,
@@ -314259,7 +314277,7 @@
    "pixeles": 58,
    "ha": 0.58,
    "ndvi_ref": 0.687,
-   "ndvi_actual": 0.303,
+   "ndvi_actual": 0.299,
    "obs_actual": 10,
    "centro": [
     43.46613,
@@ -314710,7 +314728,7 @@
    "pixeles": 57,
    "ha": 0.57,
    "ndvi_ref": 0.721,
-   "ndvi_actual": 0.258,
+   "ndvi_actual": 0.276,
    "obs_actual": 6,
    "centro": [
     43.29594,
@@ -320626,7 +320644,7 @@
    "pixeles": 45,
    "ha": 0.45,
    "ndvi_ref": 0.611,
-   "ndvi_actual": 0.246,
+   "ndvi_actual": 0.247,
    "obs_actual": 4,
    "centro": [
     43.53561,
@@ -321163,7 +321181,7 @@
    "pixeles": 44,
    "ha": 0.44,
    "ndvi_ref": 0.774,
-   "ndvi_actual": 0.319,
+   "ndvi_actual": 0.323,
    "obs_actual": 5,
    "centro": [
     43.51663,
@@ -322726,7 +322744,7 @@
    "pixeles": 41,
    "ha": 0.41,
    "ndvi_ref": 0.804,
-   "ndvi_actual": 0.277,
+   "ndvi_actual": 0.281,
    "obs_actual": 7,
    "centro": [
     43.44707,
@@ -324407,7 +324425,7 @@
    "pixeles": 77,
    "ha": 0.77,
    "ndvi_ref": 0.738,
-   "ndvi_actual": 0.271,
+   "ndvi_actual": 0.272,
    "obs_actual": 11,
    "centro": [
     43.36381,
@@ -325672,7 +325690,7 @@
    "pixeles": 38,
    "ha": 0.38,
    "ndvi_ref": 0.661,
-   "ndvi_actual": 0.299,
+   "ndvi_actual": 0.303,
    "obs_actual": 11,
    "centro": [
     43.37568,
@@ -325954,7 +325972,7 @@
    "pixeles": 37,
    "ha": 0.37,
    "ndvi_ref": 0.688,
-   "ndvi_actual": 0.335,
+   "ndvi_actual": 0.338,
    "obs_actual": 8,
    "centro": [
     43.46534,
@@ -326500,7 +326518,7 @@
    "pixeles": 37,
    "ha": 0.37,
    "ndvi_ref": 0.724,
-   "ndvi_actual": 0.32,
+   "ndvi_actual": 0.335,
    "obs_actual": 7,
    "centro": [
     43.25701,
@@ -335667,7 +335685,7 @@
    "pixeles": 27,
    "ha": 0.27,
    "ndvi_ref": 0.671,
-   "ndvi_actual": 0.307,
+   "ndvi_actual": 0.316,
    "obs_actual": 6,
    "centro": [
     43.42259,
@@ -337184,7 +337202,7 @@
    "pixeles": 26,
    "ha": 0.26,
    "ndvi_ref": 0.695,
-   "ndvi_actual": 0.334,
+   "ndvi_actual": 0.331,
    "obs_actual": 8,
    "centro": [
     43.46616,
@@ -338259,7 +338277,7 @@
    "pixeles": 25,
    "ha": 0.25,
    "ndvi_ref": 0.66,
-   "ndvi_actual": 0.274,
+   "ndvi_actual": 0.276,
    "obs_actual": 12,
    "centro": [
     43.45826,
@@ -343305,7 +343323,7 @@
    "pixeles": 22,
    "ha": 0.22,
    "ndvi_ref": 0.655,
-   "ndvi_actual": 0.316,
+   "ndvi_actual": 0.323,
    "obs_actual": 5,
    "centro": [
     43.52844,
@@ -347066,6 +347084,416 @@
    "foto_despues": "chips/CF-202612-268_despues.jpg",
    "ventana_fotos": "2026-12",
    "clase_nombre": "Pérdida de vegetación"
+  },
+  {
+   "id": "CF-202612-269",
+   "estado": "provisional",
+   "primera": "2026-12",
+   "ultima": "2026-12",
+   "meses": [
+    "2026-12"
+   ],
+   "detectada": "2026-12-04",
+   "historial": [
+    {
+     "fecha": "2026-12-04",
+     "estado": "provisional"
+    }
+   ],
+   "pixeles": 119,
+   "ha": 1.19,
+   "ndvi_ref": 0.935,
+   "ndvi_actual": 0.201,
+   "obs_actual": 3,
+   "centro": [
+    42.89296,
+    -0.62252
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.623546,
+       42.893248
+      ],
+      [
+       -0.623553,
+       42.893068
+      ],
+      [
+       -0.624043,
+       42.893078
+      ],
+      [
+       -0.624057,
+       42.892718
+      ],
+      [
+       -0.623812,
+       42.892713
+      ],
+      [
+       -0.623819,
+       42.892533
+      ],
+      [
+       -0.623574,
+       42.892528
+      ],
+      [
+       -0.623567,
+       42.892708
+      ],
+      [
+       -0.623322,
+       42.892703
+      ],
+      [
+       -0.623319,
+       42.892793
+      ],
+      [
+       -0.623564,
+       42.892798
+      ],
+      [
+       -0.62356,
+       42.892888
+      ],
+      [
+       -0.623315,
+       42.892883
+      ],
+      [
+       -0.623309,
+       42.893063
+      ],
+      [
+       -0.623064,
+       42.893058
+      ],
+      [
+       -0.623071,
+       42.892878
+      ],
+      [
+       -0.622826,
+       42.892873
+      ],
+      [
+       -0.622833,
+       42.892693
+      ],
+      [
+       -0.622955,
+       42.892695
+      ],
+      [
+       -0.622962,
+       42.892515
+      ],
+      [
+       -0.622106,
+       42.892497
+      ],
+      [
+       -0.622099,
+       42.892677
+      ],
+      [
+       -0.621732,
+       42.89267
+      ],
+      [
+       -0.621735,
+       42.89258
+      ],
+      [
+       -0.621857,
+       42.892582
+      ],
+      [
+       -0.621861,
+       42.892492
+      ],
+      [
+       -0.621127,
+       42.892477
+      ],
+      [
+       -0.621113,
+       42.892837
+      ],
+      [
+       -0.621602,
+       42.892847
+      ],
+      [
+       -0.621595,
+       42.893027
+      ],
+      [
+       -0.62184,
+       42.893032
+      ],
+      [
+       -0.621833,
+       42.893212
+      ],
+      [
+       -0.6222,
+       42.89322
+      ],
+      [
+       -0.622204,
+       42.89313
+      ],
+      [
+       -0.622326,
+       42.893132
+      ],
+      [
+       -0.62233,
+       42.893042
+      ],
+      [
+       -0.622819,
+       42.893052
+      ],
+      [
+       -0.622812,
+       42.893232
+      ],
+      [
+       -0.623546,
+       42.893248
+      ]
+     ],
+     [
+      [
+       -0.621962,
+       42.893035
+      ],
+      [
+       -0.62184,
+       42.893032
+      ],
+      [
+       -0.621847,
+       42.892852
+      ],
+      [
+       -0.621969,
+       42.892855
+      ],
+      [
+       -0.621962,
+       42.893035
+      ]
+     ],
+     [
+      [
+       -0.621847,
+       42.892852
+      ],
+      [
+       -0.621725,
+       42.89285
+      ],
+      [
+       -0.621728,
+       42.89276
+      ],
+      [
+       -0.62185,
+       42.892762
+      ],
+      [
+       -0.621847,
+       42.892852
+      ]
+     ]
+    ]
+   },
+   "espacios": [
+    {
+     "codigo": "FR7200746",
+     "nombre": "Massif de l'Anie et d'Espelunguère",
+     "tipo": "ZSC"
+    },
+    {
+     "codigo": "FR7210087",
+     "nombre": "Hautes vallées d'Aspe et d'Ossau",
+     "tipo": "ZPS"
+    }
+   ],
+   "municipios": [
+    "Accous"
+   ],
+   "ultima_vegetacion": "2026-09",
+   "reconstruida": false,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación",
+   "parcelas": [
+    {
+     "refcat": "640060000F0240",
+     "municipio": "64006",
+     "municipio_nombre": "Accous",
+     "prefixe": "000",
+     "section": "F",
+     "numero": 240,
+     "ha_parcela": 27.64,
+     "ha_alerta": 1.19
+    }
+   ],
+   "n_parcelas": 1,
+   "fraccion_parcelada": 1.0,
+   "catastro_fecha": "2026-09-01",
+   "parcelas_px": 119,
+   "rpg": {
+    "anio": 2025,
+    "fraccion": 0.0,
+    "uso": "sin_declarar"
+   },
+   "cruce": "sin_expediente",
+   "expedientes": [],
+   "expedientes_municipio": 22
+  },
+  {
+   "id": "CF-202612-270",
+   "estado": "provisional",
+   "primera": "2026-12",
+   "ultima": "2026-12",
+   "meses": [
+    "2026-12"
+   ],
+   "detectada": "2026-12-04",
+   "historial": [
+    {
+     "fecha": "2026-12-04",
+     "estado": "provisional"
+    }
+   ],
+   "pixeles": 40,
+   "ha": 0.4,
+   "ndvi_ref": 0.907,
+   "ndvi_actual": 0.157,
+   "obs_actual": 3,
+   "centro": [
+    42.89384,
+    -0.62156
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.621799,
+       42.894112
+      ],
+      [
+       -0.621812,
+       42.893752
+      ],
+      [
+       -0.622057,
+       42.893757
+      ],
+      [
+       -0.622064,
+       42.893577
+      ],
+      [
+       -0.621819,
+       42.893572
+      ],
+      [
+       -0.621826,
+       42.893392
+      ],
+      [
+       -0.621092,
+       42.893377
+      ],
+      [
+       -0.621078,
+       42.893737
+      ],
+      [
+       -0.621323,
+       42.893742
+      ],
+      [
+       -0.621316,
+       42.893922
+      ],
+      [
+       -0.621561,
+       42.893927
+      ],
+      [
+       -0.621554,
+       42.894107
+      ],
+      [
+       -0.621799,
+       42.894112
+      ]
+     ]
+    ]
+   },
+   "espacios": [
+    {
+     "codigo": "FR7200746",
+     "nombre": "Massif de l'Anie et d'Espelunguère",
+     "tipo": "ZSC"
+    },
+    {
+     "codigo": "FR7210087",
+     "nombre": "Hautes vallées d'Aspe et d'Ossau",
+     "tipo": "ZPS"
+    }
+   ],
+   "municipios": [
+    "Accous"
+   ],
+   "ultima_vegetacion": "2026-09",
+   "reconstruida": false,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación",
+   "parcelas": [
+    {
+     "refcat": "640060000F0240",
+     "municipio": "64006",
+     "municipio_nombre": "Accous",
+     "prefixe": "000",
+     "section": "F",
+     "numero": 240,
+     "ha_parcela": 27.64,
+     "ha_alerta": 0.4
+    }
+   ],
+   "n_parcelas": 1,
+   "fraccion_parcelada": 1.0,
+   "catastro_fecha": "2026-09-01",
+   "parcelas_px": 40,
+   "rpg": {
+    "anio": 2025,
+    "fraccion": 0.0,
+    "uso": "sin_declarar"
+   },
+   "cruce": "sin_expediente",
+   "expedientes": [],
+   "expedientes_municipio": 22
   }
  ],
  "ejecuciones": {
@@ -347317,16 +347745,16 @@
     "2026-12"
    ],
    "pixeles_zona": 23154169,
-   "pixeles_evaluables": 19882135,
+   "pixeles_evaluables": 19884308,
    "fraccion_evaluable": 0.859,
    "pixeles_agua_previa": 866527,
    "meses_agua": 24,
-   "pixeles_candidatos": 45212,
-   "cambios": 363,
-   "ha_cambios": 343.6
+   "pixeles_candidatos": 43917,
+   "cambios": 351,
+   "ha_cambios": 335.3
   }
  },
  "expedientes_desde": "2018-01-02",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-03T09:54:41+00:00"
+ "actualizado": "2026-12-04T16:12:00+00:00"
 }

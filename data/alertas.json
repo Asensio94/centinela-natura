@@ -1987,7 +1987,7 @@
   },
   {
    "id": "CN-202509-006",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2025-09",
    "ultima": "2026-06",
    "meses": [
@@ -2009,12 +2009,18 @@
     {
      "fecha": "2025-10-31",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-06",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 50,
    "ha": 0.52,
    "ndvi_ref": 0.736,
-   "ndvi_actual": 0.294,
+   "ndvi_actual": 0.504,
    "obs_actual": 18,
    "centro": [
     43.04191,
@@ -123750,7 +123756,7 @@
   },
   {
    "id": "CN-202603-010",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-03",
    "ultima": "2026-04",
    "meses": [
@@ -123766,12 +123772,18 @@
     {
      "fecha": "2026-04-30",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-06",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 88,
    "ha": 0.88,
    "ndvi_ref": 0.69,
-   "ndvi_actual": 0.315,
+   "ndvi_actual": 0.535,
    "obs_actual": 3,
    "centro": [
     43.19065,
@@ -133229,7 +133241,7 @@
    "pixeles": 107,
    "ha": 1.07,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.269,
+   "ndvi_actual": 0.268,
    "obs_actual": 3,
    "centro": [
     43.17199,
@@ -170185,7 +170197,7 @@
    "pixeles": 67,
    "ha": 0.67,
    "ndvi_ref": 0.733,
-   "ndvi_actual": 0.256,
+   "ndvi_actual": 0.261,
    "obs_actual": 13,
    "centro": [
     43.081,
@@ -180348,7 +180360,7 @@
    "pixeles": 185,
    "ha": 1.85,
    "ndvi_ref": 0.811,
-   "ndvi_actual": 0.326,
+   "ndvi_actual": 0.327,
    "obs_actual": 13,
    "centro": [
     43.08133,
@@ -182875,7 +182887,7 @@
    "pixeles": 95,
    "ha": 0.95,
    "ndvi_ref": 0.701,
-   "ndvi_actual": 0.311,
+   "ndvi_actual": 0.313,
    "obs_actual": 17,
    "centro": [
     42.87937,
@@ -199782,7 +199794,7 @@
   },
   {
    "id": "CN-202610-057",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-10",
    "ultima": "2026-10",
    "meses": [
@@ -199793,12 +199805,18 @@
     {
      "fecha": "2026-10-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-06",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 21,
    "ha": 0.21,
    "ndvi_ref": 0.668,
-   "ndvi_actual": 0.321,
+   "ndvi_actual": 0.5,
    "obs_actual": 9,
    "centro": [
     43.25935,
@@ -207026,16 +207044,16 @@
     "2026-12"
    ],
    "pixeles_zona": 14699109,
-   "pixeles_evaluables": 9600195,
+   "pixeles_evaluables": 9601638,
    "fraccion_evaluable": 0.653,
    "pixeles_agua_previa": 697825,
    "meses_agua": 24,
-   "pixeles_candidatos": 5258,
+   "pixeles_candidatos": 5099,
    "cambios": 32,
-   "ha_cambios": 33.6
+   "ha_cambios": 33.1
   }
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-05T16:22:54+00:00"
+ "actualizado": "2026-12-06T16:27:58+00:00"
 }

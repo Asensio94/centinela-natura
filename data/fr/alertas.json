@@ -148482,7 +148482,7 @@
    "pixeles": 559,
    "ha": 5.59,
    "ndvi_ref": 0.734,
-   "ndvi_actual": 0.259,
+   "ndvi_actual": 0.261,
    "obs_actual": 20,
    "centro": [
     43.11994,
@@ -178572,7 +178572,7 @@
    "pixeles": 107,
    "ha": 1.07,
    "ndvi_ref": 0.645,
-   "ndvi_actual": 0.326,
+   "ndvi_actual": 0.33,
    "obs_actual": 19,
    "centro": [
     42.83971,
@@ -180386,7 +180386,7 @@
   },
   {
    "id": "CF-202610-092",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-10",
    "ultima": "2026-11",
    "meses": [
@@ -180402,12 +180402,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-07",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 37,
    "ha": 0.51,
    "ndvi_ref": 0.761,
-   "ndvi_actual": 0.168,
+   "ndvi_actual": 0.667,
    "obs_actual": 14,
    "centro": [
     42.83858,
@@ -240563,7 +240569,7 @@
    "pixeles": 41,
    "ha": 0.41,
    "ndvi_ref": 0.894,
-   "ndvi_actual": 0.302,
+   "ndvi_actual": 0.305,
    "obs_actual": 16,
    "centro": [
     43.23377,
@@ -273408,7 +273414,7 @@
    "pixeles": 4640,
    "ha": 46.4,
    "ndvi_ref": 0.692,
-   "ndvi_actual": 0.278,
+   "ndvi_actual": 0.291,
    "obs_actual": 9,
    "centro": [
     42.92262,
@@ -283237,7 +283243,7 @@
    "pixeles": 565,
    "ha": 5.65,
    "ndvi_ref": 0.68,
-   "ndvi_actual": 0.281,
+   "ndvi_actual": 0.285,
    "obs_actual": 8,
    "centro": [
     42.92421,
@@ -310256,7 +310262,7 @@
    "pixeles": 69,
    "ha": 0.69,
    "ndvi_ref": 0.876,
-   "ndvi_actual": 0.297,
+   "ndvi_actual": 0.312,
    "obs_actual": 10,
    "centro": [
     43.18448,
@@ -316445,7 +316451,7 @@
    "pixeles": 55,
    "ha": 0.55,
    "ndvi_ref": 0.722,
-   "ndvi_actual": 0.302,
+   "ndvi_actual": 0.303,
    "obs_actual": 9,
    "centro": [
     43.20097,
@@ -317504,7 +317510,7 @@
    "pixeles": 52,
    "ha": 0.52,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.327,
+   "ndvi_actual": 0.324,
    "obs_actual": 8,
    "centro": [
     42.84113,
@@ -319290,7 +319296,7 @@
    "pixeles": 49,
    "ha": 0.49,
    "ndvi_ref": 0.662,
-   "ndvi_actual": 0.333,
+   "ndvi_actual": 0.334,
    "obs_actual": 8,
    "centro": [
     42.87759,
@@ -325745,7 +325751,7 @@
    "pixeles": 39,
    "ha": 0.39,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.286,
+   "ndvi_actual": 0.3,
    "obs_actual": 8,
    "centro": [
     42.92464,
@@ -350195,16 +350201,16 @@
     "2026-12"
    ],
    "pixeles_zona": 23154169,
-   "pixeles_evaluables": 19909984,
+   "pixeles_evaluables": 19911271,
    "fraccion_evaluable": 0.86,
    "pixeles_agua_previa": 866527,
    "meses_agua": 24,
-   "pixeles_candidatos": 44843,
+   "pixeles_candidatos": 44492,
    "cambios": 356,
-   "ha_cambios": 343.7
+   "ha_cambios": 341.9
   }
  },
  "expedientes_desde": "2018-01-02",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-06T16:39:47+00:00"
+ "actualizado": "2026-12-07T20:48:50+00:00"
 }

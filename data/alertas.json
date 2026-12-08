@@ -207044,7 +207044,7 @@
     "2026-12"
    ],
    "pixeles_zona": 14699109,
-   "pixeles_evaluables": 9601638,
+   "pixeles_evaluables": 9601640,
    "fraccion_evaluable": 0.653,
    "pixeles_agua_previa": 697825,
    "meses_agua": 24,
@@ -207055,5 +207055,5 @@
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-07T20:45:57+00:00"
+ "actualizado": "2026-12-08T19:32:49+00:00"
 }

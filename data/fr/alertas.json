@@ -178572,7 +178572,7 @@
    "pixeles": 107,
    "ha": 1.07,
    "ndvi_ref": 0.645,
-   "ndvi_actual": 0.33,
+   "ndvi_actual": 0.331,
    "obs_actual": 19,
    "centro": [
     42.83971,
@@ -250687,7 +250687,7 @@
   },
   {
    "id": "CF-202611-148",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -250698,12 +250698,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-08",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 29,
    "ha": 0.29,
    "ndvi_ref": 0.668,
-   "ndvi_actual": 0.328,
+   "ndvi_actual": 0.509,
    "obs_actual": 13,
    "centro": [
     43.11995,
@@ -273414,7 +273420,7 @@
    "pixeles": 4640,
    "ha": 46.4,
    "ndvi_ref": 0.692,
-   "ndvi_actual": 0.291,
+   "ndvi_actual": 0.293,
    "obs_actual": 9,
    "centro": [
     42.92262,
@@ -286392,7 +286398,7 @@
    "pixeles": 437,
    "ha": 4.37,
    "ndvi_ref": 0.858,
-   "ndvi_actual": 0.318,
+   "ndvi_actual": 0.326,
    "obs_actual": 7,
    "centro": [
     43.18471,
@@ -297671,7 +297677,7 @@
    "pixeles": 164,
    "ha": 1.64,
    "ndvi_ref": 0.728,
-   "ndvi_actual": 0.33,
+   "ndvi_actual": 0.333,
    "obs_actual": 10,
    "centro": [
     43.23572,
@@ -317510,7 +317516,7 @@
    "pixeles": 52,
    "ha": 0.52,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.324,
+   "ndvi_actual": 0.325,
    "obs_actual": 8,
    "centro": [
     42.84113,
@@ -325751,7 +325757,7 @@
    "pixeles": 39,
    "ha": 0.39,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.3,
+   "ndvi_actual": 0.302,
    "obs_actual": 8,
    "centro": [
     42.92464,
@@ -339489,7 +339495,7 @@
    "pixeles": 25,
    "ha": 0.25,
    "ndvi_ref": 0.818,
-   "ndvi_actual": 0.324,
+   "ndvi_actual": 0.325,
    "obs_actual": 10,
    "centro": [
     43.23948,
@@ -345689,7 +345695,7 @@
    "pixeles": 21,
    "ha": 0.21,
    "ndvi_ref": 0.902,
-   "ndvi_actual": 0.233,
+   "ndvi_actual": 0.24,
    "obs_actual": 4,
    "centro": [
     43.10646,
@@ -349950,6 +349956,840 @@
    "cruce": "sin_expediente",
    "expedientes": [],
    "expedientes_municipio": 1
+  },
+  {
+   "id": "CF-202612-279",
+   "estado": "provisional",
+   "primera": "2026-12",
+   "ultima": "2026-12",
+   "meses": [
+    "2026-12"
+   ],
+   "detectada": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "estado": "provisional"
+    }
+   ],
+   "pixeles": 48,
+   "ha": 0.48,
+   "ndvi_ref": 0.923,
+   "ndvi_actual": 0.118,
+   "obs_actual": 3,
+   "centro": [
+    43.06396,
+    -1.07246
+   ],
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -1.072572,
+        43.064137
+       ],
+       [
+        -1.072567,
+        43.064317
+       ],
+       [
+        -1.072076,
+        43.064309
+       ],
+       [
+        -1.072093,
+        43.063769
+       ],
+       [
+        -1.072338,
+        43.063773
+       ],
+       [
+        -1.072344,
+        43.063593
+       ],
+       [
+        -1.072835,
+        43.063602
+       ],
+       [
+        -1.072818,
+        43.064142
+       ],
+       [
+        -1.072572,
+        43.064137
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -1.073309,
+        43.06415
+       ],
+       [
+        -1.073303,
+        43.06433
+       ],
+       [
+        -1.072812,
+        43.064322
+       ],
+       [
+        -1.072818,
+        43.064142
+       ],
+       [
+        -1.073309,
+        43.06415
+       ]
+      ]
+     ]
+    ]
+   },
+   "espacios": [
+    {
+     "codigo": "FR7200751",
+     "nombre": "Montagnes du Pic des Escaliers",
+     "tipo": "ZSC"
+    },
+    {
+     "codigo": "FR7212005",
+     "nombre": "Haute Soule : forêt d'Iraty, Orgambidexka et Pic des Escaliers",
+     "tipo": "ZPS"
+    }
+   ],
+   "municipios": [
+    "Mendive"
+   ],
+   "ultima_vegetacion": "2026-08",
+   "reconstruida": false,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.717,
+    "mndwi": -0.516,
+    "nbr": 0.443,
+    "bsi": -0.126,
+    "nir": 0.391,
+    "swir22": 0.146,
+    "brillo": 0.066
+   },
+   "indices_despues": {
+    "ndvi": 0.08,
+    "mndwi": -0.147,
+    "nbr": -0.038,
+    "bsi": 0.046,
+    "nir": 0.637,
+    "swir22": 0.687,
+    "brillo": 0.514
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-12-08",
+   "foto_antes": "chips/CF-202612-279_antes.jpg",
+   "foto_despues": "chips/CF-202612-279_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación",
+   "parcelas": [
+    {
+     "refcat": "643790000D0040",
+     "municipio": "64379",
+     "municipio_nombre": "Mendive",
+     "prefixe": "000",
+     "section": "D",
+     "numero": 40,
+     "ha_parcela": 207.68,
+     "ha_alerta": 0.48
+    }
+   ],
+   "n_parcelas": 1,
+   "fraccion_parcelada": 1.0,
+   "catastro_fecha": "2026-09-01",
+   "parcelas_px": 48,
+   "rpg": {
+    "anio": 2025,
+    "fraccion": 1.0,
+    "codigo": "SPH",
+    "libelle": "Prairie avec herbe prédominante et ressources fourragères ligneuses présentes",
+    "groupe": "Estives et landes",
+    "pradera_permanente": true,
+    "uso": "pradera_permanente"
+   },
+   "cruce": "sin_expediente",
+   "expedientes": [],
+   "expedientes_municipio": 4
+  },
+  {
+   "id": "CF-202612-280",
+   "estado": "provisional",
+   "primera": "2026-12",
+   "ultima": "2026-12",
+   "meses": [
+    "2026-12"
+   ],
+   "detectada": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "estado": "provisional"
+    }
+   ],
+   "pixeles": 41,
+   "ha": 0.41,
+   "ndvi_ref": 0.94,
+   "ndvi_actual": 0.271,
+   "obs_actual": 3,
+   "centro": [
+    43.05453,
+    -0.58736
+   ],
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -0.58711,
+        43.054747
+       ],
+       [
+        -0.587103,
+        43.054927
+       ],
+       [
+        -0.586858,
+        43.054922
+       ],
+       [
+        -0.586861,
+        43.054832
+       ],
+       [
+        -0.586984,
+        43.054835
+       ],
+       [
+        -0.586988,
+        43.054745
+       ],
+       [
+        -0.586865,
+        43.054742
+       ],
+       [
+        -0.586872,
+        43.054562
+       ],
+       [
+        -0.587117,
+        43.054567
+       ],
+       [
+        -0.587124,
+        43.054387
+       ],
+       [
+        -0.587247,
+        43.05439
+       ],
+       [
+        -0.587244,
+        43.05448
+       ],
+       [
+        -0.587366,
+        43.054482
+       ],
+       [
+        -0.58737,
+        43.054393
+       ],
+       [
+        -0.587492,
+        43.054395
+       ],
+       [
+        -0.587496,
+        43.054305
+       ],
+       [
+        -0.587128,
+        43.054297
+       ],
+       [
+        -0.587131,
+        43.054207
+       ],
+       [
+        -0.587377,
+        43.054213
+       ],
+       [
+        -0.587384,
+        43.054033
+       ],
+       [
+        -0.587629,
+        43.054038
+       ],
+       [
+        -0.587622,
+        43.054218
+       ],
+       [
+        -0.587868,
+        43.054223
+       ],
+       [
+        -0.587861,
+        43.054403
+       ],
+       [
+        -0.587615,
+        43.054398
+       ],
+       [
+        -0.587608,
+        43.054578
+       ],
+       [
+        -0.587731,
+        43.05458
+       ],
+       [
+        -0.587724,
+        43.05476
+       ],
+       [
+        -0.58711,
+        43.054747
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -0.588092,
+        43.054768
+       ],
+       [
+        -0.588085,
+        43.054948
+       ],
+       [
+        -0.587962,
+        43.054945
+       ],
+       [
+        -0.587966,
+        43.054855
+       ],
+       [
+        -0.58772,
+        43.05485
+       ],
+       [
+        -0.587724,
+        43.05476
+       ],
+       [
+        -0.588092,
+        43.054768
+       ]
+      ]
+     ]
+    ]
+   },
+   "espacios": [
+    {
+     "codigo": "FR7200745",
+     "nombre": "Massif du Montagnon",
+     "tipo": "ZSC"
+    }
+   ],
+   "municipios": [
+    "Sarrance"
+   ],
+   "ultima_vegetacion": "2026-09",
+   "reconstruida": false,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.88,
+    "mndwi": -0.651,
+    "nbr": 0.515,
+    "bsi": -0.18,
+    "nir": 0.364,
+    "swir22": 0.11,
+    "brillo": 0.027
+   },
+   "indices_despues": {
+    "ndvi": 0.079,
+    "mndwi": -0.113,
+    "nbr": 0.04,
+    "bsi": 0.026,
+    "nir": 0.784,
+    "swir22": 0.693,
+    "brillo": 0.635
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-12-08",
+   "foto_antes": "chips/CF-202612-280_antes.jpg",
+   "foto_despues": "chips/CF-202612-280_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación",
+   "parcelas": [
+    {
+     "refcat": "645060000B0270",
+     "municipio": "64506",
+     "municipio_nombre": "Sarrance",
+     "prefixe": "000",
+     "section": "B",
+     "numero": 270,
+     "ha_parcela": 28.97,
+     "ha_alerta": 0.41
+    }
+   ],
+   "n_parcelas": 1,
+   "fraccion_parcelada": 1.0,
+   "catastro_fecha": "2026-09-01",
+   "parcelas_px": 41,
+   "rpg": {
+    "anio": 2025,
+    "fraccion": 0.0,
+    "uso": "sin_declarar"
+   },
+   "cruce": "sin_expediente",
+   "expedientes": [],
+   "expedientes_municipio": 6
+  },
+  {
+   "id": "CF-202612-281",
+   "estado": "provisional",
+   "primera": "2026-12",
+   "ultima": "2026-12",
+   "meses": [
+    "2026-12"
+   ],
+   "detectada": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "estado": "provisional"
+    }
+   ],
+   "pixeles": 22,
+   "ha": 0.22,
+   "ndvi_ref": 0.934,
+   "ndvi_actual": 0.183,
+   "obs_actual": 3,
+   "centro": [
+    43.06367,
+    -0.58332
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.58356,
+       43.063857
+      ],
+      [
+       -0.583574,
+       43.063497
+      ],
+      [
+       -0.583329,
+       43.063492
+      ],
+      [
+       -0.583336,
+       43.063312
+      ],
+      [
+       -0.582968,
+       43.063304
+      ],
+      [
+       -0.58296,
+       43.063484
+      ],
+      [
+       -0.583083,
+       43.063487
+      ],
+      [
+       -0.583069,
+       43.063846
+      ],
+      [
+       -0.58356,
+       43.063857
+      ]
+     ]
+    ]
+   },
+   "espacios": [
+    {
+     "codigo": "FR7200745",
+     "nombre": "Massif du Montagnon",
+     "tipo": "ZSC"
+    }
+   ],
+   "municipios": [
+    "Sarrance"
+   ],
+   "ultima_vegetacion": "2026-09",
+   "reconstruida": false,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "indices_antes": {
+    "ndvi": 0.999,
+    "mndwi": -0.726,
+    "nbr": 0.66,
+    "bsi": -0.404,
+    "nir": 0.17,
+    "swir22": 0.036,
+    "brillo": 0.007
+   },
+   "indices_despues": {
+    "ndvi": 0.055,
+    "mndwi": -0.051,
+    "nbr": 0.089,
+    "bsi": -0.0,
+    "nir": 1.025,
+    "swir22": 0.807,
+    "brillo": 0.89
+   },
+   "fecha_antes": "2025-10-06",
+   "fecha_despues": "2026-12-08",
+   "foto_antes": "chips/CF-202612-281_antes.jpg",
+   "foto_despues": "chips/CF-202612-281_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación",
+   "parcelas": [
+    {
+     "refcat": "645060000B0036",
+     "municipio": "64506",
+     "municipio_nombre": "Sarrance",
+     "prefixe": "000",
+     "section": "B",
+     "numero": 36,
+     "ha_parcela": 125.72,
+     "ha_alerta": 0.22
+    }
+   ],
+   "n_parcelas": 1,
+   "fraccion_parcelada": 1.0,
+   "catastro_fecha": "2026-09-01",
+   "parcelas_px": 22,
+   "rpg": {
+    "anio": 2025,
+    "fraccion": 0.0,
+    "uso": "sin_declarar"
+   },
+   "cruce": "sin_expediente",
+   "expedientes": [],
+   "expedientes_municipio": 6
+  },
+  {
+   "id": "CF-202612-282",
+   "estado": "provisional",
+   "primera": "2026-12",
+   "ultima": "2026-12",
+   "meses": [
+    "2026-12"
+   ],
+   "detectada": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "estado": "provisional"
+    }
+   ],
+   "pixeles": 22,
+   "ha": 0.22,
+   "ndvi_ref": 0.659,
+   "ndvi_actual": 0.175,
+   "obs_actual": 3,
+   "centro": [
+    43.0549,
+    -0.59017
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.590041,
+       43.055169
+      ],
+      [
+       -0.590044,
+       43.055079
+      ],
+      [
+       -0.59029,
+       43.055084
+      ],
+      [
+       -0.590293,
+       43.054994
+      ],
+      [
+       -0.590538,
+       43.055
+      ],
+      [
+       -0.590553,
+       43.05464
+      ],
+      [
+       -0.590307,
+       43.054635
+      ],
+      [
+       -0.5903,
+       43.054814
+      ],
+      [
+       -0.589809,
+       43.054804
+      ],
+      [
+       -0.589802,
+       43.054984
+      ],
+      [
+       -0.58968,
+       43.054981
+      ],
+      [
+       -0.589676,
+       43.055071
+      ],
+      [
+       -0.589921,
+       43.055077
+      ],
+      [
+       -0.589918,
+       43.055167
+      ],
+      [
+       -0.590041,
+       43.055169
+      ]
+     ]
+    ]
+   },
+   "espacios": [
+    {
+     "codigo": "FR7200745",
+     "nombre": "Massif du Montagnon",
+     "tipo": "ZSC"
+    }
+   ],
+   "municipios": [
+    "Sarrance"
+   ],
+   "ultima_vegetacion": "2026-09",
+   "reconstruida": false,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "suelo",
+   "indices_antes": {
+    "ndvi": 0.743,
+    "mndwi": -0.532,
+    "nbr": 0.476,
+    "bsi": -0.133,
+    "nir": 0.483,
+    "swir22": 0.204,
+    "brillo": 0.068
+   },
+   "indices_despues": {
+    "ndvi": 0.101,
+    "mndwi": -0.206,
+    "nbr": -0.043,
+    "bsi": 0.074,
+    "nir": 1.14,
+    "swir22": 1.227,
+    "brillo": 0.832
+   },
+   "fecha_antes": "2025-10-01",
+   "fecha_despues": "2026-12-08",
+   "foto_antes": "chips/CF-202612-282_antes.jpg",
+   "foto_despues": "chips/CF-202612-282_despues.jpg",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Suelo desnudo o movimiento de tierras",
+   "parcelas": [
+    {
+     "refcat": "645060000B0270",
+     "municipio": "64506",
+     "municipio_nombre": "Sarrance",
+     "prefixe": "000",
+     "section": "B",
+     "numero": 270,
+     "ha_parcela": 28.97,
+     "ha_alerta": 0.22
+    }
+   ],
+   "n_parcelas": 1,
+   "fraccion_parcelada": 1.0,
+   "catastro_fecha": "2026-09-01",
+   "parcelas_px": 22,
+   "rpg": {
+    "anio": 2025,
+    "fraccion": 0.0,
+    "uso": "sin_declarar"
+   },
+   "cruce": "sin_expediente",
+   "expedientes": [],
+   "expedientes_municipio": 6
+  },
+  {
+   "id": "CF-202612-283",
+   "estado": "provisional",
+   "primera": "2026-12",
+   "ultima": "2026-12",
+   "meses": [
+    "2026-12"
+   ],
+   "detectada": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "estado": "provisional"
+    }
+   ],
+   "pixeles": 20,
+   "ha": 0.2,
+   "ndvi_ref": 0.7,
+   "ndvi_actual": 0.303,
+   "obs_actual": 3,
+   "centro": [
+    43.06454,
+    -1.06986
+   ],
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -1.069609,
+        43.064628
+       ],
+       [
+        -1.069615,
+        43.064448
+       ],
+       [
+        -1.069861,
+        43.064452
+       ],
+       [
+        -1.069866,
+        43.064272
+       ],
+       [
+        -1.070112,
+        43.064276
+       ],
+       [
+        -1.0701,
+        43.064636
+       ],
+       [
+        -1.069609,
+        43.064628
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -1.070591,
+        43.064644
+       ],
+       [
+        -1.070586,
+        43.064824
+       ],
+       [
+        -1.070095,
+        43.064816
+       ],
+       [
+        -1.0701,
+        43.064636
+       ],
+       [
+        -1.070591,
+        43.064644
+       ]
+      ]
+     ]
+    ]
+   },
+   "espacios": [
+    {
+     "codigo": "FR7200751",
+     "nombre": "Montagnes du Pic des Escaliers",
+     "tipo": "ZSC"
+    },
+    {
+     "codigo": "FR7212005",
+     "nombre": "Haute Soule : forêt d'Iraty, Orgambidexka et Pic des Escaliers",
+     "tipo": "ZPS"
+    }
+   ],
+   "municipios": [
+    "Mendive"
+   ],
+   "ultima_vegetacion": "2026-07",
+   "reconstruida": false,
+   "cubierta_previa": null,
+   "analisis_v": 2,
+   "clase": "vegetacion",
+   "clase_nota": "sin escena despejada para las fotos",
+   "ventana_fotos": "2026-12",
+   "clase_nombre": "Pérdida de vegetación",
+   "parcelas": [
+    {
+     "refcat": "643790000D0040",
+     "municipio": "64379",
+     "municipio_nombre": "Mendive",
+     "prefixe": "000",
+     "section": "D",
+     "numero": 40,
+     "ha_parcela": 207.68,
+     "ha_alerta": 0.2
+    }
+   ],
+   "n_parcelas": 1,
+   "fraccion_parcelada": 1.0,
+   "catastro_fecha": "2026-09-01",
+   "parcelas_px": 20,
+   "rpg": {
+    "anio": 2025,
+    "fraccion": 1.0,
+    "codigo": "SPH",
+    "libelle": "Prairie avec herbe prédominante et ressources fourragères ligneuses présentes",
+    "groupe": "Estives et landes",
+    "pradera_permanente": true,
+    "uso": "pradera_permanente"
+   },
+   "cruce": "sin_expediente",
+   "expedientes": [],
+   "expedientes_municipio": 4
   }
  ],
  "ejecuciones": {
@@ -350201,16 +351041,16 @@
     "2026-12"
    ],
    "pixeles_zona": 23154169,
-   "pixeles_evaluables": 19911271,
+   "pixeles_evaluables": 19921450,
    "fraccion_evaluable": 0.86,
    "pixeles_agua_previa": 866527,
    "meses_agua": 24,
-   "pixeles_candidatos": 44492,
-   "cambios": 356,
-   "ha_cambios": 341.9
+   "pixeles_candidatos": 44314,
+   "cambios": 359,
+   "ha_cambios": 340.1
   }
  },
  "expedientes_desde": "2018-01-02",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-07T20:48:50+00:00"
+ "actualizado": "2026-12-08T19:38:05+00:00"
 }

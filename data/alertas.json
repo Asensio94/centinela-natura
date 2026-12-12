@@ -122112,7 +122112,7 @@
    "pixeles": 188,
    "ha": 1.88,
    "ndvi_ref": 0.774,
-   "ndvi_actual": 0.32,
+   "ndvi_actual": 0.319,
    "obs_actual": 4,
    "centro": [
     43.13874,
@@ -147200,7 +147200,7 @@
    "id": "CN-202604-019",
    "estado": "confirmada",
    "primera": "2026-04",
-   "ultima": "2026-10",
+   "ultima": "2026-12",
    "meses": [
     "2026-04",
     "2026-05",
@@ -147208,7 +147208,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-12"
    ],
    "detectada": "2026-04-30",
    "historial": [
@@ -147229,7 +147230,7 @@
    "pixeles": 574,
    "ha": 5.74,
    "ndvi_ref": 0.634,
-   "ndvi_actual": 0.308,
+   "ndvi_actual": 0.185,
    "obs_actual": 5,
    "centro": [
     43.24573,
@@ -155933,13 +155934,14 @@
    "id": "CN-202605-006",
    "estado": "confirmada",
    "primera": "2026-05",
-   "ultima": "2026-09",
+   "ultima": "2026-12",
    "meses": [
     "2026-05",
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-12"
    ],
    "detectada": "2026-05-31",
    "historial": [
@@ -155960,7 +155962,7 @@
    "pixeles": 181,
    "ha": 1.81,
    "ndvi_ref": 0.686,
-   "ndvi_actual": 0.31,
+   "ndvi_actual": 0.216,
    "obs_actual": 4,
    "centro": [
     43.24639,
@@ -170502,7 +170504,7 @@
    "pixeles": 204,
    "ha": 2.04,
    "ndvi_ref": 0.835,
-   "ndvi_actual": 0.275,
+   "ndvi_actual": 0.276,
    "obs_actual": 17,
    "centro": [
     43.16023,
@@ -207044,16 +207046,16 @@
     "2026-12"
    ],
    "pixeles_zona": 14699109,
-   "pixeles_evaluables": 9601761,
+   "pixeles_evaluables": 9602203,
    "fraccion_evaluable": 0.653,
    "pixeles_agua_previa": 697825,
    "meses_agua": 24,
-   "pixeles_candidatos": 5090,
-   "cambios": 32,
-   "ha_cambios": 33.1
+   "pixeles_candidatos": 5146,
+   "cambios": 34,
+   "ha_cambios": 33.6
   }
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-11T00:01:14+00:00"
+ "actualizado": "2026-12-12T00:28:10+00:00"
 }

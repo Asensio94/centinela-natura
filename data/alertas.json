@@ -122112,7 +122112,7 @@
    "pixeles": 188,
    "ha": 1.88,
    "ndvi_ref": 0.774,
-   "ndvi_actual": 0.319,
+   "ndvi_actual": 0.322,
    "obs_actual": 4,
    "centro": [
     43.13874,
@@ -170199,7 +170199,7 @@
    "pixeles": 67,
    "ha": 0.67,
    "ndvi_ref": 0.733,
-   "ndvi_actual": 0.261,
+   "ndvi_actual": 0.263,
    "obs_actual": 13,
    "centro": [
     43.081,
@@ -170504,7 +170504,7 @@
    "pixeles": 204,
    "ha": 2.04,
    "ndvi_ref": 0.835,
-   "ndvi_actual": 0.276,
+   "ndvi_actual": 0.277,
    "obs_actual": 17,
    "centro": [
     43.16023,
@@ -175634,7 +175634,7 @@
    "pixeles": 274,
    "ha": 2.74,
    "ndvi_ref": 0.694,
-   "ndvi_actual": 0.328,
+   "ndvi_actual": 0.329,
    "obs_actual": 16,
    "centro": [
     43.20963,
@@ -177858,7 +177858,7 @@
    "pixeles": 63,
    "ha": 0.73,
    "ndvi_ref": 0.777,
-   "ndvi_actual": 0.322,
+   "ndvi_actual": 0.325,
    "obs_actual": 15,
    "centro": [
     43.21077,
@@ -178292,7 +178292,7 @@
    "pixeles": 45,
    "ha": 0.48,
    "ndvi_ref": 0.722,
-   "ndvi_actual": 0.332,
+   "ndvi_actual": 0.335,
    "obs_actual": 16,
    "centro": [
     43.20984,
@@ -180362,7 +180362,7 @@
    "pixeles": 185,
    "ha": 1.85,
    "ndvi_ref": 0.811,
-   "ndvi_actual": 0.327,
+   "ndvi_actual": 0.329,
    "obs_actual": 13,
    "centro": [
     43.08133,
@@ -181234,7 +181234,7 @@
    "pixeles": 845,
    "ha": 8.45,
    "ndvi_ref": 0.802,
-   "ndvi_actual": 0.303,
+   "ndvi_actual": 0.306,
    "obs_actual": 15,
    "centro": [
     43.08849,
@@ -202010,7 +202010,7 @@
    "pixeles": 34,
    "ha": 0.34,
    "ndvi_ref": 0.747,
-   "ndvi_actual": 0.179,
+   "ndvi_actual": 0.18,
    "obs_actual": 13,
    "centro": [
     43.41781,
@@ -205001,7 +205001,7 @@
    "pixeles": 56,
    "ha": 0.56,
    "ndvi_ref": 0.736,
-   "ndvi_actual": 0.331,
+   "ndvi_actual": 0.337,
    "obs_actual": 7,
    "centro": [
     43.09978,
@@ -207046,16 +207046,16 @@
     "2026-12"
    ],
    "pixeles_zona": 14699109,
-   "pixeles_evaluables": 9602203,
+   "pixeles_evaluables": 9604637,
    "fraccion_evaluable": 0.653,
    "pixeles_agua_previa": 697825,
    "meses_agua": 24,
-   "pixeles_candidatos": 5146,
-   "cambios": 34,
-   "ha_cambios": 33.6
+   "pixeles_candidatos": 4750,
+   "cambios": 35,
+   "ha_cambios": 32.3
   }
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-12T23:03:58+00:00"
+ "actualizado": "2026-12-13T22:50:37+00:00"
 }

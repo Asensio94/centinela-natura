@@ -196744,7 +196744,7 @@
    "pixeles": 811,
    "ha": 8.11,
    "ndvi_ref": 0.841,
-   "ndvi_actual": 0.289,
+   "ndvi_actual": 0.31,
    "obs_actual": 11,
    "centro": [
     43.52458,
@@ -355855,5 +355855,5 @@
  },
  "expedientes_desde": "2018-01-02",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-13T22:59:11+00:00"
+ "actualizado": "2026-12-15T03:41:43+00:00"
 }

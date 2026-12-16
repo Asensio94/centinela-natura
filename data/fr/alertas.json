@@ -571,7 +571,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 134,
+   "expedientes_municipio": 138,
    "cubierta_previa": {
     "codigo": "121",
     "nombre": "zona industrial o comercial"
@@ -1512,7 +1512,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 28,
+   "expedientes_municipio": 29,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -2375,7 +2375,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 32,
    "parcelas": [
     {
      "refcat": "64198000AM0814",
@@ -2841,7 +2841,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 10,
+   "expedientes_municipio": 11,
    "parcelas": [
     {
      "refcat": "64110000AH0095",
@@ -5773,7 +5773,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "parcelas": [
     {
      "refcat": "645420000C0128",
@@ -6874,7 +6874,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 125,
+   "expedientes_municipio": 129,
    "cubierta_previa": {
     "codigo": "121",
     "nombre": "zona industrial o comercial"
@@ -7026,7 +7026,7 @@
    "pixeles": 142,
    "ha": 1.53,
    "ndvi_ref": 0.802,
-   "ndvi_actual": 0.202,
+   "ndvi_actual": 0.213,
    "obs_actual": 17,
    "centro": [
     43.2432,
@@ -7513,7 +7513,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 58,
+   "expedientes_municipio": 60,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -8476,7 +8476,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 58,
+   "expedientes_municipio": 60,
    "unidas": [
     "CF-202511-007"
    ],
@@ -10335,7 +10335,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 28,
+   "expedientes_municipio": 29,
    "parcelas": [
     {
      "refcat": "64005000AB0041",
@@ -11473,7 +11473,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 34,
+   "expedientes_municipio": 35,
    "parcelas": [
     {
      "refcat": "644360000A0213",
@@ -11977,7 +11977,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 50,
+   "expedientes_municipio": 52,
    "parcelas": [
     {
      "refcat": "642790000D1029",
@@ -13309,7 +13309,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 36,
+   "expedientes_municipio": 35,
    "parcelas": [
     {
      "refcat": "64320000BO0001",
@@ -13667,7 +13667,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 119,
+   "expedientes_municipio": 121,
    "parcelas": [
     {
      "refcat": "645450000K0178",
@@ -14763,7 +14763,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 36,
+   "expedientes_municipio": 35,
    "parcelas": [
     {
      "refcat": "64320000BO0001",
@@ -15079,7 +15079,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 36,
+   "expedientes_municipio": 35,
    "parcelas": [
     {
      "refcat": "64320000BV0075",
@@ -15984,7 +15984,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 125,
+   "expedientes_municipio": 127,
    "parcelas": [
     {
      "refcat": "64430497ZE0059",
@@ -16551,7 +16551,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 53,
+   "expedientes_municipio": 52,
    "parcelas": [
     {
      "refcat": "644990000E0344",
@@ -16672,7 +16672,7 @@
    "pixeles": 223,
    "ha": 2.23,
    "ndvi_ref": 0.696,
-   "ndvi_actual": 0.342,
+   "ndvi_actual": 0.329,
    "obs_actual": 9,
    "centro": [
     43.33804,
@@ -17054,7 +17054,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 122,
+   "expedientes_municipio": 126,
    "parcelas": [
     {
      "refcat": "64335000AR0543",
@@ -17827,7 +17827,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100,
+   "expedientes_municipio": 101,
    "parcelas": [
     {
      "refcat": "64547000ZK0018",
@@ -18781,7 +18781,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 122,
+   "expedientes_municipio": 126,
    "cubierta_previa": {
     "codigo": "121",
     "nombre": "zona industrial o comercial"
@@ -19348,7 +19348,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 81,
+   "expedientes_municipio": 80,
    "parcelas": [
     {
      "refcat": "64160000BB0009",
@@ -20875,7 +20875,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 36,
+   "expedientes_municipio": 35,
    "parcelas": [
     {
      "refcat": "64320000BY0026",
@@ -20970,7 +20970,7 @@
    "pixeles": 144,
    "ha": 1.44,
    "ndvi_ref": 0.813,
-   "ndvi_actual": 0.329,
+   "ndvi_actual": 0.33,
    "obs_actual": 11,
    "centro": [
     43.47542,
@@ -21518,7 +21518,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 140,
+   "expedientes_municipio": 143,
    "unidas": [
     "CF-202601-022"
    ],
@@ -22537,7 +22537,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 95,
+   "expedientes_municipio": 101,
    "parcelas": [
     {
      "refcat": "64558000ZA0102",
@@ -23047,7 +23047,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 36,
+   "expedientes_municipio": 35,
    "parcelas": [
     {
      "refcat": "64320000BY0026",
@@ -23507,7 +23507,7 @@
    "analisis_v": null,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 125,
+   "expedientes_municipio": 127,
    "parcelas": [
     {
      "refcat": "644304970B0316",
@@ -24570,7 +24570,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9,
+   "expedientes_municipio": 10,
    "parcelas": [
     {
      "refcat": "64255000AS0031",
@@ -25175,7 +25175,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 95,
+   "expedientes_municipio": 101,
    "parcelas": [
     {
      "refcat": "64558000ZA0095",
@@ -25900,7 +25900,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 95,
+   "expedientes_municipio": 101,
    "parcelas": [
     {
      "refcat": "64558000ZA0094",
@@ -27076,7 +27076,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 37,
+   "expedientes_municipio": 39,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -28844,7 +28844,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 125,
+   "expedientes_municipio": 127,
    "parcelas": [
     {
      "refcat": "64312000ZA0037",
@@ -29088,7 +29088,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 123,
+   "expedientes_municipio": 125,
    "parcelas": [
     {
      "refcat": "64430497ZE0014",
@@ -29147,7 +29147,7 @@
    "pixeles": 190,
    "ha": 2.29,
    "ndvi_ref": 0.776,
-   "ndvi_actual": 0.22,
+   "ndvi_actual": 0.219,
    "obs_actual": 9,
    "centro": [
     43.32611,
@@ -30195,7 +30195,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "cubierta_previa": {
     "codigo": "311",
     "nombre": "bosque de frondosas"
@@ -30562,7 +30562,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 123,
+   "expedientes_municipio": 125,
    "parcelas": [
     {
      "refcat": "644304970A1398",
@@ -30764,7 +30764,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 23,
+   "expedientes_municipio": 22,
    "parcelas": [
     {
      "refcat": "643530000E0126",
@@ -31969,7 +31969,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 31,
    "parcelas": [
     {
      "refcat": "64198000ZH0029",
@@ -32246,7 +32246,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6,
+   "expedientes_municipio": 7,
    "parcelas": [
     {
      "refcat": "642630000A0833",
@@ -32971,7 +32971,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 31,
    "unidas": [
     "CF-202602-032"
    ],
@@ -33233,7 +33233,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9,
+   "expedientes_municipio": 10,
    "parcelas": [
     {
      "refcat": "64255000AS0006",
@@ -33618,7 +33618,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6,
+   "expedientes_municipio": 7,
    "parcelas": [
     {
      "refcat": "642630000A0218",
@@ -35385,7 +35385,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 123,
+   "expedientes_municipio": 125,
    "parcelas": [
     {
      "refcat": "644300000D0235",
@@ -36012,7 +36012,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 53,
+   "expedientes_municipio": 55,
    "parcelas": [
     {
      "refcat": "64067000ZH0026",
@@ -36697,7 +36697,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 23,
    "parcelas": [
     {
      "refcat": "644900000H0172",
@@ -37774,7 +37774,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 36,
+   "expedientes_municipio": 35,
    "parcelas": [
     {
      "refcat": "64320000CI0001",
@@ -41287,7 +41287,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 50,
+   "expedientes_municipio": 49,
    "parcelas": [
     {
      "refcat": "64094000YS0074",
@@ -42360,7 +42360,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 97,
+   "expedientes_municipio": 98,
    "parcelas": [
     {
      "refcat": "64547000ZK0018",
@@ -43631,7 +43631,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 121,
+   "expedientes_municipio": 123,
    "parcelas": [
     {
      "refcat": "64430497ZD0024",
@@ -45169,7 +45169,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 111,
+   "expedientes_municipio": 113,
    "parcelas": [
     {
      "refcat": "645450000G0090",
@@ -45710,7 +45710,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 50,
+   "expedientes_municipio": 49,
    "parcelas": [
     {
      "refcat": "64094000YL0170",
@@ -48758,7 +48758,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 121,
+   "expedientes_municipio": 123,
    "parcelas": [
     {
      "refcat": "64430497ZH0003",
@@ -50309,7 +50309,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 29,
+   "expedientes_municipio": 30,
    "parcelas": [
     {
      "refcat": "642590000F0249",
@@ -52356,7 +52356,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 29,
+   "expedientes_municipio": 30,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -52787,7 +52787,7 @@
   },
   {
    "id": "CF-202605-003",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-05",
    "ultima": "2026-11",
    "meses": [
@@ -52810,12 +52810,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 90,
    "ha": 1.0,
    "ndvi_ref": 0.665,
-   "ndvi_actual": 0.32,
+   "ndvi_actual": 0.567,
    "obs_actual": 14,
    "centro": [
     43.33957,
@@ -55257,7 +55263,7 @@
    "pixeles": 31,
    "ha": 0.33,
    "ndvi_ref": 0.735,
-   "ndvi_actual": 0.212,
+   "ndvi_actual": 0.214,
    "obs_actual": 16,
    "centro": [
     43.31875,
@@ -55567,7 +55573,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 118,
+   "expedientes_municipio": 122,
    "parcelas": [
     {
      "refcat": "64335000AP0283",
@@ -56343,7 +56349,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 37,
+   "expedientes_municipio": 38,
    "parcelas": [
     {
      "refcat": "644770000F1376",
@@ -58798,7 +58804,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 56,
+   "expedientes_municipio": 54,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -59541,7 +59547,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 23,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -60028,7 +60034,7 @@
   },
   {
    "id": "CF-202606-004",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-06",
    "ultima": "2026-11",
    "meses": [
@@ -60055,12 +60061,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 208,
    "ha": 2.08,
    "ndvi_ref": 0.737,
-   "ndvi_actual": 0.293,
+   "ndvi_actual": 0.51,
    "obs_actual": 16,
    "centro": [
     43.32209,
@@ -60413,7 +60425,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 26,
+   "expedientes_municipio": 27,
    "parcelas": [
     {
      "refcat": "64060000AC0031",
@@ -62672,7 +62684,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 23,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -63044,7 +63056,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 48,
+   "expedientes_municipio": 50,
    "parcelas": [
     {
      "refcat": "642790000C0144",
@@ -64526,7 +64538,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 53,
+   "expedientes_municipio": 55,
    "parcelas": [
     {
      "refcat": "64067000ZH0041",
@@ -64886,7 +64898,7 @@
    ],
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 34,
    "parcelas": [
     {
      "refcat": "64320000BL0023",
@@ -65402,7 +65414,7 @@
      "grupo": "resoluciones",
      "tipo": "PC",
      "etat": "2",
-     "destination": "1",
+     "destination": "2",
      "parcelas": [
       "645040000D0114"
      ]
@@ -66589,7 +66601,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6,
+   "expedientes_municipio": 7,
    "parcelas": [
     {
      "refcat": "642630000A0777",
@@ -67322,7 +67334,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25,
+   "expedientes_municipio": 26,
    "cubierta_previa": {
     "codigo": "231",
     "nombre": "prados y praderas"
@@ -68160,7 +68172,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 23,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -69357,7 +69369,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 28,
+   "expedientes_municipio": 29,
    "cubierta_previa": {
     "codigo": "324",
     "nombre": "matorral boscoso de transición"
@@ -70016,7 +70028,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 28,
+   "expedientes_municipio": 29,
    "parcelas": [
     {
      "refcat": "644360000C0539",
@@ -70419,7 +70431,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 14,
+   "expedientes_municipio": 15,
    "parcelas": [
     {
      "refcat": "645000000A0980",
@@ -71581,7 +71593,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 34,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "642730000C0653",
@@ -72009,7 +72021,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14,
+   "expedientes_municipio": 15,
    "parcelas": [
     {
      "refcat": "645000000B0887",
@@ -72510,7 +72522,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 23,
    "parcelas": [
     {
      "refcat": "64288000ZC0038",
@@ -72707,7 +72719,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 23,
    "parcelas": [
     {
      "refcat": "64288000ZD0008",
@@ -72971,7 +72983,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64198000ZH0109",
@@ -73306,7 +73318,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 10,
+   "expedientes_municipio": 9,
    "parcelas": [
     {
      "refcat": "643750000B0702",
@@ -73847,7 +73859,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 105,
+   "expedientes_municipio": 109,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -74953,7 +74965,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 26,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "64080000AA0033",
@@ -76864,7 +76876,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 39,
+   "expedientes_municipio": 38,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -77804,7 +77816,7 @@
    ],
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "parcelas": [
     {
      "refcat": "64335000AP0359",
@@ -78403,7 +78415,7 @@
    ],
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 78,
+   "expedientes_municipio": 80,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -78952,7 +78964,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 18,
    "cubierta_previa": {
     "codigo": "231",
     "nombre": "prados y praderas"
@@ -79503,7 +79515,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -79955,7 +79967,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 51,
+   "expedientes_municipio": 53,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -80520,7 +80532,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -81088,7 +81100,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 39,
+   "expedientes_municipio": 38,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -83362,7 +83374,7 @@
    ],
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -84967,7 +84979,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -85392,7 +85404,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -85742,7 +85754,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -87156,7 +87168,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 78,
+   "expedientes_municipio": 80,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -87225,7 +87237,7 @@
   },
   {
    "id": "CF-202609-021",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-09",
    "ultima": "2026-10",
    "meses": [
@@ -87241,12 +87253,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 102,
    "ha": 1.02,
    "ndvi_ref": 0.737,
-   "ndvi_actual": 0.325,
+   "ndvi_actual": 0.582,
    "obs_actual": 22,
    "centro": [
     43.35001,
@@ -87493,7 +87511,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -89249,7 +89267,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -90628,7 +90646,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "231",
     "nombre": "prados y praderas"
@@ -91540,7 +91558,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "cubierta_previa": {
     "codigo": "142",
     "nombre": "instalación deportiva"
@@ -91792,7 +91810,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -92428,7 +92446,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "231",
     "nombre": "prados y praderas"
@@ -92754,7 +92772,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "311",
     "nombre": "bosque de frondosas"
@@ -93676,7 +93694,7 @@
    ],
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 18,
    "cubierta_previa": {
     "codigo": "231",
     "nombre": "prados y praderas"
@@ -95145,7 +95163,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "parcelas": [
     {
      "refcat": "64335000AP0190",
@@ -97886,7 +97904,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000E0334",
@@ -98472,7 +98490,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0484",
@@ -98753,7 +98771,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0626",
@@ -99439,7 +99457,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "parcelas": [
     {
      "refcat": "64335000AP0021",
@@ -101627,7 +101645,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "parcelas": [
     {
      "refcat": "64061000AI0008",
@@ -102980,7 +102998,7 @@
    "pixeles": 74,
    "ha": 0.74,
    "ndvi_ref": 0.787,
-   "ndvi_actual": 0.292,
+   "ndvi_actual": 0.3,
    "obs_actual": 23,
    "centro": [
     43.47105,
@@ -103847,7 +103865,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000H0565",
@@ -104268,7 +104286,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 18,
    "parcelas": [
     {
      "refcat": "644900000I0523",
@@ -104893,7 +104911,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64198000ZI0088",
@@ -105167,7 +105185,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "parcelas": [
     {
      "refcat": "64335000AR0317",
@@ -105654,7 +105672,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64060000AC0049",
@@ -106166,7 +106184,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "642590000E0035",
@@ -106477,7 +106495,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "641240000D0122",
@@ -107057,7 +107075,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "parcelas": [
     {
      "refcat": "64061000AK0239",
@@ -108035,7 +108053,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "parcelas": [
     {
      "refcat": "645350000B0555",
@@ -108353,7 +108371,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64060000AD0035",
@@ -108648,7 +108666,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000H0395",
@@ -109105,7 +109123,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 47,
+   "expedientes_municipio": 49,
    "parcelas": [
     {
      "refcat": "64448000AA0027",
@@ -109460,7 +109478,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 42,
+   "expedientes_municipio": 43,
    "parcelas": [
     {
      "refcat": "644770000D0597",
@@ -109899,7 +109917,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0529",
@@ -110935,7 +110953,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 135,
+   "expedientes_municipio": 136,
    "parcelas": [
     {
      "refcat": "64348000AK0308",
@@ -111254,7 +111272,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 46,
+   "expedientes_municipio": 48,
    "parcelas": [
     {
      "refcat": "642790000C0532",
@@ -111509,7 +111527,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000E0714",
@@ -112274,7 +112292,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 68,
+   "expedientes_municipio": 69,
    "parcelas": [
     {
      "refcat": "64393000BC0083",
@@ -112495,7 +112513,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000H0777",
@@ -113836,7 +113854,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "parcelas": [
     {
      "refcat": "64335000AP0190",
@@ -114099,7 +114117,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64060000AD0037",
@@ -114307,7 +114325,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000H1229",
@@ -114916,7 +114934,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000C1084",
@@ -115357,7 +115375,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "641240000D0121",
@@ -115733,7 +115751,7 @@
    "analisis_v": null,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000C1084",
@@ -115993,7 +116011,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 42,
+   "expedientes_municipio": 43,
    "parcelas": [
     {
      "refcat": "644770000D0018",
@@ -116869,7 +116887,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "parcelas": [
     {
      "refcat": "645350000A0036",
@@ -116982,7 +117000,7 @@
   },
   {
    "id": "CF-202609-109",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-09",
    "ultima": "2026-11",
    "meses": [
@@ -116999,12 +117017,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 34,
    "ha": 0.34,
    "ndvi_ref": 0.695,
-   "ndvi_actual": 0.302,
+   "ndvi_actual": 0.614,
    "obs_actual": 24,
    "centro": [
     43.35538,
@@ -117128,7 +117152,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "parcelas": [
     {
      "refcat": "645350000A0282",
@@ -118181,7 +118205,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0660",
@@ -118442,7 +118466,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000E0291",
@@ -118634,7 +118658,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000F1110",
@@ -119213,7 +119237,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 54,
+   "expedientes_municipio": 52,
    "parcelas": [
     {
      "refcat": "64100000AM0037",
@@ -119659,7 +119683,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "parcelas": [
     {
      "refcat": "64335000AR0312",
@@ -119892,7 +119916,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "641240000D1400",
@@ -120340,7 +120364,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000D0699",
@@ -120803,7 +120827,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 23,
    "parcelas": [
     {
      "refcat": "64288000ZC0008",
@@ -121122,7 +121146,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64060000AC0187",
@@ -121368,7 +121392,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 46,
+   "expedientes_municipio": 48,
    "parcelas": [
     {
      "refcat": "642790000C0532",
@@ -121560,7 +121584,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000D0559",
@@ -122270,7 +122294,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "parcelas": [
     {
      "refcat": "645350000A0026",
@@ -122470,7 +122494,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 68,
+   "expedientes_municipio": 69,
    "parcelas": [
     {
      "refcat": "64393000AP0366",
@@ -122743,7 +122767,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0418",
@@ -123487,7 +123511,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0531",
@@ -123800,7 +123824,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000B1190",
@@ -124466,7 +124490,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "parcelas": [
     {
      "refcat": "645350000A0369",
@@ -124772,7 +124796,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0589",
@@ -126259,7 +126283,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000F1112",
@@ -127201,7 +127225,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64198000ZI0098",
@@ -127424,7 +127448,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "641240000D1400",
@@ -129108,7 +129132,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "parcelas": [
     {
      "refcat": "645350000A0035",
@@ -129239,7 +129263,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 99,
+   "expedientes_municipio": 103,
    "parcelas": [
     {
      "refcat": "64335000AR0070",
@@ -129558,7 +129582,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "642590000E0020",
@@ -129760,7 +129784,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 29,
+   "expedientes_municipio": 30,
    "parcelas": [
     {
      "refcat": "64059000ZD0045",
@@ -129972,7 +129996,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000H0532",
@@ -130148,7 +130172,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000F1110",
@@ -131247,7 +131271,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "parcelas": [
     {
      "refcat": "64060000AD0556",
@@ -131490,7 +131514,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0782",
@@ -132913,7 +132937,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "parcelas": [
     {
      "refcat": "64061000AL0202",
@@ -133705,7 +133729,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 54,
+   "expedientes_municipio": 55,
    "parcelas": [
     {
      "refcat": "64041000AL0037",
@@ -133906,7 +133930,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 18,
    "parcelas": [
     {
      "refcat": "644900000I0726",
@@ -134111,7 +134135,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27,
+   "expedientes_municipio": 28,
    "parcelas": [
     {
      "refcat": "641240000D0121",
@@ -134278,7 +134302,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 18,
    "parcelas": [
     {
      "refcat": "644900000G1015",
@@ -134727,7 +134751,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000F0109",
@@ -135284,7 +135308,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 24,
    "parcelas": [
     {
      "refcat": "64396000BK0159",
@@ -136394,7 +136418,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 46,
+   "expedientes_municipio": 48,
    "parcelas": [
     {
      "refcat": "642790000C0651",
@@ -136633,7 +136657,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A1044",
@@ -136811,7 +136835,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 19,
+   "expedientes_municipio": 20,
    "parcelas": [
     {
      "refcat": "642750000A0167",
@@ -137007,7 +137031,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000C0364",
@@ -137225,7 +137249,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000D0464",
@@ -138233,7 +138257,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000A0134",
@@ -138472,7 +138496,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000G0192",
@@ -138633,7 +138657,7 @@
    "reconstruida": true,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 36,
    "parcelas": [
     {
      "refcat": "644770000E0707",
@@ -146459,7 +146483,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35
+   "expedientes_municipio": 34
   },
   {
    "id": "CF-202610-002",
@@ -148480,7 +148504,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35
+   "expedientes_municipio": 34
   },
   {
    "id": "CF-202610-003",
@@ -148506,7 +148530,7 @@
    "pixeles": 559,
    "ha": 5.59,
    "ndvi_ref": 0.734,
-   "ndvi_actual": 0.261,
+   "ndvi_actual": 0.262,
    "obs_actual": 20,
    "centro": [
     43.11994,
@@ -150669,7 +150693,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14
+   "expedientes_municipio": 15
   },
   {
    "id": "CF-202610-006",
@@ -151921,7 +151945,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 41
+   "expedientes_municipio": 40
   },
   {
    "id": "CF-202610-008",
@@ -152805,7 +152829,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202610-009",
@@ -153960,11 +153984,11 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14
+   "expedientes_municipio": 15
   },
   {
    "id": "CF-202610-012",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-10",
    "ultima": "2026-11",
    "meses": [
@@ -153980,12 +154004,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 143,
    "ha": 1.43,
    "ndvi_ref": 0.691,
-   "ndvi_actual": 0.301,
+   "ndvi_actual": 0.539,
    "obs_actual": 20,
    "centro": [
     43.46024,
@@ -154247,7 +154277,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 41
+   "expedientes_municipio": 40
   },
   {
    "id": "CF-202610-013",
@@ -155364,7 +155394,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202610-016",
@@ -158191,11 +158221,11 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35
+   "expedientes_municipio": 34
   },
   {
    "id": "CF-202610-022",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-10",
    "ultima": "2026-11",
    "meses": [
@@ -158211,12 +158241,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 78,
    "ha": 0.78,
    "ndvi_ref": 0.682,
-   "ndvi_actual": 0.309,
+   "ndvi_actual": 0.701,
    "obs_actual": 18,
    "centro": [
     43.47829,
@@ -158466,7 +158502,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 41
+   "expedientes_municipio": 40
   },
   {
    "id": "CF-202610-023",
@@ -159152,7 +159188,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 119
+   "expedientes_municipio": 121
   },
   {
    "id": "CF-202610-024",
@@ -160693,12 +160729,12 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "fusionada_en": "CF-202609-167"
   },
   {
    "id": "CF-202610-029",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-10",
    "ultima": "2026-10",
    "meses": [
@@ -160714,12 +160750,18 @@
      "fecha": "2026-10-16",
      "estado": "provisional",
      "motivo": "unida con CF-202610-038"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 113,
    "ha": 1.13,
    "ndvi_ref": 0.649,
-   "ndvi_actual": 0.203,
+   "ndvi_actual": 0.51,
    "obs_actual": 19,
    "centro": [
     43.40314,
@@ -161382,7 +161424,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 50
+   "expedientes_municipio": 55
   },
   {
    "id": "CF-202610-030",
@@ -162427,7 +162469,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 97
+   "expedientes_municipio": 101
   },
   {
    "id": "CF-202610-032",
@@ -162925,7 +162967,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202610-034",
@@ -163602,7 +163644,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202610-037",
@@ -163955,7 +163997,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 33
   },
   {
    "id": "CF-202610-038",
@@ -165042,7 +165084,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 19
+   "expedientes_municipio": 22
   },
   {
    "id": "CF-202610-042",
@@ -165619,7 +165661,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 77
+   "expedientes_municipio": 79
   },
   {
    "id": "CF-202610-044",
@@ -166986,7 +167028,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "unidas": [
     "CF-202610-106"
    ],
@@ -167535,7 +167577,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 33
   },
   {
    "id": "CF-202610-048",
@@ -168083,7 +168125,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27
+   "expedientes_municipio": 28
   },
   {
    "id": "CF-202610-050",
@@ -169046,7 +169088,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202610-053",
@@ -170147,7 +170189,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 106,
+   "expedientes_municipio": 108,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -171561,7 +171603,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 101,
+   "expedientes_municipio": 102,
    "cubierta_previa": {
     "codigo": "112",
     "nombre": "tejido urbano discontinuo"
@@ -174726,7 +174768,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 33,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -175295,7 +175337,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 106,
+   "expedientes_municipio": 108,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -175820,7 +175862,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 22,
+   "expedientes_municipio": 24,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -177082,7 +177124,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 45,
+   "expedientes_municipio": 47,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -178350,7 +178392,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25,
+   "expedientes_municipio": 26,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -179132,7 +179174,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "unidas": [
     "CF-202612-073"
    ],
@@ -179342,7 +179384,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14,
+   "expedientes_municipio": 15,
    "cubierta_previa": {
     "codigo": "243",
     "nombre": "terreno agrícola con vegetación natural"
@@ -179593,7 +179635,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14,
+   "expedientes_municipio": 15,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -180800,7 +180842,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35,
+   "expedientes_municipio": 34,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -181047,7 +181089,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -182593,7 +182635,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 33,
    "unidas": [
     "CF-202610-118"
    ],
@@ -182827,7 +182869,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "322",
     "nombre": "landas y matorral"
@@ -183047,7 +183089,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 106,
+   "expedientes_municipio": 108,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -183563,7 +183605,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 78,
+   "expedientes_municipio": 79,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -185007,7 +185049,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "313",
     "nombre": "bosque mixto"
@@ -185041,7 +185083,7 @@
   },
   {
    "id": "CF-202610-105",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-10",
    "ultima": "2026-10",
    "meses": [
@@ -185052,12 +185094,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 24,
    "ha": 0.24,
    "ndvi_ref": 0.637,
-   "ndvi_actual": 0.195,
+   "ndvi_actual": 0.513,
    "obs_actual": 20,
    "centro": [
     43.40556,
@@ -185304,7 +185352,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 19,
+   "expedientes_municipio": 22,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -185723,7 +185771,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -185758,7 +185806,7 @@
   },
   {
    "id": "CF-202610-107",
-   "estado": "confirmada",
+   "estado": "revertida",
    "primera": "2026-10",
    "ultima": "2026-11",
    "meses": [
@@ -185774,12 +185822,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "confirmada"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "revertida",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 28,
    "ha": 0.28,
    "ndvi_ref": 0.685,
-   "ndvi_actual": 0.329,
+   "ndvi_actual": 0.528,
    "obs_actual": 18,
    "centro": [
     43.35516,
@@ -185977,7 +186031,7 @@
   },
   {
    "id": "CF-202610-108",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-10",
    "ultima": "2026-10",
    "meses": [
@@ -185988,12 +186042,18 @@
     {
      "fecha": "2026-10-16",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 23,
    "ha": 0.23,
    "ndvi_ref": 0.748,
-   "ndvi_actual": 0.3,
+   "ndvi_actual": 0.52,
    "obs_actual": 18,
    "centro": [
     43.35419,
@@ -186615,7 +186675,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 48,
+   "expedientes_municipio": 50,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -187056,7 +187116,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21,
+   "expedientes_municipio": 22,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -188076,7 +188136,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 97,
+   "expedientes_municipio": 101,
    "cubierta_previa": {
     "codigo": "121",
     "nombre": "zona industrial o comercial"
@@ -188301,7 +188361,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 33,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -189533,7 +189593,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6,
+   "expedientes_municipio": 7,
    "unidas": [
     "CF-202611-185"
    ],
@@ -190196,7 +190256,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 101,
+   "expedientes_municipio": 102,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -191007,7 +191067,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -191392,7 +191452,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24
+   "expedientes_municipio": 25
   },
   {
    "id": "CF-202611-001",
@@ -202717,7 +202777,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 51
+   "expedientes_municipio": 49
   },
   {
    "id": "CF-202611-007",
@@ -203543,7 +203603,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14
+   "expedientes_municipio": 15
   },
   {
    "id": "CF-202611-008",
@@ -205059,7 +205119,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 40
+   "expedientes_municipio": 36
   },
   {
    "id": "CF-202611-009",
@@ -208403,7 +208463,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 72
+   "expedientes_municipio": 78
   },
   {
    "id": "CF-202611-014",
@@ -208428,7 +208488,7 @@
    "pixeles": 489,
    "ha": 6.15,
    "ndvi_ref": 0.794,
-   "ndvi_actual": 0.324,
+   "ndvi_actual": 0.327,
    "obs_actual": 11,
    "centro": [
     43.23132,
@@ -210018,7 +210078,7 @@
    "pixeles": 303,
    "ha": 3.03,
    "ndvi_ref": 0.792,
-   "ndvi_actual": 0.313,
+   "ndvi_actual": 0.316,
    "obs_actual": 15,
    "centro": [
     43.46864,
@@ -210670,7 +210730,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 118
+   "expedientes_municipio": 120
   },
   {
    "id": "CF-202611-016",
@@ -211242,11 +211302,11 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21
+   "expedientes_municipio": 22
   },
   {
    "id": "CF-202611-017",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -211257,12 +211317,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 238,
    "ha": 2.38,
    "ndvi_ref": 0.708,
-   "ndvi_actual": 0.247,
+   "ndvi_actual": 0.607,
    "obs_actual": 13,
    "centro": [
     43.38806,
@@ -211649,7 +211715,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31
+   "expedientes_municipio": 33
   },
   {
    "id": "CF-202611-018",
@@ -213151,7 +213217,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 92
+   "expedientes_municipio": 96
   },
   {
    "id": "CF-202611-022",
@@ -213551,7 +213617,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9
+   "expedientes_municipio": 8
   },
   {
    "id": "CF-202611-023",
@@ -213925,7 +213991,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 49
+   "expedientes_municipio": 53
   },
   {
    "id": "CF-202611-024",
@@ -214362,7 +214428,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9
+   "expedientes_municipio": 8
   },
   {
    "id": "CF-202611-025",
@@ -215193,7 +215259,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 40
+   "expedientes_municipio": 36
   },
   {
    "id": "CF-202611-027",
@@ -215223,7 +215289,7 @@
    "pixeles": 196,
    "ha": 1.96,
    "ndvi_ref": 0.858,
-   "ndvi_actual": 0.315,
+   "ndvi_actual": 0.321,
    "obs_actual": 14,
    "centro": [
     43.44235,
@@ -215758,7 +215824,7 @@
   },
   {
    "id": "CF-202611-028",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -215769,12 +215835,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 122,
    "ha": 1.22,
    "ndvi_ref": 0.705,
-   "ndvi_actual": 0.301,
+   "ndvi_actual": 0.507,
    "obs_actual": 11,
    "centro": [
     43.34991,
@@ -216106,7 +216178,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21
+   "expedientes_municipio": 23
   },
   {
    "id": "CF-202611-029",
@@ -217754,11 +217826,11 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 63
+   "expedientes_municipio": 64
   },
   {
    "id": "CF-202611-033",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -217769,12 +217841,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 107,
    "ha": 1.07,
    "ndvi_ref": 0.779,
-   "ndvi_actual": 0.315,
+   "ndvi_actual": 0.606,
    "obs_actual": 12,
    "centro": [
     43.38846,
@@ -218178,7 +218256,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31
+   "expedientes_municipio": 33
   },
   {
    "id": "CF-202611-034",
@@ -219504,7 +219582,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 52
+   "expedientes_municipio": 55
   },
   {
    "id": "CF-202611-038",
@@ -219752,7 +219830,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21
+   "expedientes_municipio": 22
   },
   {
    "id": "CF-202611-039",
@@ -220176,7 +220254,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 27
+   "expedientes_municipio": 28
   },
   {
    "id": "CF-202611-040",
@@ -220870,7 +220948,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 48
+   "expedientes_municipio": 49
   },
   {
    "id": "CF-202611-042",
@@ -221146,7 +221224,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 43
+   "expedientes_municipio": 44
   },
   {
    "id": "CF-202611-043",
@@ -221599,7 +221677,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 72
+   "expedientes_municipio": 78
   },
   {
    "id": "CF-202611-045",
@@ -221969,7 +222047,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 61
+   "expedientes_municipio": 60
   },
   {
    "id": "CF-202611-046",
@@ -223183,7 +223261,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 37
+   "expedientes_municipio": 36
   },
   {
    "id": "CF-202611-050",
@@ -223551,7 +223629,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 51
+   "expedientes_municipio": 49
   },
   {
    "id": "CF-202611-051",
@@ -223825,7 +223903,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 18
+   "expedientes_municipio": 20
   },
   {
    "id": "CF-202611-052",
@@ -224170,7 +224248,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31
+   "expedientes_municipio": 33
   },
   {
    "id": "CF-202611-053",
@@ -224851,7 +224929,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25
+   "expedientes_municipio": 26
   },
   {
    "id": "CF-202611-055",
@@ -225109,7 +225187,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 10
+   "expedientes_municipio": 12
   },
   {
    "id": "CF-202611-056",
@@ -225417,7 +225495,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 11
+   "expedientes_municipio": 13
   },
   {
    "id": "CF-202611-057",
@@ -225442,7 +225520,7 @@
    "pixeles": 93,
    "ha": 0.98,
    "ndvi_ref": 0.811,
-   "ndvi_actual": 0.316,
+   "ndvi_actual": 0.318,
    "obs_actual": 12,
    "centro": [
     43.35955,
@@ -225775,7 +225853,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 8
   },
   {
    "id": "CF-202611-058",
@@ -226302,7 +226380,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 49
+   "expedientes_municipio": 53
   },
   {
    "id": "CF-202611-060",
@@ -226534,7 +226612,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 37
+   "expedientes_municipio": 36
   },
   {
    "id": "CF-202611-061",
@@ -227135,7 +227213,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 47
+   "expedientes_municipio": 49
   },
   {
    "id": "CF-202611-063",
@@ -227390,7 +227468,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31
+   "expedientes_municipio": 32
   },
   {
    "id": "CF-202611-064",
@@ -227627,7 +227705,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-065",
@@ -229155,7 +229233,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "unidas": [
     "CF-202611-190"
    ],
@@ -229587,7 +229665,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 46
+   "expedientes_municipio": 48
   },
   {
    "id": "CF-202611-070",
@@ -229847,7 +229925,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 106
+   "expedientes_municipio": 108
   },
   {
    "id": "CF-202611-071",
@@ -229872,7 +229950,7 @@
    "pixeles": 55,
    "ha": 0.55,
    "ndvi_ref": 0.791,
-   "ndvi_actual": 0.304,
+   "ndvi_actual": 0.318,
    "obs_actual": 11,
    "centro": [
     43.34272,
@@ -230568,7 +230646,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -230791,7 +230869,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 63
+   "expedientes_municipio": 64
   },
   {
    "id": "CF-202611-074",
@@ -231073,7 +231151,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202611-075",
@@ -231291,7 +231369,7 @@
   },
   {
    "id": "CF-202611-076",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -231302,12 +231380,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 51,
    "ha": 0.51,
    "ndvi_ref": 0.707,
-   "ndvi_actual": 0.31,
+   "ndvi_actual": 0.531,
    "obs_actual": 11,
    "centro": [
     43.34028,
@@ -231906,7 +231990,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-078",
@@ -232351,7 +232435,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 51
+   "expedientes_municipio": 49
   },
   {
    "id": "CF-202611-080",
@@ -233185,7 +233269,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 4
   },
   {
    "id": "CF-202611-083",
@@ -233450,7 +233534,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 40
+   "expedientes_municipio": 39
   },
   {
    "id": "CF-202611-084",
@@ -233726,7 +233810,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5
+   "expedientes_municipio": 6
   },
   {
    "id": "CF-202611-085",
@@ -233950,7 +234034,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 112
+   "expedientes_municipio": 113
   },
   {
    "id": "CF-202611-086",
@@ -234203,7 +234287,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31
+   "expedientes_municipio": 33
   },
   {
    "id": "CF-202611-087",
@@ -234467,11 +234551,11 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25
+   "expedientes_municipio": 26
   },
   {
    "id": "CF-202611-088",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -234482,12 +234566,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 48,
    "ha": 0.48,
    "ndvi_ref": 0.736,
-   "ndvi_actual": 0.276,
+   "ndvi_actual": 0.518,
    "obs_actual": 15,
    "centro": [
     43.31814,
@@ -234687,11 +234777,11 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 23
+   "expedientes_municipio": 24
   },
   {
    "id": "CF-202611-089",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -234702,12 +234792,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 47,
    "ha": 0.47,
    "ndvi_ref": 0.701,
-   "ndvi_actual": 0.301,
+   "ndvi_actual": 0.623,
    "obs_actual": 14,
    "centro": [
     43.50039,
@@ -235287,7 +235383,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 2
   },
   {
    "id": "CF-202611-091",
@@ -235923,7 +236019,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 26
+   "expedientes_municipio": 27
   },
   {
    "id": "CF-202611-093",
@@ -236901,7 +236997,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-097",
@@ -237453,7 +237549,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25
+   "expedientes_municipio": 26
   },
   {
    "id": "CF-202611-099",
@@ -237938,7 +238034,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 8
   },
   {
    "id": "CF-202611-101",
@@ -238398,7 +238494,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-102",
@@ -238684,7 +238780,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7
+   "expedientes_municipio": 8
   },
   {
    "id": "CF-202611-103",
@@ -239881,7 +239977,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   },
   {
    "id": "CF-202611-105",
@@ -240061,7 +240157,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 41
+   "expedientes_municipio": 43
   },
   {
    "id": "CF-202611-106",
@@ -241607,7 +241703,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -241815,7 +241911,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 40,
+   "expedientes_municipio": 39,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -242035,7 +242131,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 40,
+   "expedientes_municipio": 39,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -242417,7 +242513,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 43,
+   "expedientes_municipio": 45,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -243337,7 +243433,7 @@
   },
   {
    "id": "CF-202611-119",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -243348,12 +243444,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 39,
    "ha": 0.39,
    "ndvi_ref": 0.855,
-   "ndvi_actual": 0.256,
+   "ndvi_actual": 0.609,
    "obs_actual": 13,
    "centro": [
     43.30575,
@@ -243957,7 +244059,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 106,
+   "expedientes_municipio": 108,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -244181,7 +244283,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0,
+   "expedientes_municipio": 1,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -245218,7 +245320,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21
+   "expedientes_municipio": 22
   },
   {
    "id": "CF-202611-125",
@@ -245436,7 +245538,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -246046,7 +246148,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 24,
+   "expedientes_municipio": 25,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -246286,7 +246388,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 92,
+   "expedientes_municipio": 96,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -246639,7 +246741,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12,
+   "expedientes_municipio": 11,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -248291,7 +248393,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "311",
     "nombre": "bosque de frondosas"
@@ -248525,7 +248627,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 92,
+   "expedientes_municipio": 96,
    "cubierta_previa": {
     "codigo": "112",
     "nombre": "tejido urbano discontinuo"
@@ -249483,7 +249585,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 40,
+   "expedientes_municipio": 39,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -249932,7 +250034,7 @@
    "pixeles": 29,
    "ha": 0.29,
    "ndvi_ref": 0.826,
-   "ndvi_actual": 0.318,
+   "ndvi_actual": 0.315,
    "obs_actual": 15,
    "centro": [
     43.4321,
@@ -250044,7 +250146,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5,
+   "expedientes_municipio": 6,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -250996,7 +251098,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 11,
+   "expedientes_municipio": 13,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -251865,7 +251967,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 41,
+   "expedientes_municipio": 43,
    "cubierta_previa": {
     "codigo": "112",
     "nombre": "tejido urbano discontinuo"
@@ -252117,7 +252219,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -252907,7 +253009,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 7,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -253100,7 +253202,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 18,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -253275,7 +253377,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 32,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -253642,7 +253744,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12,
+   "expedientes_municipio": 11,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -253910,7 +254012,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 8,
+   "expedientes_municipio": 9,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -254411,7 +254513,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9,
+   "expedientes_municipio": 11,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -255011,7 +255113,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 92,
+   "expedientes_municipio": 96,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -255313,7 +255415,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-167",
@@ -255477,7 +255579,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -255645,7 +255747,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 51,
+   "expedientes_municipio": 49,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -255981,7 +256083,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 32,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -256395,7 +256497,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -256585,7 +256687,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -256761,7 +256863,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 72,
+   "expedientes_municipio": 78,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -257323,7 +257425,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 51,
+   "expedientes_municipio": 49,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -257907,7 +258009,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 63,
+   "expedientes_municipio": 64,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -258117,7 +258219,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 43,
+   "expedientes_municipio": 45,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -258343,7 +258445,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 9,
+   "expedientes_municipio": 8,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -258688,7 +258790,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": {
     "codigo": "312",
     "nombre": "bosque de coníferas"
@@ -258881,7 +258983,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 8,
+   "expedientes_municipio": 9,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -259603,7 +259705,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 67,
+   "expedientes_municipio": 72,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -260152,7 +260254,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "unidas": [
     "CF-202611-247"
    ],
@@ -260388,7 +260490,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": {
     "codigo": "321",
     "nombre": "pastizal natural"
@@ -260589,7 +260691,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 37,
+   "expedientes_municipio": 36,
    "cubierta_previa": {
     "codigo": "231",
     "nombre": "prados y praderas"
@@ -260869,7 +260971,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0,
+   "expedientes_municipio": 1,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -261005,7 +261107,7 @@
   },
   {
    "id": "CF-202611-194",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -261016,12 +261118,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 21,
    "ha": 0.21,
    "ndvi_ref": 0.691,
-   "ndvi_actual": 0.27,
+   "ndvi_actual": 0.528,
    "obs_actual": 12,
    "centro": [
     43.34393,
@@ -262006,7 +262114,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 106,
+   "expedientes_municipio": 108,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -262200,7 +262308,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 72,
+   "expedientes_municipio": 78,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -262376,7 +262484,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 31,
+   "expedientes_municipio": 33,
    "cubierta_previa": {
     "codigo": "211",
     "nombre": "labor de secano"
@@ -262813,7 +262921,7 @@
   },
   {
    "id": "CF-202611-203",
-   "estado": "provisional",
+   "estado": "descartada",
    "primera": "2026-11",
    "ultima": "2026-11",
    "meses": [
@@ -262824,12 +262932,18 @@
     {
      "fecha": "2026-11-01",
      "estado": "provisional"
+    },
+    {
+     "fecha": "2026-12-16",
+     "estado": "descartada",
+     "ventana": "2026-12",
+     "motivo": "volvió la vegetación"
     }
    ],
    "pixeles": 20,
    "ha": 0.2,
    "ndvi_ref": 0.823,
-   "ndvi_actual": 0.292,
+   "ndvi_actual": 0.67,
    "obs_actual": 14,
    "centro": [
     43.3251,
@@ -262938,7 +263052,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 92,
+   "expedientes_municipio": 96,
    "cubierta_previa": {
     "codigo": "121",
     "nombre": "zona industrial o comercial"
@@ -263124,7 +263238,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 11,
+   "expedientes_municipio": 13,
    "cubierta_previa": {
     "codigo": "311",
     "nombre": "bosque de frondosas"
@@ -263561,7 +263675,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 43,
+   "expedientes_municipio": 45,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -263721,7 +263835,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "242",
     "nombre": "mosaico de cultivos"
@@ -264152,7 +264266,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": {
     "codigo": "333",
     "nombre": "vegetación escasa"
@@ -264912,7 +265026,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -265515,7 +265629,7 @@
      ]
     }
    ],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-213",
@@ -265714,7 +265828,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-214",
@@ -266047,7 +266161,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "unidas": [
     "CF-202611-216"
    ],
@@ -266254,7 +266368,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-216",
@@ -266398,7 +266512,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "fusionada_en": "CF-202611-214"
   },
   {
@@ -267526,7 +267640,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -268612,7 +268726,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-226",
@@ -268738,7 +268852,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-227",
@@ -268864,7 +268978,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-228",
@@ -269120,7 +269234,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -270457,7 +270571,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -270817,7 +270931,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -271200,7 +271314,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-237",
@@ -271578,7 +271692,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -271776,7 +271890,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-240",
@@ -271970,7 +272084,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-241",
@@ -272080,7 +272194,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-242",
@@ -272261,7 +272375,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-243",
@@ -272478,7 +272592,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-245",
@@ -272585,7 +272699,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32
+   "expedientes_municipio": 31
   },
   {
    "id": "CF-202611-246",
@@ -273493,7 +273607,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -273624,7 +273738,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 32,
+   "expedientes_municipio": 31,
    "fusionada_en": "CF-202611-189"
   },
   {
@@ -283055,7 +283169,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-003",
@@ -283572,7 +283686,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-004",
@@ -283592,7 +283706,7 @@
    "pixeles": 565,
    "ha": 5.65,
    "ndvi_ref": 0.68,
-   "ndvi_actual": 0.306,
+   "ndvi_actual": 0.304,
    "obs_actual": 8,
    "centro": [
     42.92421,
@@ -285616,7 +285730,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21
+   "expedientes_municipio": 22
   },
   {
    "id": "CF-202612-006",
@@ -286721,7 +286835,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-007",
@@ -287903,7 +288017,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   },
   {
    "id": "CF-202612-009",
@@ -289002,7 +289116,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-011",
@@ -290263,7 +290377,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-013",
@@ -290850,7 +290964,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-014",
@@ -291391,7 +291505,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-015",
@@ -291985,7 +292099,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35
+   "expedientes_municipio": 34
   },
   {
    "id": "CF-202612-016",
@@ -292478,7 +292592,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-017",
@@ -293671,7 +293785,7 @@
    "pixeles": 174,
    "ha": 1.74,
    "ndvi_ref": 0.63,
-   "ndvi_actual": 0.26,
+   "ndvi_actual": 0.321,
    "obs_actual": 8,
    "centro": [
     43.35094,
@@ -294021,7 +294135,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202612-020",
@@ -294934,7 +295048,7 @@
    "pixeles": 270,
    "ha": 2.7,
    "ndvi_ref": 0.647,
-   "ndvi_actual": 0.248,
+   "ndvi_actual": 0.32,
    "obs_actual": 12,
    "centro": [
     42.94383,
@@ -295792,7 +295906,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 37
+   "expedientes_municipio": 36
   },
   {
    "id": "CF-202612-023",
@@ -296503,7 +296617,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12
+   "expedientes_municipio": 11
   },
   {
    "id": "CF-202612-025",
@@ -297184,7 +297298,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-027",
@@ -298234,7 +298348,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-031",
@@ -298893,7 +299007,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-033",
@@ -298913,7 +299027,7 @@
    "pixeles": 132,
    "ha": 1.32,
    "ndvi_ref": 0.629,
-   "ndvi_actual": 0.287,
+   "ndvi_actual": 0.322,
    "obs_actual": 9,
    "centro": [
     43.37134,
@@ -299324,7 +299438,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21
+   "expedientes_municipio": 22
   },
   {
    "id": "CF-202612-034",
@@ -299544,7 +299658,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-035",
@@ -299564,7 +299678,7 @@
    "pixeles": 130,
    "ha": 1.3,
    "ndvi_ref": 0.687,
-   "ndvi_actual": 0.302,
+   "ndvi_actual": 0.306,
    "obs_actual": 11,
    "centro": [
     42.86549,
@@ -299890,7 +300004,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-036",
@@ -300119,7 +300233,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12
+   "expedientes_municipio": 11
   },
   {
    "id": "CF-202612-037",
@@ -300981,7 +301095,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-040",
@@ -301001,7 +301115,7 @@
    "pixeles": 121,
    "ha": 1.21,
    "ndvi_ref": 0.803,
-   "ndvi_actual": 0.315,
+   "ndvi_actual": 0.314,
    "obs_actual": 12,
    "centro": [
     43.4724,
@@ -301268,7 +301382,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100
+   "expedientes_municipio": 102
   },
   {
    "id": "CF-202612-041",
@@ -301659,7 +301773,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 72
+   "expedientes_municipio": 73
   },
   {
    "id": "CF-202612-042",
@@ -301875,7 +301989,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-043",
@@ -302062,7 +302176,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12
+   "expedientes_municipio": 11
   },
   {
    "id": "CF-202612-044",
@@ -302332,7 +302446,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-045",
@@ -302548,7 +302662,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-046",
@@ -303299,7 +303413,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 21
+   "expedientes_municipio": 22
   },
   {
    "id": "CF-202612-048",
@@ -303619,7 +303733,7 @@
    "pixeles": 99,
    "ha": 0.99,
    "ndvi_ref": 0.671,
-   "ndvi_actual": 0.287,
+   "ndvi_actual": 0.291,
    "obs_actual": 10,
    "centro": [
     43.50737,
@@ -304191,7 +304305,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-051",
@@ -304404,7 +304518,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-052",
@@ -304793,7 +304907,7 @@
    "pixeles": 93,
    "ha": 0.93,
    "ndvi_ref": 0.665,
-   "ndvi_actual": 0.303,
+   "ndvi_actual": 0.305,
    "obs_actual": 7,
    "centro": [
     42.92813,
@@ -305546,7 +305660,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-055",
@@ -307358,7 +307472,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-062",
@@ -307701,7 +307815,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35
+   "expedientes_municipio": 34
   },
   {
    "id": "CF-202612-063",
@@ -308179,7 +308293,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-065",
@@ -308370,7 +308484,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-066",
@@ -308796,7 +308910,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-068",
@@ -309572,7 +309686,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   },
   {
    "id": "CF-202612-071",
@@ -310652,7 +310766,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5
+   "expedientes_municipio": 6
   },
   {
    "id": "CF-202612-075",
@@ -310672,7 +310786,7 @@
    "pixeles": 69,
    "ha": 0.69,
    "ndvi_ref": 0.806,
-   "ndvi_actual": 0.314,
+   "ndvi_actual": 0.313,
    "obs_actual": 9,
    "centro": [
     43.26302,
@@ -311464,7 +311578,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 16,
    "unidas": [
     "CF-202612-182"
    ],
@@ -311651,7 +311765,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-079",
@@ -311900,7 +312014,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-080",
@@ -312128,7 +312242,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35
+   "expedientes_municipio": 34
   },
   {
    "id": "CF-202612-081",
@@ -312329,7 +312443,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-082",
@@ -312640,7 +312754,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 70
+   "expedientes_municipio": 76
   },
   {
    "id": "CF-202612-083",
@@ -312882,7 +312996,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-084",
@@ -312902,7 +313016,7 @@
    "pixeles": 65,
    "ha": 0.65,
    "ndvi_ref": 0.744,
-   "ndvi_actual": 0.325,
+   "ndvi_actual": 0.323,
    "obs_actual": 12,
    "centro": [
     43.47109,
@@ -313175,7 +313289,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100
+   "expedientes_municipio": 102
   },
   {
    "id": "CF-202612-085",
@@ -313850,7 +313964,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 4
   },
   {
    "id": "CF-202612-088",
@@ -314502,7 +314616,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-091",
@@ -314922,7 +315036,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 16,
    "unidas": [
     "CF-202612-220",
     "CF-202612-275"
@@ -315177,7 +315291,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 70
+   "expedientes_municipio": 76
   },
   {
    "id": "CF-202612-093",
@@ -315360,7 +315474,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 12
+   "expedientes_municipio": 11
   },
   {
    "id": "CF-202612-094",
@@ -315604,7 +315718,7 @@
    "pixeles": 58,
    "ha": 0.58,
    "ndvi_ref": 0.687,
-   "ndvi_actual": 0.299,
+   "ndvi_actual": 0.295,
    "obs_actual": 10,
    "centro": [
     43.46613,
@@ -316226,7 +316340,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 106
+   "expedientes_municipio": 107
   },
   {
    "id": "CF-202612-098",
@@ -316423,7 +316537,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-099",
@@ -317102,7 +317216,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   },
   {
    "id": "CF-202612-102",
@@ -317374,7 +317488,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-103",
@@ -317394,7 +317508,7 @@
    "pixeles": 55,
    "ha": 0.55,
    "ndvi_ref": 0.722,
-   "ndvi_actual": 0.299,
+   "ndvi_actual": 0.3,
    "obs_actual": 9,
    "centro": [
     43.20097,
@@ -317780,7 +317894,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-105",
@@ -318162,7 +318276,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-107",
@@ -318433,7 +318547,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 59
+   "expedientes_municipio": 58
   },
   {
    "id": "CF-202612-108",
@@ -318736,7 +318850,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 4
   },
   {
    "id": "CF-202612-109",
@@ -318996,7 +319110,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   },
   {
    "id": "CF-202612-110",
@@ -319367,7 +319481,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-112",
@@ -319546,7 +319660,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-113",
@@ -319787,7 +319901,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6
+   "expedientes_municipio": 7
   },
   {
    "id": "CF-202612-114",
@@ -320239,7 +320353,7 @@
    "pixeles": 49,
    "ha": 0.49,
    "ndvi_ref": 0.662,
-   "ndvi_actual": 0.335,
+   "ndvi_actual": 0.336,
    "obs_actual": 8,
    "centro": [
     42.87759,
@@ -320978,7 +321092,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-120",
@@ -321266,7 +321380,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-121",
@@ -321286,7 +321400,7 @@
    "pixeles": 46,
    "ha": 0.46,
    "ndvi_ref": 0.643,
-   "ndvi_actual": 0.287,
+   "ndvi_actual": 0.285,
    "obs_actual": 9,
    "centro": [
     43.2169,
@@ -321533,7 +321647,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 39
+   "expedientes_municipio": 41
   },
   {
    "id": "CF-202612-122",
@@ -321951,7 +322065,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-124",
@@ -322980,7 +323094,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5
+   "expedientes_municipio": 6
   },
   {
    "id": "CF-202612-128",
@@ -323860,7 +323974,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-133",
@@ -324468,7 +324582,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 35
+   "expedientes_municipio": 34
   },
   {
    "id": "CF-202612-135",
@@ -324488,7 +324602,7 @@
    "pixeles": 41,
    "ha": 0.41,
    "ndvi_ref": 0.739,
-   "ndvi_actual": 0.31,
+   "ndvi_actual": 0.312,
    "obs_actual": 10,
    "centro": [
     43.39306,
@@ -324683,7 +324797,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 32
   },
   {
    "id": "CF-202612-136",
@@ -325012,7 +325126,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-138",
@@ -325186,7 +325300,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 4
   },
   {
    "id": "CF-202612-139",
@@ -325206,7 +325320,7 @@
    "pixeles": 40,
    "ha": 0.4,
    "ndvi_ref": 0.646,
-   "ndvi_actual": 0.251,
+   "ndvi_actual": 0.255,
    "obs_actual": 7,
    "centro": [
     42.92826,
@@ -325959,7 +326073,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3
+   "expedientes_municipio": 4
   },
   {
    "id": "CF-202612-142",
@@ -325984,7 +326098,7 @@
    "pixeles": 77,
    "ha": 0.77,
    "ndvi_ref": 0.738,
-   "ndvi_actual": 0.272,
+   "ndvi_actual": 0.289,
    "obs_actual": 11,
    "centro": [
     43.36381,
@@ -326477,7 +326591,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 62
+   "expedientes_municipio": 63
   },
   {
    "id": "CF-202612-144",
@@ -326680,7 +326794,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 45
+   "expedientes_municipio": 47
   },
   {
    "id": "CF-202612-145",
@@ -327249,7 +327363,7 @@
    "pixeles": 38,
    "ha": 0.38,
    "ndvi_ref": 0.661,
-   "ndvi_actual": 0.303,
+   "ndvi_actual": 0.309,
    "obs_actual": 11,
    "centro": [
     43.37568,
@@ -327756,7 +327870,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100
+   "expedientes_municipio": 102
   },
   {
    "id": "CF-202612-150",
@@ -328286,7 +328400,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 46
+   "expedientes_municipio": 48
   },
   {
    "id": "CF-202612-152",
@@ -328700,7 +328814,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-154",
@@ -329185,7 +329299,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-157",
@@ -329324,7 +329438,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-158",
@@ -329493,7 +329607,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30
+   "expedientes_municipio": 29
   },
   {
    "id": "CF-202612-159",
@@ -330693,7 +330807,7 @@
    "pixeles": 32,
    "ha": 0.32,
    "ndvi_ref": 0.81,
-   "ndvi_actual": 0.32,
+   "ndvi_actual": 0.323,
    "obs_actual": 10,
    "centro": [
     43.46966,
@@ -331110,7 +331224,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25,
+   "expedientes_municipio": 26,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -331587,7 +331701,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -331744,7 +331858,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "suelo",
@@ -331884,7 +331998,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -332195,7 +332309,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "suelo",
@@ -332343,7 +332457,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -332760,7 +332874,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 16,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -333625,7 +333739,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 16,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -333793,7 +333907,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -334054,7 +334168,7 @@
    "pixeles": 29,
    "ha": 0.29,
    "ndvi_ref": 0.65,
-   "ndvi_actual": 0.309,
+   "ndvi_actual": 0.308,
    "obs_actual": 11,
    "centro": [
     43.46851,
@@ -335047,7 +335161,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -335321,7 +335435,7 @@
    "pixeles": 28,
    "ha": 0.28,
    "ndvi_ref": 0.801,
-   "ndvi_actual": 0.316,
+   "ndvi_actual": 0.317,
    "obs_actual": 8,
    "centro": [
     43.47184,
@@ -335473,7 +335587,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 39,
+   "expedientes_municipio": 38,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -335648,7 +335762,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 18,
+   "expedientes_municipio": 19,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -336928,7 +337042,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100,
+   "expedientes_municipio": 102,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -337103,7 +337217,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 70,
+   "expedientes_municipio": 76,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "suelo",
@@ -337698,7 +337812,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 41,
+   "expedientes_municipio": 42,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -338595,7 +338709,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "agua",
@@ -338797,7 +338911,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -338998,7 +339112,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -339221,7 +339335,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 100,
+   "expedientes_municipio": 102,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -339442,7 +339556,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 72,
+   "expedientes_municipio": 73,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -340577,7 +340691,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 91,
+   "expedientes_municipio": 93,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -341072,7 +341186,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 16,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -341288,7 +341402,7 @@
    "pixeles": 24,
    "ha": 0.24,
    "ndvi_ref": 0.665,
-   "ndvi_actual": 0.319,
+   "ndvi_actual": 0.316,
    "obs_actual": 10,
    "centro": [
     43.50676,
@@ -342326,7 +342440,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -342507,7 +342621,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -342666,7 +342780,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "agua",
@@ -342802,7 +342916,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -342956,7 +343070,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "agua",
@@ -343118,7 +343232,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -343545,7 +343659,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -343921,7 +344035,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 25,
+   "expedientes_municipio": 26,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "suelo",
@@ -344326,7 +344440,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 16,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -344874,7 +344988,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -345570,7 +345684,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 14,
+   "expedientes_municipio": 15,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -345983,7 +346097,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 3,
+   "expedientes_municipio": 4,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -346173,7 +346287,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -346311,7 +346425,7 @@
    "pixeles": 21,
    "ha": 0.21,
    "ndvi_ref": 0.748,
-   "ndvi_actual": 0.33,
+   "ndvi_actual": 0.329,
    "obs_actual": 10,
    "centro": [
     43.43726,
@@ -346435,7 +346549,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 5,
+   "expedientes_municipio": 6,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -346632,7 +346746,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 6,
+   "expedientes_municipio": 7,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -347376,7 +347490,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "quemado",
@@ -347778,7 +347892,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 8,
+   "expedientes_municipio": 9,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -348307,7 +348421,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -348414,7 +348528,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -348521,7 +348635,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "vegetacion",
@@ -348763,7 +348877,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 30,
+   "expedientes_municipio": 29,
    "cubierta_previa": null,
    "analisis_v": 2,
    "clase": "agua",
@@ -351091,7 +351205,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17,
+   "expedientes_municipio": 16,
    "fusionada_en": "CF-202612-091"
   },
   {
@@ -354543,7 +354657,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   },
   {
    "id": "CF-202612-296",
@@ -355142,7 +355256,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   },
   {
    "id": "CF-202612-300",
@@ -355592,7 +355706,7 @@
    },
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 17
+   "expedientes_municipio": 16
   }
  ],
  "ejecuciones": {
@@ -355844,16 +355958,16 @@
     "2026-12"
    ],
    "pixeles_zona": 23154169,
-   "pixeles_evaluables": 19950318,
+   "pixeles_evaluables": 19950467,
    "fraccion_evaluable": 0.862,
    "pixeles_agua_previa": 866527,
    "meses_agua": 24,
-   "pixeles_candidatos": 43923,
-   "cambios": 357,
-   "ha_cambios": 339.2
+   "pixeles_candidatos": 42147,
+   "cambios": 344,
+   "ha_cambios": 326.3
   }
  },
  "expedientes_desde": "2018-01-02",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-15T03:41:43+00:00"
+ "actualizado": "2026-12-16T03:05:43+00:00"
 }

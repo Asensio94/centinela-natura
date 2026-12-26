@@ -159840,7 +159840,7 @@
    "fraccion_parcelada": 0.825,
    "catastro_fecha": "2026-08-21",
    "parcelas_px": 21,
-   "expedientes_municipio": 1
+   "expedientes_municipio": 0
   },
   {
    "id": "CN-202605-019",
@@ -180330,7 +180330,7 @@
    "fraccion_parcelada": 0.979,
    "catastro_fecha": "2026-08-21",
    "parcelas_px": 23,
-   "expedientes_municipio": 1
+   "expedientes_municipio": 0
   },
   {
    "id": "CN-202608-015",
@@ -205624,7 +205624,7 @@
    "parcelas_px": 33,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 0
   },
   {
    "id": "CN-202612-005",
@@ -205811,7 +205811,7 @@
    "parcelas_px": 31,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 0
   },
   {
    "id": "CN-202612-006",
@@ -206794,7 +206794,7 @@
    "parcelas_px": 20,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 1
+   "expedientes_municipio": 0
   }
  ],
  "ejecuciones": {
@@ -207057,5 +207057,5 @@
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-25T14:44:18+00:00"
+ "actualizado": "2026-12-26T14:12:42+00:00"
 }

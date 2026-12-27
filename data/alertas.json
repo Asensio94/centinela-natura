@@ -159840,7 +159840,7 @@
    "fraccion_parcelada": 0.825,
    "catastro_fecha": "2026-08-21",
    "parcelas_px": 21,
-   "expedientes_municipio": 0
+   "expedientes_municipio": 1
   },
   {
    "id": "CN-202605-019",
@@ -170504,7 +170504,7 @@
    "pixeles": 204,
    "ha": 2.04,
    "ndvi_ref": 0.835,
-   "ndvi_actual": 0.277,
+   "ndvi_actual": 0.272,
    "obs_actual": 17,
    "centro": [
     43.16023,
@@ -178292,7 +178292,7 @@
    "pixeles": 45,
    "ha": 0.48,
    "ndvi_ref": 0.722,
-   "ndvi_actual": 0.335,
+   "ndvi_actual": 0.332,
    "obs_actual": 16,
    "centro": [
     43.20984,
@@ -180330,7 +180330,7 @@
    "fraccion_parcelada": 0.979,
    "catastro_fecha": "2026-08-21",
    "parcelas_px": 23,
-   "expedientes_municipio": 0
+   "expedientes_municipio": 1
   },
   {
    "id": "CN-202608-015",
@@ -181234,7 +181234,7 @@
    "pixeles": 845,
    "ha": 8.45,
    "ndvi_ref": 0.802,
-   "ndvi_actual": 0.306,
+   "ndvi_actual": 0.307,
    "obs_actual": 15,
    "centro": [
     43.08849,
@@ -202010,7 +202010,7 @@
    "pixeles": 34,
    "ha": 0.34,
    "ndvi_ref": 0.747,
-   "ndvi_actual": 0.18,
+   "ndvi_actual": 0.181,
    "obs_actual": 13,
    "centro": [
     43.41781,
@@ -205001,7 +205001,7 @@
    "pixeles": 56,
    "ha": 0.56,
    "ndvi_ref": 0.736,
-   "ndvi_actual": 0.337,
+   "ndvi_actual": 0.341,
    "obs_actual": 7,
    "centro": [
     43.09978,
@@ -205624,7 +205624,7 @@
    "parcelas_px": 33,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 1
   },
   {
    "id": "CN-202612-005",
@@ -205811,7 +205811,7 @@
    "parcelas_px": 31,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 1
   },
   {
    "id": "CN-202612-006",
@@ -206794,7 +206794,7 @@
    "parcelas_px": 20,
    "cruce": "sin_expediente",
    "expedientes": [],
-   "expedientes_municipio": 0
+   "expedientes_municipio": 1
   }
  ],
  "ejecuciones": {
@@ -207046,16 +207046,16 @@
     "2026-12"
    ],
    "pixeles_zona": 14699109,
-   "pixeles_evaluables": 9606017,
+   "pixeles_evaluables": 9606216,
    "fraccion_evaluable": 0.654,
    "pixeles_agua_previa": 697825,
    "meses_agua": 24,
-   "pixeles_candidatos": 4821,
+   "pixeles_candidatos": 4752,
    "cambios": 35,
-   "ha_cambios": 32.3
+   "ha_cambios": 32.1
   }
  },
  "expedientes_desde": "2026-07-10",
  "ultima_ventana": "2026-12",
- "actualizado": "2026-12-26T14:12:42+00:00"
+ "actualizado": "2026-12-27T14:34:12+00:00"
 }

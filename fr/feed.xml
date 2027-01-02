@@ -1,0 +1,708 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Centinela Natura : alertes dans le réseau Natura 2000 des Pyrénées-Atlantiques</title>
+  <id>https://asensio94.github.io/centinela-natura/fr/</id>
+  <link href="https://asensio94.github.io/centinela-natura/fr/"/>
+  <link rel="self" href="https://asensio94.github.io/centinela-natura/fr/feed.xml"/>
+  <updated>2027-01-02T15:46:38Z</updated>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-001</id>
+    <title>Perte de végétation: 3,24 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-001"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,72 à 0,21. Parcelles : 64320000CK0046, 64320000CK0037, 64320000CK0035, 64320000CK0038.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-002</id>
+    <title>Perte de végétation: 4,46 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-002"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,75 à 0,25. Parcelles : 643300000D0131, 643300000D0147.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-003</id>
+    <title>Perte de végétation: 2,99 ha dans Massif du Montagnon (Sarrance)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-003"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,78 à 0,31. Parcelles : 645060000B0053.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-004</id>
+    <title>Perte de végétation: 1,68 ha dans Montagnes du Barétous, Haute Soule : massif de la Pierre Saint-Martin (Arette, Osse-en-Aspe)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-004"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,87 à 0,23. Parcelles : 640400000D0021, 640400000D0022.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-005</id>
+    <title>Perte de végétation: 1,63 ha dans Massif du Montagnon (Bielle)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-005"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,63 à 0,25. Parcelles : 641270000D0001, 641270000E0268.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-006</id>
+    <title>Perte de végétation: 1,27 ha dans Massif du Layens (Osse-en-Aspe)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-006"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,68 à 0,22. Parcelles : 644330000D0042.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-007</id>
+    <title>Perte de végétation: 1,20 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-007"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,70 à 0,28. Parcelles : 64320000CM0025.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-008</id>
+    <title>Perte de végétation: 1,20 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-008"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,71 à 0,30. Parcelles : 642230000D0056.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-009</id>
+    <title>Surface brûlée: 1,18 ha dans Château d&#x27;Orthez et bords du gave (Salies-de-Béarn)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-009"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,76 à 0,31. Parcelles : 644990000E0403.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-010</id>
+    <title>Perte de végétation: 1,18 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-010"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,78 à 0,28. Parcelles : 643300000D0131.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-011</id>
+    <title>Perte de végétation: 1,17 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Borce)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-011"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,77 à 0,26. Parcelles : 641360000C0176, 641360000C0177, 641360000C0180, 641360000C0174.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-012</id>
+    <title>Perte de végétation: 1,16 ha dans Barthes de l&#x27;Adour (Urt)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-012"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,33. Parcelles : 645460000B0486, 645460000B0487, 645460000B0484, 645460000B0488.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-013</id>
+    <title>Perte de végétation: 1,08 ha dans Massif du Ger et du Lurien, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-013"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,79 à 0,24. Parcelles : 64320000BT0001.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-014</id>
+    <title>Perte de végétation: 1,03 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-014"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,26. Parcelles : 642230000D0056.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-015</id>
+    <title>Perte de végétation: 0,99 ha dans Montagnes du Barétous, Haute Soule : massif de la Pierre Saint-Martin (Arette, Osse-en-Aspe)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-015"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,97 à 0,22. Parcelles : 640400000D0021.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-016</id>
+    <title>Perte de végétation: 0,97 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-016"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,81 à 0,31. Parcelles : 642230000D0062, 642230000D0063.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-018</id>
+    <title>Surface brûlée: 0,85 ha dans Massif de la Rhune et de Choldocogagna, Col de Lizarrieta (Sare)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-018"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,86 à 0,32. Parcelles : 645040000E0117, 645040000E0120.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-019</id>
+    <title>Surface brûlée: 0,83 ha dans Château d&#x27;Orthez et bords du gave (Castetner)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-019"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,76 à 0,30. Parcelles : 641790000A0740, 641790000A0057, 641790000A0743, 641790000A0058, 641790000A0741.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-020</id>
+    <title>Perte de végétation: 0,83 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-020"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,68 à 0,26. Parcelles : 643300000C0167.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-021</id>
+    <title>Surface brûlée: 0,75 ha dans Château d&#x27;Orthez et bords du gave (Laà-Mondrans)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-021"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,30. Parcelles : 642860000A0573, 642860000A0183.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-022</id>
+    <title>Surface brûlée: 0,73 ha dans La Nive (Bustince-Iriberry)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-022"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,75 à 0,33. Parcelles : 641550000B0293, 641550000B0471.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-023</id>
+    <title>Perte de végétation: 0,71 ha dans Massif du Montagnon (Bielle)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-023"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,66 à 0,26. Parcelles : 641270000D0002.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-025</id>
+    <title>Nouveau plan d’eau: 0,65 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-025"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,78 à 0,25. Parcelles : 642230000B0373, 642230000B0374.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-026</id>
+    <title>Surface brûlée: 0,64 ha dans Château d&#x27;Orthez et bords du gave (Salles-Mongiscard)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-026"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,78 à 0,28. Parcelles : 645000000B0513.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-027</id>
+    <title>Surface brûlée: 0,59 ha dans Château d&#x27;Orthez et bords du gave (Laà-Mondrans)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-027"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,65 à 0,28. Parcelles : 642860000A0142, 642860000A0398, 642860000A0141.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-028</id>
+    <title>Perte de végétation: 0,58 ha dans Massif du Layens, Eth Thuron des Aureys (Sarrance)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-028"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,64 à 0,17. Parcelles : 645060000A0071.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-029</id>
+    <title>Perte de végétation: 0,58 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-029"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,74 à 0,22. Parcelles : 64320000CM0025, 64320000CM0010.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-030</id>
+    <title>Surface brûlée: 0,53 ha dans Massif de la Rhune et de Choldocogagna (Sare)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-030"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,86 à 0,32. Parcelles : 645040000A0166, 645040000A0164.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-031</id>
+    <title>Perte de végétation: 0,53 ha dans Massif du Ger et du Lurien, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-031"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,73 à 0,33. Parcelles : 64320000BL0049, 64320000BL0046, 64320000BL0050, 64320000BL0047.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-032</id>
+    <title>Perte de végétation: 0,52 ha dans Montagnes du Barétous, Haute Soule : massif de la Pierre Saint-Martin (Osse-en-Aspe)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-032"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,77 à 0,24. Parcelles : 644330000D0025.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-033</id>
+    <title>Surface brûlée: 0,51 ha dans Montagnes des Aldudes, Vallée de la Nive des Aldudes, Col de Lindux (Banca)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-033"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,83 à 0,32. Parcelles : 640920000A1059, 640920000A0278.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-034</id>
+    <title>Surface brûlée: 0,50 ha dans Gave de Pau (Labastide-Monréjeau)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-034"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,26. Parcelles : 64290000ZD0036.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-035</id>
+    <title>Perte de végétation: 0,89 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-035"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,72 à 0,31. Parcelles : 64320000BI0009.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-037</id>
+    <title>Perte de végétation: 0,47 ha dans Massif du Montagnon (Gère-Bélesten)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-037"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,32. Parcelles : 64240000AK0005.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-038</id>
+    <title>Surface brûlée: 0,45 ha dans Château d&#x27;Orthez et bords du gave (Bérenx)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-038"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,73 à 0,32. Parcelles : 641120000D0359.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-039</id>
+    <title>Surface brûlée: 0,44 ha dans Château d&#x27;Orthez et bords du gave (Orthez)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-039"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,32. Parcelles : 644304970B0396, 644304970B0397.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-040</id>
+    <title>Perte de végétation: 0,44 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-040"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,33. Parcelles : 642230000D0049.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-041</id>
+    <title>Surface brûlée: 0,43 ha dans Vallon du Clamondé (Arthez-de-Béarn)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-041"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,73 à 0,32. Parcelles : 640570000E0894, 640570000E0890.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-042</id>
+    <title>Perte de végétation: 0,42 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-042"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,96 à 0,28. Parcelles : 642230000D0057, 642230000D0059.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-043</id>
+    <title>Perte de végétation: 0,42 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-043"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,32. Parcelles : 642230000D0049.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-044</id>
+    <title>Surface brûlée: 0,41 ha dans La Bidouze (cours d&#x27;eau) (Ordiarp)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-044"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,90 à 0,33. Parcelles : 64424000AC0143, 64424000AC0136.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-045</id>
+    <title>Perte de végétation: 0,41 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-045"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,70 à 0,31. Parcelles : 64320000CM0025.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-046</id>
+    <title>Perte de végétation: 0,40 ha dans Barthes de l&#x27;Adour (Urt)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-046"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,66 à 0,33. Parcelles : 645460000B0490, 645460000B0488.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-047</id>
+    <title>Perte de végétation: 0,40 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-047"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,70 à 0,27. Parcelles : 643300000D0131.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-049</id>
+    <title>Perte de végétation: 0,40 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-049"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,68 à 0,32. Parcelles : 643300000D0156.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-050</id>
+    <title>Perte de végétation: 0,40 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Urdos)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-050"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,28. Parcelles : 645420000D0063.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-051</id>
+    <title>Surface brûlée: 0,39 ha dans Montagnes de Saint-Jean-Pied-de-Port (Saint-Michel)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-051"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,30. Parcelles : 644920000A0291, 644920000A0296.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-052</id>
+    <title>Perte de végétation: 0,38 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Urdos)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-052"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,30. Parcelles : 645420000B0170, 645420000B0169.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-053</id>
+    <title>Perte de végétation: 0,38 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Urdos)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-053"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,32. Parcelles : 645420000B0170.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-054</id>
+    <title>Perte de végétation: 0,37 ha dans Massif des Arbailles, Haute Soule : forêt des Arbailles (Aussurucq, Béhorléguy, Saint-Just-Ibarre, Hosta)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-054"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,71 à 0,30. Parcelles : 64081000AM0001, 641070000A0225, 644870000E0196.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-055</id>
+    <title>Perte de végétation: 0,37 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-055"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,32. Parcelles : 64320000BI0010.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-056</id>
+    <title>Perte de végétation: 0,36 ha dans Montagnes de la Haute Soule, Haute Soule : massif de la Pierre Saint-Martin (Sainte-Engrâce)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-056"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,76 à 0,27. Parcelles : 644750000F0180.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-057</id>
+    <title>Perte de végétation: 0,36 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-057"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,81 à 0,32. Parcelles : 64320000BI0011.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-058</id>
+    <title>Perte de végétation: 0,36 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Urdos)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-058"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,74 à 0,33. Parcelles : 645420000D0053.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-059</id>
+    <title>Perte de végétation: 0,35 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Accous)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-059"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 1,00 à 0,26. Parcelles : 640060000E0649.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-060</id>
+    <title>Perte de végétation: 0,34 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-060"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,92 à 0,33. Parcelles : 642230000C0200, 642230000C0198, 642230000C0199, 642230000C0201.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-062</id>
+    <title>Nouveau plan d’eau: 0,33 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-062"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,74 à 0,28. Parcelles : 642230000B0373, 642230000B0374.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-063</id>
+    <title>Perte de végétation: 0,33 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-063"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,82 à 0,31. Parcelles : 642230000D0057.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-064</id>
+    <title>Perte de végétation: 0,32 ha dans Massif du Montagnon (Gère-Bélesten)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-064"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,63 à 0,28. Parcelles : 64240000AK0015, 64240000AK0004.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-065</id>
+    <title>Perte de végétation: 0,31 ha dans Massif du Montagnon (Gère-Bélesten)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-065"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,31. Parcelles : 64240000AK0002.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-066</id>
+    <title>Nouveau plan d’eau: 0,31 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-066"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,70 à 0,26. Parcelles : 64320000BI0006.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-067</id>
+    <title>Perte de végétation: 0,31 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-067"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,81 à 0,20. Parcelles : 642230000B0371.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-068</id>
+    <title>Perte de végétation: 0,31 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Urdos)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-068"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,72 à 0,33. Parcelles : 645420000B0170.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-069</id>
+    <title>Surface brûlée: 0,29 ha dans La Nive (Bustince-Iriberry)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-069"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,88 à 0,34. Parcelles : 641550000B0172.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-070</id>
+    <title>Perte de végétation: 0,28 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-070"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,32. Parcelles : 64320000AZ0016, 64320000AZ0017.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-071</id>
+    <title>Perte de végétation: 0,28 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-071"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,26. Parcelles : 643300000D0147.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-072</id>
+    <title>Perte de végétation: 0,28 ha dans Massif du Ger et du Lurien, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-072"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,97 à 0,32. Parcelles : 64320000BS0005.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-073</id>
+    <title>Nouveau plan d’eau: 0,28 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Borce)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-073"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,80 à 0,28. Parcelles : 641360000C0179.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-074</id>
+    <title>Surface brûlée: 0,27 ha dans Château d&#x27;Orthez et bords du gave (Laà-Mondrans)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-074"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,68 à 0,32. Parcelles : 642860000C0097, 642860000C0077, 642860000C0094.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-075</id>
+    <title>Surface brûlée: 0,27 ha dans Montagnes de Saint-Jean-Pied-de-Port (Saint-Michel)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-075"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,72 à 0,34. Parcelles : 644920000A0294.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-076</id>
+    <title>Perte de végétation: 0,27 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Aydius)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-076"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,67 à 0,31. Parcelles : 640850000B0303.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-077</id>
+    <title>Perte de végétation: 0,27 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-077"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,73 à 0,30. Parcelles : 642230000D0056.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-078</id>
+    <title>Surface brûlée: 0,26 ha dans Montagnes des Aldudes, Vallée de la Nive des Aldudes, Col de Lindux (Banca)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-078"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,90 à 0,32. Parcelles : 640920000A0268, 640920000A1043.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-079</id>
+    <title>Perte de végétation: 0,51 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-079"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,64 à 0,24. Parcelles : 64320000AY0061, 64320000AY0016.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-080</id>
+    <title>Perte de végétation: 0,26 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-080"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,71 à 0,27. Parcelles : 643300000D0131, 643300000D0139, 643300000D0134.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-081</id>
+    <title>Perte de végétation: 0,26 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-081"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,66 à 0,23. Parcelles : 643300000D0148, 643300000D0147.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-082</id>
+    <title>Perte de végétation: 0,26 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-082"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,76 à 0,27. Parcelles : 642230000B0332, 642230000B0372.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-084</id>
+    <title>Perte de végétation: 0,25 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-084"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,66 à 0,24. Parcelles : 643300000D0148.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-085</id>
+    <title>Perte de végétation: 0,25 ha dans Haute Soule : massif de la Pierre Saint-Martin (Lées-Athas)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-085"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,63 à 0,26. Parcelles : 643300000D0148.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-086</id>
+    <title>Perte de végétation: 0,25 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Laruns)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-086"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,74 à 0,33. Parcelles : 64320000BI0008.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-087</id>
+    <title>Nouveau plan d’eau: 0,25 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Borce)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-087"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,81 à 0,31. Parcelles : 641360000D0320, 641360000D0296.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-088</id>
+    <title>Surface brûlée: 0,24 ha dans Massif du Baygoura (Hélette)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-088"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,81 à 0,31. Parcelles : 642590000E0020.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-089</id>
+    <title>Perte de végétation: 0,24 ha dans Massif du Moulle de Jaout (Louvie-Juzon)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-089"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 1,00 à 0,32. Parcelles : 643530000E0189.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-090</id>
+    <title>Perte de végétation: 0,24 ha dans Massif du Layens, Eth Thuron des Aureys (Sarrance)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-090"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,96 à 0,23. Parcelles : 645060000A0070, 645060000A0071.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-091</id>
+    <title>Perte de végétation: 0,24 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Cette-Eygun)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-091"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,74 à 0,22. Parcelles : 641850000C0134.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-092</id>
+    <title>Nouveau plan d’eau: 0,24 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-092"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,69 à 0,28. Parcelles : 642230000D0055.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-093</id>
+    <title>Nouveau plan d’eau: 0,24 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Borce)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-093"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,86 à 0,30. Parcelles : 641360000C0235, 641360000C0234.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-094</id>
+    <title>Nouveau plan d’eau: 0,24 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Borce)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-094"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,65 à 0,27. Parcelles : 641360000C0164, 641360000C0165.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-095</id>
+    <title>Surface brûlée: 0,23 ha dans Montagnes des Aldudes (Lasse)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-095"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,82 à 0,33. Parcelles : 643220000C0211, 643220000C0213, 643220000C0207.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-096</id>
+    <title>Perte de végétation: 0,23 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-096"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,66 à 0,23. Parcelles : 642230000B0372, 642230000B0332.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-097</id>
+    <title>Perte de végétation: 0,23 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Etsaut)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-097"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,75 à 0,30. Parcelles : 642230000C0199.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-098</id>
+    <title>Perte de végétation: 0,23 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Urdos)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-098"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,79 à 0,28. Parcelles : 645420000C0193.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-099</id>
+    <title>Perte de végétation: 0,22 ha dans La Bidouze (cours d&#x27;eau) (Beyrie-sur-Joyeuse, Orsanco)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-099"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,86 à 0,33. Parcelles : 641200000C0618.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-100</id>
+    <title>Surface brûlée: 0,22 ha dans La Bidouze (cours d&#x27;eau) (Saint-Just-Ibarre)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-100"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,86 à 0,31. Parcelles : 64487000AA0033.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-101</id>
+    <title>Perte de végétation: 0,22 ha dans Massif du Montagnon (Escot)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-101"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,65 à 0,27. Parcelles : 642060000D0115.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-102</id>
+    <title>Perte de végétation: 0,22 ha dans Massif de Sesques et de l&#x27;Ossau, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Accous)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-102"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,78 à 0,33. Parcelles : 640060000C0016, 640060000C0011.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-103</id>
+    <title>Sol nu ou terrassement: 0,21 ha dans Gave de Pau (Ramous)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-103"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,72 à 0,21. Parcelles : 644620000A1051, 644620000A1050.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-104</id>
+    <title>Perte de végétation: 0,21 ha dans Massif de l&#x27;Anie et d&#x27;Espelunguère, Hautes vallées d&#x27;Aspe et d&#x27;Ossau (Borce)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-104"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,70 à 0,32. Parcelles : 641360000F0061, 641360000F0062.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-106</id>
+    <title>Surface brûlée: 0,20 ha dans La Nive (Villefranque)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-106"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,76 à 0,28. Parcelles : 64558000ZD0012, 64558000ZD0013.</summary>
+  </entry>
+  <entry>
+    <id>https://asensio94.github.io/centinela-natura/fr/#CF-202701-107</id>
+    <title>Surface brûlée: 0,20 ha dans Barrage d&#x27;Artix et saligue du Gave de Pau (Arbus)</title>
+    <link href="https://asensio94.github.io/centinela-natura/fr/#CF-202701-107"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Provisoire. Sans autorisation connue. NDVI de 0,68 à 0,30. Parcelles : 64037000AB0148.</summary>
+  </entry>
+</feed>
